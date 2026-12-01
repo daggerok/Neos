@@ -14,47 +14,47 @@
   ],
   "rows": [
     {
-      "Name": "GLD 12/18/2026 366 C",
-      "Ticker": "2GLD 261218C00366000",
-      "Identifier": "2GLD 261218C00366000",
-      "Weight": "-0.08%",
-      "Market Value": "$-477473.88",
-      "Shares Held": "-4,188",
+      "Name": "GLD 01/15/2027 344 C",
+      "Ticker": "2GLD 270115C00344000",
+      "Identifier": "2GLD 270115C00344000",
+      "Weight": "-0.60%",
+      "Market Value": "$-3440008.00",
+      "Shares Held": "-4,268",
       "Asset Category": "Option"
     },
     {
-      "Name": "GLD 12/18/2026 375 C",
-      "Ticker": "2GLD 261218C00375000",
-      "Identifier": "2GLD 261218C00375000",
-      "Weight": "-0.05%",
-      "Market Value": "$-269665.32",
-      "Shares Held": "-4,188",
+      "Name": "GLD 01/15/2027 353 C",
+      "Ticker": "2GLD 270115C00353000",
+      "Identifier": "2GLD 270115C00353000",
+      "Weight": "-0.39%",
+      "Market Value": "$-2223628.00",
+      "Shares Held": "-4,268",
       "Asset Category": "Option"
     },
     {
       "Name": "GLD 01/15/2027 380 C",
       "Ticker": "2GLD 270115C00380000",
       "Identifier": "2GLD 270115C00380000",
-      "Weight": "0.43%",
-      "Market Value": "$2463151.15",
-      "Shares Held": "13,873",
+      "Weight": "0.32%",
+      "Market Value": "$1839257.00",
+      "Shares Held": "13,829",
       "Asset Category": "Option"
     },
     {
       "Name": "GLD 01/15/2027 380 P",
       "Ticker": "2GLD 270115P00380000",
       "Identifier": "2GLD 270115P00380000",
-      "Weight": "-10.93%",
-      "Market Value": "$-62768527.23",
-      "Shares Held": "-13,873",
+      "Weight": "-11.40%",
+      "Market Value": "$-64858010.00",
+      "Shares Held": "-13,829",
       "Asset Category": "Option"
     },
     {
       "Name": "United States Treasury Bill 12/17/2026",
       "Ticker": "912797VH7",
       "Identifier": "912797VH7",
-      "Weight": "90.30%",
-      "Market Value": "$518439357.66",
+      "Weight": "91.17%",
+      "Market Value": "$518488477.71",
       "Shares Held": "519,425,000",
       "Asset Category": "Treasury"
     },
@@ -62,18 +62,18 @@
       "Name": "Goldman Sachs Physical Gold ETF",
       "Ticker": "AAAU",
       "Identifier": "38150K103",
-      "Weight": "18.95%",
-      "Market Value": "$108798792.40",
-      "Shares Held": "3,026,392",
+      "Weight": "18.93%",
+      "Market Value": "$107679648.32",
+      "Shares Held": "3,015,392",
       "Asset Category": "Fund"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.39%",
-      "Market Value": "$7957776.35",
-      "Shares Held": "7,957,776",
+      "Weight": "1.97%",
+      "Market Value": "$11211053.95",
+      "Shares Held": "11,211,054",
       "Asset Category": "Cash"
     }
   ]

@@ -21,12 +21,12 @@
   },
   "navValue": 48.81,
   "aum": {
-    "display": "$215.75M",
-    "value": 215746830,
+    "display": "$215.53M",
+    "value": 215533344,
     "asOfDate": "Nov 27 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 215746830,
+  "aumValue": 215533344,
   "asOfDate": "Nov 27 2026",
   "inceptionDate": "Sep 16 2025",
   "inceptionDateFundPage": "Sep 16 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.16,
   "acquiredFundFeesText": "0.07%",
-  "totalNetAssets": 215746830,
+  "totalNetAssets": 215533344,
   "sharesOutstanding": {
     "display": "4,420,000",
     "value": 4420000,
-    "asOfDate": "Nov 30 2026"
+    "asOfDate": "Dec 01 2026"
   },
   "netAssetsAsOf": "Nov 27 2026",
   "secYieldAsOf": "Oct 31 2026",
@@ -280,8 +280,8 @@
     ],
     "pageSize": 250,
     "totalRows": 4,
-    "asOfDate": "Nov 30 2026",
-    "asOf": "2026-11-30",
+    "asOfDate": "Dec 01 2026",
+    "asOf": "2026-12-01",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=NIHI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -290,9 +290,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 302,
-    "asOfDate": "Nov 27 2026",
-    "asOf": "2026-11-27",
+    "totalRows": 303,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "2026-11-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NIHI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

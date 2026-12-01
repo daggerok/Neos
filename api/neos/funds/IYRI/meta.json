@@ -21,12 +21,12 @@
   },
   "navValue": 46.87,
   "aum": {
-    "display": "$297.65M",
-    "value": 297653710,
+    "display": "$296.20M",
+    "value": 296195115,
     "asOfDate": "Nov 27 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 297653710,
+  "aumValue": 296195115,
   "asOfDate": "Nov 27 2026",
   "inceptionDate": "Jan 14 2025",
   "inceptionDateFundPage": "Jan 14 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.15,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 297653710,
+  "totalNetAssets": 296195115,
   "sharesOutstanding": {
     "display": "6,350,000",
     "value": 6350000,
-    "asOfDate": "Nov 30 2026"
+    "asOfDate": "Dec 01 2026"
   },
   "netAssetsAsOf": "Nov 27 2026",
   "secYieldAsOf": "Oct 31 2026",
@@ -336,8 +336,8 @@
     ],
     "pageSize": 250,
     "totalRows": 61,
-    "asOfDate": "Nov 30 2026",
-    "asOf": "2026-11-30",
+    "asOfDate": "Dec 01 2026",
+    "asOf": "2026-12-01",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=IYRI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -346,9 +346,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 470,
-    "asOfDate": "Nov 27 2026",
-    "asOf": "2026-11-27",
+    "totalRows": 471,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "2026-11-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/IYRI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -412,8 +412,8 @@
   },
   "navIndex": {
     "startDate": "2025-01-14",
-    "endDate": "2026-11-27",
-    "points": 683,
+    "endDate": "2026-11-30",
+    "points": 686,
     "benchmarkName": "Dow Jones U.S. Real Estate Capped Index",
     "source": "NEOS fund page \"Growth of $10,000 at NAV Since Inception\" chart series"
   },

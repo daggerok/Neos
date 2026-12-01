@@ -18,7 +18,7 @@
       "Ticker": "XOM",
       "Identifier": "30233Q108",
       "Weight": "1.13%",
-      "Market Value": "$1482465.90",
+      "Market Value": "$1494682.50",
       "Shares Held": "9,255",
       "Asset Category": "Equity"
     },
@@ -27,7 +27,7 @@
       "Ticker": "XYL",
       "Identifier": "98419M100",
       "Weight": "0.03%",
-      "Market Value": "$37481.26",
+      "Market Value": "$37469.53",
       "Shares Held": "391",
       "Asset Category": "Equity"
     },
@@ -36,7 +36,7 @@
       "Ticker": "XYZ",
       "Identifier": "852234103",
       "Weight": "0.06%",
-      "Market Value": "$75738.00",
+      "Market Value": "$75114.00",
       "Shares Held": "975",
       "Asset Category": "Equity"
     },
@@ -45,7 +45,7 @@
       "Ticker": "YUM",
       "Identifier": "988498101",
       "Weight": "0.07%",
-      "Market Value": "$96174.72",
+      "Market Value": "$94821.12",
       "Shares Held": "576",
       "Asset Category": "Equity"
     },
@@ -54,7 +54,7 @@
       "Ticker": "ZBH",
       "Identifier": "98956P102",
       "Weight": "0.03%",
-      "Market Value": "$37987.92",
+      "Market Value": "$37392.80",
       "Shares Held": "344",
       "Asset Category": "Equity"
     },
@@ -63,7 +63,7 @@
       "Ticker": "ZBRA",
       "Identifier": "989207105",
       "Weight": "0.01%",
-      "Market Value": "$17901.00",
+      "Market Value": "$17801.64",
       "Shares Held": "54",
       "Asset Category": "Equity"
     },
@@ -72,7 +72,7 @@
       "Ticker": "ZTS",
       "Identifier": "98978V103",
       "Weight": "0.05%",
-      "Market Value": "$71319.25",
+      "Market Value": "$70367.75",
       "Shares Held": "865",
       "Asset Category": "Equity"
     },
@@ -80,9 +80,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "2.90%",
-      "Market Value": "$3798025.60",
-      "Shares Held": "3,798,026",
+      "Weight": "4.59%",
+      "Market Value": "$6050045.11",
+      "Shares Held": "6,050,045",
       "Asset Category": "Cash"
     }
   ]

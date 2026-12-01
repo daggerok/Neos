@@ -2,7 +2,7 @@
   "ticker": "SPYH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 416,
+  "totalRows": 417,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-11-30",
+      "Close": "54.10",
+      "Adj Close": "54.10",
+      "Volume": "14300"
+    },
     {
       "Date": "2026-11-27",
       "Close": "53.78",

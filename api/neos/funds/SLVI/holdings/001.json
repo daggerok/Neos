@@ -14,29 +14,29 @@
   ],
   "rows": [
     {
-      "Name": "SLV 12/18/2026 47 C",
-      "Ticker": "2SLV 261218C00047000",
-      "Identifier": "2SLV 261218C00047000",
-      "Weight": "-0.14%",
-      "Market Value": "$-9658.88",
-      "Shares Held": "-343",
+      "Name": "SLV 01/15/2027 41 C",
+      "Ticker": "2SLV 270115C00041000",
+      "Identifier": "2SLV 270115C00041000",
+      "Weight": "-0.90%",
+      "Market Value": "$-60016.00",
+      "Shares Held": "-341",
       "Asset Category": "Option"
     },
     {
-      "Name": "SLV 12/18/2026 49 C",
-      "Ticker": "2SLV 261218C00049000",
-      "Identifier": "2SLV 261218C00049000",
-      "Weight": "-0.09%",
-      "Market Value": "$-6125.98",
-      "Shares Held": "-343",
+      "Name": "SLV 01/15/2027 43 C",
+      "Ticker": "2SLV 270115C00043000",
+      "Identifier": "2SLV 270115C00043000",
+      "Weight": "-0.60%",
+      "Market Value": "$-39897.00",
+      "Shares Held": "-341",
       "Asset Category": "Option"
     },
     {
       "Name": "SLV 01/15/2027 55.5 C",
       "Ticker": "2SLV 270115C00055500",
       "Identifier": "2SLV 270115C00055500",
-      "Weight": "0.50%",
-      "Market Value": "$33516.57",
+      "Weight": "0.32%",
+      "Market Value": "$21335.04",
       "Shares Held": "1,389",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "SLV 01/15/2027 55.5 P",
       "Ticker": "2SLV 270115P00055500",
       "Identifier": "2SLV 270115P00055500",
-      "Weight": "-32.91%",
-      "Market Value": "$-2226678.12",
+      "Weight": "-34.43%",
+      "Market Value": "$-2297531.01",
       "Shares Held": "-1,389",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "United States Treasury Bill 12/15/2026",
       "Ticker": "912797WF0",
       "Identifier": "912797WF0",
-      "Weight": "113.60%",
-      "Market Value": "$7685300.66",
+      "Weight": "115.20%",
+      "Market Value": "$7686004.08",
       "Shares Held": "7,698,000",
       "Asset Category": "Treasury"
     },
@@ -62,8 +62,8 @@
       "Name": "iShares Silver Trust",
       "Ticker": "SLV",
       "Identifier": "46428Q109",
-      "Weight": "17.48%",
-      "Market Value": "$1182512.20",
+      "Weight": "17.45%",
+      "Market Value": "$1164504.40",
       "Shares Held": "30,013",
       "Asset Category": "Fund"
     },
@@ -71,9 +71,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.57%",
-      "Market Value": "$106368.76",
-      "Shares Held": "106,369",
+      "Weight": "2.95%",
+      "Market Value": "$196539.84",
+      "Shares Held": "196,540",
       "Asset Category": "Cash"
     }
   ]
