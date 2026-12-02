@@ -13,39 +13,39 @@
   "managementFee": "0.68%",
   "managementFeeValue": 0.68,
   "nav": {
-    "display": "$50.69",
-    "value": 50.69,
-    "asOfDate": "Nov 30 2026",
-    "dailyChangeText": "$0.30 (0.60%)",
+    "display": "$51.08",
+    "value": 51.08,
+    "asOfDate": "Dec 01 2026",
+    "dailyChangeText": "$0.39 (0.77%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 50.69,
+  "navValue": 51.08,
   "aum": {
     "display": "$12.72B",
     "value": 12715407108,
-    "asOfDate": "Nov 30 2026",
+    "asOfDate": "Dec 01 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
   "aumValue": 12715407108,
-  "asOfDate": "Nov 30 2026",
+  "asOfDate": "Dec 01 2026",
   "inceptionDate": "Aug 29 2022",
   "inceptionDateFundPage": "Aug 29 2022",
   "exchange": "CBOE",
-  "closePrice": "$50.66",
-  "closePriceValue": 50.66,
+  "closePrice": "$51.11",
+  "closePriceValue": 51.11,
   "premiumDiscount": {
-    "display": "-0.06%",
-    "value": -0.06,
-    "derivedValue": -0.06,
+    "display": "0.06%",
+    "value": 0.06,
+    "derivedValue": 0.06,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": -0.06,
-  "premiumDiscountDerivedValue": -0.06,
+  "premiumDiscountValue": 0.06,
+  "premiumDiscountDerivedValue": 0.06,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
     "display": "0.02%",
     "value": 0.02,
-    "asOfDate": "Nov 30 2026",
+    "asOfDate": "Dec 01 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
   "bidAskSpreadValue": 0.02,
@@ -56,7 +56,7 @@
     "value": 248940000,
     "asOfDate": "Dec 02 2026"
   },
-  "netAssetsAsOf": "Nov 30 2026",
+  "netAssetsAsOf": "Dec 01 2026",
   "secYieldAsOf": "Oct 31 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -545,9 +545,9 @@
       "./history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1067,
-    "asOfDate": "Nov 30 2026",
-    "asOf": "2026-11-30",
+    "totalRows": 1068,
+    "asOfDate": "Dec 01 2026",
+    "asOf": "2026-12-01",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPYI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -587,10 +587,10 @@
     "managementFeeValue": 0.68
   },
   "marketPrice": {
-    "display": "$50.66",
-    "value": 50.66,
-    "asOfDate": "Nov 30 2026",
-    "dailyChangeText": "$0.24 (0.48%)",
+    "display": "$51.11",
+    "value": 51.11,
+    "asOfDate": "Dec 01 2026",
+    "dailyChangeText": "$0.45 (0.89%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {
@@ -611,8 +611,8 @@
   },
   "navIndex": {
     "startDate": "2022-08-29",
-    "endDate": "2026-11-30",
-    "points": 1555,
+    "endDate": "2026-12-01",
+    "points": 1556,
     "benchmarkName": "Cboe S&P 500 BuyWrite Monthly Index",
     "source": "NEOS fund page \"Growth of $10,000 at NAV Since Inception\" chart series"
   },
