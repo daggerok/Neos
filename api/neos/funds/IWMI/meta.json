@@ -395,9 +395,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 612,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "totalRows": 613,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "2026-12-02",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/IWMI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -469,7 +469,7 @@
   "documents": {
     "prospectus": "https://neosfunds.com/wp-content/uploads/IWMI-Prospectus.pdf",
     "summaryProspectus": "https://neosfunds.com/wp-content/uploads/IWMI-Summary-Prospectus.pdf",
-    "sai": "https://neosfunds.com/wp-content/uploads/neos_sai-042926.pdf",
+    "sai": "https://neosfunds.com/wp-content/uploads/SAI-12.01.26.pdf",
     "annualReport": "https://neosfunds.com/wp-content/uploads/IWMI-Annual-Report.pdf",
     "semiAnnualReport": "https://neosfunds.com/wp-content/uploads/IWMI-Semi-Annual-1.pdf",
     "fiscalQ1Holdings": "https://neosfunds.com/wp-content/uploads/IWMI-Part-F-3.31.26-Confidential-v.2.pdf",

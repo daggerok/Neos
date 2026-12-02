@@ -2,7 +2,7 @@
   "ticker": "CSHI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1068,
+  "totalRows": 1069,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-02",
+      "Close": "49.51",
+      "Adj Close": "49.51",
+      "Volume": "465454"
+    },
     {
       "Date": "2026-12-01",
       "Close": "49.52",
@@ -6003,12 +6009,6 @@
       "Close": "49.99",
       "Adj Close": "40.20",
       "Volume": "500"
-    },
-    {
-      "Date": "2022-12-06",
-      "Close": "49.97",
-      "Adj Close": "40.18",
-      "Volume": "1100"
     }
   ]
 }

@@ -259,9 +259,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 245,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "totalRows": 246,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "2026-12-02",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NLSI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -327,7 +327,7 @@
   "documents": {
     "prospectus": "https://neosfunds.com/wp-content/uploads/NLSI-Prospectus.pdf",
     "summaryProspectus": "https://neosfunds.com/wp-content/uploads/NLSI-SumPro.pdf",
-    "sai": "https://neosfunds.com/wp-content/uploads/neos_sai-042926.pdf",
+    "sai": "https://neosfunds.com/wp-content/uploads/SAI-12.01.26.pdf",
     "annualReport": "https://neosfunds.com/wp-content/uploads/NLSI-Annual-Report.pdf",
     "semiAnnualReport": "https://neosfunds.com/wp-content/uploads/2026-05-04-216006_NEOS-Long-Short-Equity-Income-ETF_TF_TSR-SemiAnnual_webproof.pdf",
     "fiscalQ1Holdings": "https://neosfunds.com/wp-content/uploads/NLSI-Part-F-3.31.26-Confidential-v.2.pdf",

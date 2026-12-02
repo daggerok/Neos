@@ -169,9 +169,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 39,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "totalRows": 40,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "2026-12-02",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SLVI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -237,7 +237,7 @@
   "documents": {
     "prospectus": "https://neosfunds.com/wp-content/uploads/SLVI-Prospectus.pdf",
     "summaryProspectus": "https://neosfunds.com/wp-content/uploads/slvi-497k_100126.pdf",
-    "sai": "https://neosfunds.com/wp-content/uploads/slvi-sai.pdf",
+    "sai": "https://neosfunds.com/wp-content/uploads/SAI-12.01.26.pdf",
     "annualReport": null,
     "semiAnnualReport": null,
     "fiscalQ1Holdings": null,

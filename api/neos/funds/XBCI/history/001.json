@@ -2,7 +2,7 @@
   "ticker": "XBCI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 209,
+  "totalRows": 210,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-02",
+      "Close": "22.38",
+      "Adj Close": "22.38",
+      "Volume": "132721"
+    },
     {
       "Date": "2026-12-01",
       "Close": "23.50",
