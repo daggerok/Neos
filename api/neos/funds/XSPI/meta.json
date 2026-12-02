@@ -21,12 +21,12 @@
   },
   "navValue": 45.78,
   "aum": {
-    "display": "$131.84M",
-    "value": 131841792,
+    "display": "$131.74M",
+    "value": 131743008,
     "asOfDate": "Nov 30 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 131841792,
+  "aumValue": 131743008,
   "asOfDate": "Nov 30 2026",
   "inceptionDate": "Feb 02 2026",
   "inceptionDateFundPage": "Feb 02 2026",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.08,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 131841792,
+  "totalNetAssets": 131743008,
   "sharesOutstanding": {
     "display": "2,880,000",
     "value": 2880000,
-    "asOfDate": "Dec 01 2026"
+    "asOfDate": "Dec 02 2026"
   },
   "netAssetsAsOf": "Nov 30 2026",
   "secYieldAsOf": "Oct 31 2026",
@@ -74,7 +74,7 @@
         "Ex-Div Date": "12/02/2026",
         "Record Date": "12/02/2026",
         "Payable Date": "12/04/2026",
-        "Amount ($)": ""
+        "Amount ($)": "$0.6409"
       },
       {
         "Declaration Date": "11/03/2026",
@@ -153,24 +153,24 @@
   "returns": {
     "derivedFrom": "official NEOS fund page performance tables (NAV Performance series)",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "raw": "2026-10-31",
-      "mo1": -1.09,
-      "mo3": 2.5,
-      "mo6": 7.5,
+      "asOfDate": "Nov 30 2026",
+      "raw": "2026-11-30",
+      "mo1": -3.92,
+      "mo3": -4.87,
+      "mo6": -1.96,
       "ytd": null,
       "yr1": null,
       "yr3": null,
       "yr5": null,
       "yr10": null,
       "sinceInception": null,
-      "sinceInceptionCumulative": 9.63,
+      "sinceInceptionCumulative": 5.33,
       "market": {
-        "mo1": -1.13,
-        "mo3": 2.22,
-        "mo6": 7.39,
+        "mo1": -3.89,
+        "mo3": -4.86,
+        "mo6": -2.03,
         "ytd": null,
-        "sinceInceptionCumulative": 9.7,
+        "sinceInceptionCumulative": 5.44,
         "yr1": null,
         "yr3": null,
         "yr5": null,
@@ -178,11 +178,11 @@
       },
       "benchmarkName": "S&P 500 Index",
       "benchmark": {
-        "mo1": -0.87,
-        "mo3": 1.48,
-        "mo6": 5.73,
+        "mo1": -3,
+        "mo3": -4.18,
+        "mo6": -2.57,
         "ytd": null,
-        "sinceInceptionCumulative": 9.57,
+        "sinceInceptionCumulative": 6.28,
         "yr1": null,
         "yr3": null,
         "yr5": null,
@@ -235,7 +235,7 @@
     "secYield": 0.19,
     "secYieldText": "0.19%",
     "returnsBasis": "official NEOS fund page NAV total returns (month-end Performance table); 3/5/10 Yr cumulative derived from the published annualized figures",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "distributionFrequency": "01 - Monthly",
   "providerCategory": "Boosted High Income",
@@ -246,9 +246,9 @@
       "./holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 508,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "totalRows": 507,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "2026-12-02",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=XSPI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -257,9 +257,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 209,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "totalRows": 208,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "2026-11-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/XSPI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

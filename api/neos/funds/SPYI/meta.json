@@ -21,12 +21,12 @@
   },
   "navValue": 50.69,
   "aum": {
-    "display": "$12.62B",
-    "value": 12618245826,
+    "display": "$12.72B",
+    "value": 12715407108,
     "asOfDate": "Nov 30 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 12618245826,
+  "aumValue": 12715407108,
   "asOfDate": "Nov 30 2026",
   "inceptionDate": "Aug 29 2022",
   "inceptionDateFundPage": "Aug 29 2022",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.02,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 12618245826,
+  "totalNetAssets": 12715407108,
   "sharesOutstanding": {
     "display": "248,940,000",
     "value": 248940000,
-    "asOfDate": "Dec 01 2026"
+    "asOfDate": "Dec 02 2026"
   },
   "netAssetsAsOf": "Nov 30 2026",
   "secYieldAsOf": "Oct 31 2026",
@@ -440,40 +440,40 @@
   "returns": {
     "derivedFrom": "official NEOS fund page performance tables (NAV Performance series)",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "raw": "2026-10-31",
-      "mo1": -0.43,
-      "mo3": 2.14,
-      "mo6": 6.16,
-      "ytd": 10.37,
-      "yr1": 11.91,
-      "yr3": 17.98,
+      "asOfDate": "Nov 30 2026",
+      "raw": "2026-11-30",
+      "mo1": -2.31,
+      "mo3": -2.62,
+      "mo6": -0.14,
+      "ytd": 7.82,
+      "yr1": 8.51,
+      "yr3": 15.32,
       "yr5": null,
       "yr10": null,
-      "sinceInception": 14.29,
-      "sinceInceptionCumulative": 74.59,
+      "sinceInception": 13.37,
+      "sinceInceptionCumulative": 70.55,
       "market": {
-        "mo1": -0.45,
-        "mo3": 2.17,
-        "mo6": 6.21,
-        "ytd": 10.3,
-        "sinceInceptionCumulative": 74.51,
-        "yr1": 11.91,
-        "yr3": 17.95,
+        "mo1": -2.32,
+        "mo3": -2.66,
+        "mo6": -0.13,
+        "ytd": 7.74,
+        "sinceInceptionCumulative": 70.46,
+        "yr1": 8.53,
+        "yr3": 15.24,
         "yr5": null,
-        "sinceInception": 14.28
+        "sinceInception": 13.35
       },
       "benchmarkName": "Cboe S&P 500 BuyWrite Monthly Index",
       "benchmark": {
-        "mo1": -0.21,
-        "mo3": 2.25,
-        "mo6": 7.64,
-        "ytd": 10.72,
-        "sinceInceptionCumulative": 58.94,
-        "yr1": 15.01,
-        "yr3": 14.97,
+        "mo1": -4.14,
+        "mo3": -3.52,
+        "mo6": 1.07,
+        "ytd": 6.14,
+        "sinceInceptionCumulative": 52.36,
+        "yr1": 7.89,
+        "yr3": 12.28,
         "yr5": null,
-        "sinceInception": 11.74
+        "sinceInception": 10.4
       }
     },
     "quarterEnd": {
@@ -503,15 +503,15 @@
     }
   },
   "metrics": {
-    "ytd": 10.37,
-    "tr1y": 11.91,
-    "tr3y": 64.22,
+    "ytd": 7.82,
+    "tr1y": 8.51,
+    "tr3y": 53.36,
     "tr5y": null,
     "tr10y": null,
-    "cagr3y": 17.98,
+    "cagr3y": 15.32,
     "cagr5y": null,
     "cagr10y": null,
-    "siAnn": 14.29,
+    "siAnn": 13.37,
     "dividendYield": 11.43,
     "dividendYieldText": "11.43%",
     "dividendYieldBasis": "official-distribution-rate",
@@ -522,7 +522,7 @@
     "secYield": 0.48,
     "secYieldText": "0.48%",
     "returnsBasis": "official NEOS fund page NAV total returns (month-end Performance table); 3/5/10 Yr cumulative derived from the published annualized figures",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "distributionFrequency": "01 - Monthly",
   "providerCategory": "Equity High Income",
@@ -533,9 +533,9 @@
       "./holdings/003.json"
     ],
     "pageSize": 250,
-    "totalRows": 507,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "totalRows": 506,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "2026-12-02",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=SPYI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -545,9 +545,9 @@
       "./history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1068,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "totalRows": 1067,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "2026-11-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPYI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

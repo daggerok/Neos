@@ -17,8 +17,8 @@
       "Name": "ETHA 01/15/2027 41 C",
       "Ticker": "2ETHA 270115C00041000",
       "Identifier": "2ETHA 270115C00041000",
-      "Weight": "-0.92%",
-      "Market Value": "$-710847.00",
+      "Weight": "-1.06%",
+      "Market Value": "$-845034.96",
       "Shares Held": "-4,157",
       "Asset Category": "Option"
     },
@@ -26,8 +26,8 @@
       "Name": "ETHA 01/15/2027 44 C",
       "Ticker": "2ETHA 270115C00044000",
       "Identifier": "2ETHA 270115C00044000",
-      "Weight": "-0.56%",
-      "Market Value": "$-428171.00",
+      "Weight": "-0.63%",
+      "Market Value": "$-504119.39",
       "Shares Held": "-4,157",
       "Asset Category": "Option"
     },
@@ -35,8 +35,8 @@
       "Name": "ETHA 01/15/2027 60 C",
       "Ticker": "2ETHA 270115C00060000",
       "Identifier": "2ETHA 270115C00060000",
-      "Weight": "0.24%",
-      "Market Value": "$183774.00",
+      "Weight": "0.25%",
+      "Market Value": "$201308.40",
       "Shares Held": "16,860",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "ETHA 01/15/2027 60 P",
       "Ticker": "2ETHA 270115P00060000",
       "Identifier": "2ETHA 270115P00060000",
-      "Weight": "-50.14%",
-      "Market Value": "$-38611929.00",
+      "Weight": "-45.94%",
+      "Market Value": "$-36493975.80",
       "Shares Held": "-16,860",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "United States Treasury Bill 02/02/2027",
       "Ticker": "912797WS2",
       "Identifier": "912797WS2",
-      "Weight": "129.67%",
-      "Market Value": "$99854717.86",
+      "Weight": "125.72%",
+      "Market Value": "$99863122.96",
       "Shares Held": "100,580,000",
       "Asset Category": "Treasury"
     },
@@ -62,8 +62,8 @@
       "Name": "iShares Ethereum Trust ETF",
       "Ticker": "ETHA",
       "Identifier": "46438R204",
-      "Weight": "18.82%",
-      "Market Value": "$14489839.33",
+      "Weight": "18.88%",
+      "Market Value": "$14993696.83",
       "Shares Held": "393,639",
       "Asset Category": "Fund"
     },
@@ -71,9 +71,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "2.88%",
-      "Market Value": "$2216420.60",
-      "Shares Held": "2,216,421",
+      "Weight": "2.79%",
+      "Market Value": "$2214357.88",
+      "Shares Held": "2,214,358",
       "Asset Category": "Cash"
     }
   ]

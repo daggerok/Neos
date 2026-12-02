@@ -2,7 +2,7 @@
   "ticker": "SPYI",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 507,
+  "totalRows": 506,
   "headers": [
     "Name",
     "Ticker",
@@ -14,20 +14,11 @@
   ],
   "rows": [
     {
-      "Name": "Xylem Inc/NY",
-      "Ticker": "XYL",
-      "Identifier": "98419M100",
-      "Weight": "0.03%",
-      "Market Value": "$4226486.32",
-      "Shares Held": "44,104",
-      "Asset Category": "Equity"
-    },
-    {
       "Name": "Block Inc",
       "Ticker": "XYZ",
       "Identifier": "852234103",
       "Weight": "0.06%",
-      "Market Value": "$7978185.36",
+      "Market Value": "$8233976.09",
       "Shares Held": "103,559",
       "Asset Category": "Equity"
     },
@@ -36,7 +27,7 @@
       "Ticker": "YUM",
       "Identifier": "988498101",
       "Weight": "0.07%",
-      "Market Value": "$8779513.84",
+      "Market Value": "$8708048.96",
       "Shares Held": "53,332",
       "Asset Category": "Equity"
     },
@@ -45,7 +36,7 @@
       "Ticker": "ZBH",
       "Identifier": "98956P102",
       "Weight": "0.03%",
-      "Market Value": "$3948418.80",
+      "Market Value": "$3827459.88",
       "Shares Held": "36,324",
       "Asset Category": "Equity"
     },
@@ -54,7 +45,7 @@
       "Ticker": "ZBRA",
       "Identifier": "989207105",
       "Weight": "0.02%",
-      "Market Value": "$2611236.86",
+      "Market Value": "$2621454.95",
       "Shares Held": "7,921",
       "Asset Category": "Equity"
     },
@@ -63,7 +54,7 @@
       "Ticker": "ZTS",
       "Identifier": "98978V103",
       "Weight": "0.05%",
-      "Market Value": "$6612778.80",
+      "Market Value": "$6425003.52",
       "Shares Held": "81,288",
       "Asset Category": "Equity"
     },
@@ -71,9 +62,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "4.04%",
-      "Market Value": "$510185245.81",
-      "Shares Held": "510,185,246",
+      "Weight": "2.04%",
+      "Market Value": "$259759699.53",
+      "Shares Held": "259,759,700",
       "Asset Category": "Cash"
     }
   ]

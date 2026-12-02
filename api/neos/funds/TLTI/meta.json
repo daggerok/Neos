@@ -21,12 +21,12 @@
   },
   "navValue": 42.79,
   "aum": {
-    "display": "$25.24M",
-    "value": 25243504,
+    "display": "$24.86M",
+    "value": 24862482,
     "asOfDate": "Nov 30 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 25243504,
+  "aumValue": 24862482,
   "asOfDate": "Nov 30 2026",
   "inceptionDate": "Dec 10 2024",
   "inceptionDateFundPage": "Dec 10 2024",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.14,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 25243504,
+  "totalNetAssets": 24862482,
   "sharesOutstanding": {
     "display": "590,000",
     "value": 590000,
-    "asOfDate": "Dec 01 2026"
+    "asOfDate": "Dec 02 2026"
   },
   "netAssetsAsOf": "Nov 30 2026",
   "secYieldAsOf": "Oct 31 2026",
@@ -251,40 +251,40 @@
   "returns": {
     "derivedFrom": "official NEOS fund page performance tables (NAV Performance series)",
     "monthEnd": {
-      "asOfDate": "Oct 31 2026",
-      "raw": "2026-10-31",
-      "mo1": 5.31,
-      "mo3": 0.79,
-      "mo6": -1.68,
-      "ytd": -1.44,
-      "yr1": -3.46,
+      "asOfDate": "Nov 30 2026",
+      "raw": "2026-11-30",
+      "mo1": -0.36,
+      "mo3": -0.37,
+      "mo6": -2.68,
+      "ytd": -1.79,
+      "yr1": -4.16,
       "yr3": null,
       "yr5": null,
       "yr10": null,
-      "sinceInception": -1.48,
-      "sinceInceptionCumulative": -2.77,
+      "sinceInception": -1.6,
+      "sinceInceptionCumulative": -3.13,
       "market": {
-        "mo1": 5.13,
-        "mo3": 0.89,
-        "mo6": -1.36,
-        "ytd": -1.33,
-        "sinceInceptionCumulative": -2.7,
-        "yr1": -3.44,
+        "mo1": 2.03,
+        "mo3": 1.94,
+        "mo6": -0.12,
+        "ytd": 0.67,
+        "sinceInceptionCumulative": -0.73,
+        "yr1": -1.85,
         "yr3": null,
         "yr5": null,
-        "sinceInception": -1.44
+        "sinceInception": -0.37
       },
       "benchmarkName": "ICE US Treasury 20+ Year Bond Total Return Index",
       "benchmark": {
-        "mo1": 5.55,
-        "mo3": 0.77,
-        "mo6": -2.11,
-        "ytd": -2.8,
-        "sinceInceptionCumulative": -4.38,
-        "yr1": -5.02,
+        "mo1": 0.03,
+        "mo3": 0.03,
+        "mo6": -2.6,
+        "ytd": -2.77,
+        "sinceInceptionCumulative": -4.35,
+        "yr1": -5.24,
         "yr3": null,
         "yr5": null,
-        "sinceInception": -2.34
+        "sinceInception": -2.23
       }
     },
     "quarterEnd": {
@@ -314,15 +314,15 @@
     }
   },
   "metrics": {
-    "ytd": -1.44,
-    "tr1y": -3.46,
+    "ytd": -1.79,
+    "tr1y": -4.16,
     "tr3y": null,
     "tr5y": null,
     "tr10y": null,
     "cagr3y": null,
     "cagr5y": null,
     "cagr10y": null,
-    "siAnn": -1.48,
+    "siAnn": -1.6,
     "dividendYield": 6.21,
     "dividendYieldText": "6.21%",
     "dividendYieldBasis": "official-distribution-rate",
@@ -333,7 +333,7 @@
     "secYield": 4.85,
     "secYieldText": "4.85%",
     "returnsBasis": "official NEOS fund page NAV total returns (month-end Performance table); 3/5/10 Yr cumulative derived from the published annualized figures",
-    "performanceAsOf": "2026-10-31"
+    "performanceAsOf": "2026-11-30"
   },
   "distributionFrequency": "01 - Monthly",
   "providerCategory": "Enhanced Fixed Income",
@@ -343,8 +343,8 @@
     ],
     "pageSize": 250,
     "totalRows": 8,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "asOfDate": "Dec 02 2026",
+    "asOf": "2026-12-02",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=TLTI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -353,9 +353,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 494,
-    "asOfDate": "Dec 01 2026",
-    "asOf": "2026-12-01",
+    "totalRows": 493,
+    "asOfDate": "Nov 30 2026",
+    "asOf": "2026-11-30",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLTI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

@@ -1,0 +1,53 @@
+{
+  "ticker": "SPYH",
+  "page": 3,
+  "pageSize": 250,
+  "totalRows": 504,
+  "headers": [
+    "Name",
+    "Ticker",
+    "Identifier",
+    "Weight",
+    "Market Value",
+    "Shares Held",
+    "Asset Category"
+  ],
+  "rows": [
+    {
+      "Name": "ZIMMER BIOMET HOLDINGS INC",
+      "Ticker": "ZBH",
+      "Identifier": "98956P102",
+      "Weight": "0.04%",
+      "Market Value": "$13908.84",
+      "Shares Held": "132",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Zebra Technologies Corp",
+      "Ticker": "ZBRA",
+      "Identifier": "989207105",
+      "Weight": "0.02%",
+      "Market Value": "$8935.65",
+      "Shares Held": "27",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Zoetis Inc",
+      "Ticker": "ZTS",
+      "Identifier": "98978V103",
+      "Weight": "0.06%",
+      "Market Value": "$21261.76",
+      "Shares Held": "269",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Cash & Other",
+      "Ticker": "Cash&Other",
+      "Identifier": "Cash&Other",
+      "Weight": "1.57%",
+      "Market Value": "$573017.43",
+      "Shares Held": "573,017",
+      "Asset Category": "Cash"
+    }
+  ]
+}
