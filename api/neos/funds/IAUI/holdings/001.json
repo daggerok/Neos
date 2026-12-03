@@ -17,44 +17,44 @@
       "Name": "GLD 01/15/2027 344 C",
       "Ticker": "2GLD 270115C00344000",
       "Identifier": "2GLD 270115C00344000",
-      "Weight": "-0.53%",
-      "Market Value": "$-2980344.40",
-      "Shares Held": "-4,268",
+      "Weight": "-0.65%",
+      "Market Value": "$-3694398.00",
+      "Shares Held": "-4,227",
       "Asset Category": "Option"
     },
     {
       "Name": "GLD 01/15/2027 353 C",
       "Ticker": "2GLD 270115C00353000",
       "Identifier": "2GLD 270115C00353000",
-      "Weight": "-0.33%",
-      "Market Value": "$-1874377.56",
-      "Shares Held": "-4,268",
+      "Weight": "-0.42%",
+      "Market Value": "$-2400936.00",
+      "Shares Held": "-4,227",
       "Asset Category": "Option"
     },
     {
       "Name": "GLD 01/15/2027 380 C",
       "Ticker": "2GLD 270115C00380000",
       "Identifier": "2GLD 270115C00380000",
-      "Weight": "0.26%",
-      "Market Value": "$1461310.43",
-      "Shares Held": "13,829",
+      "Weight": "0.34%",
+      "Market Value": "$1958099.00",
+      "Shares Held": "13,693",
       "Asset Category": "Option"
     },
     {
       "Name": "GLD 01/15/2027 380 P",
       "Ticker": "2GLD 270115P00380000",
       "Identifier": "2GLD 270115P00380000",
-      "Weight": "-11.75%",
-      "Market Value": "$-66636142.82",
-      "Shares Held": "-13,829",
+      "Weight": "-10.57%",
+      "Market Value": "$-60098577.00",
+      "Shares Held": "-13,693",
       "Asset Category": "Option"
     },
     {
       "Name": "United States Treasury Bill 12/17/2026",
       "Ticker": "912797VH7",
       "Identifier": "912797VH7",
-      "Weight": "91.46%",
-      "Market Value": "$518552067.95",
+      "Weight": "91.20%",
+      "Market Value": "$518613288.99",
       "Shares Held": "519,425,000",
       "Asset Category": "Treasury"
     },
@@ -62,18 +62,18 @@
       "Name": "Goldman Sachs Physical Gold ETF",
       "Ticker": "AAAU",
       "Identifier": "38150K103",
-      "Weight": "18.92%",
-      "Market Value": "$107257493.44",
-      "Shares Held": "3,015,392",
+      "Weight": "18.96%",
+      "Market Value": "$107805727.44",
+      "Shares Held": "2,988,792",
       "Asset Category": "Fund"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.98%",
-      "Market Value": "$11198429.66",
-      "Shares Held": "11,198,430",
+      "Weight": "1.13%",
+      "Market Value": "$6436292.42",
+      "Shares Held": "6,436,292",
       "Asset Category": "Cash"
     }
   ]

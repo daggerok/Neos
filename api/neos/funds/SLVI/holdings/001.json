@@ -17,8 +17,8 @@
       "Name": "SLV 01/15/2027 41 C",
       "Ticker": "2SLV 270115C00041000",
       "Identifier": "2SLV 270115C00041000",
-      "Weight": "-0.89%",
-      "Market Value": "$-59504.50",
+      "Weight": "-1.12%",
+      "Market Value": "$-77386.54",
       "Shares Held": "-341",
       "Asset Category": "Option"
     },
@@ -26,8 +26,8 @@
       "Name": "SLV 01/15/2027 43 C",
       "Ticker": "2SLV 270115C00043000",
       "Identifier": "2SLV 270115C00043000",
-      "Weight": "-0.58%",
-      "Market Value": "$-38747.83",
+      "Weight": "-0.75%",
+      "Market Value": "$-51709.24",
       "Shares Held": "-341",
       "Asset Category": "Option"
     },
@@ -35,8 +35,8 @@
       "Name": "SLV 01/15/2027 55.5 C",
       "Ticker": "2SLV 270115C00055500",
       "Identifier": "2SLV 270115C00055500",
-      "Weight": "0.28%",
-      "Market Value": "$19070.97",
+      "Weight": "0.34%",
+      "Market Value": "$23529.66",
       "Shares Held": "1,389",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "SLV 01/15/2027 55.5 P",
       "Ticker": "2SLV 270115P00055500",
       "Identifier": "2SLV 270115P00055500",
-      "Weight": "-33.80%",
-      "Market Value": "$-2267361.93",
+      "Weight": "-30.48%",
+      "Market Value": "$-2099279.04",
       "Shares Held": "-1,389",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "United States Treasury Bill 12/15/2026",
       "Ticker": "912797WF0",
       "Identifier": "912797WF0",
-      "Weight": "114.59%",
-      "Market Value": "$7686927.49",
+      "Weight": "111.62%",
+      "Market Value": "$7687831.20",
       "Shares Held": "7,698,000",
       "Asset Category": "Treasury"
     },
@@ -62,8 +62,8 @@
       "Name": "iShares Silver Trust",
       "Ticker": "SLV",
       "Identifier": "46428Q109",
-      "Weight": "17.46%",
-      "Market Value": "$1171107.26",
+      "Weight": "17.54%",
+      "Market Value": "$1208023.25",
       "Shares Held": "30,013",
       "Asset Category": "Fund"
     },
@@ -71,9 +71,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "2.93%",
-      "Market Value": "$196403.20",
-      "Shares Held": "196,403",
+      "Weight": "2.85%",
+      "Market Value": "$196289.04",
+      "Shares Held": "196,289",
       "Asset Category": "Cash"
     }
   ]

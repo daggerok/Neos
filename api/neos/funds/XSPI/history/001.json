@@ -2,7 +2,7 @@
   "ticker": "XSPI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 210,
+  "totalRows": 211,
   "headers": [
     "Date",
     "Close",
@@ -11,1263 +11,1269 @@
   ],
   "rows": [
     {
+      "Date": "2026-12-03",
+      "Close": "45.74",
+      "Adj Close": "45.74",
+      "Volume": "59794"
+    },
+    {
       "Date": "2026-12-02",
       "Close": "45.73",
       "Adj Close": "45.73",
-      "Volume": "97858"
+      "Volume": "97900"
     },
     {
       "Date": "2026-12-01",
       "Close": "46.46",
-      "Adj Close": "46.46",
+      "Adj Close": "45.82",
       "Volume": "104100"
     },
     {
       "Date": "2026-11-30",
       "Close": "45.79",
-      "Adj Close": "45.79",
+      "Adj Close": "45.16",
       "Volume": "75000"
     },
     {
       "Date": "2026-11-27",
       "Close": "45.32",
-      "Adj Close": "45.32",
+      "Adj Close": "44.69",
       "Volume": "52400"
     },
     {
       "Date": "2026-11-25",
       "Close": "44.41",
-      "Adj Close": "44.41",
+      "Adj Close": "43.80",
       "Volume": "79100"
     },
     {
       "Date": "2026-11-24",
       "Close": "44.55",
-      "Adj Close": "44.55",
+      "Adj Close": "43.94",
       "Volume": "81700"
     },
     {
       "Date": "2026-11-23",
       "Close": "44.80",
-      "Adj Close": "44.80",
+      "Adj Close": "44.18",
       "Volume": "166600"
     },
     {
       "Date": "2026-11-20",
       "Close": "41.80",
-      "Adj Close": "41.80",
+      "Adj Close": "41.22",
       "Volume": "184500"
     },
     {
       "Date": "2026-11-19",
       "Close": "44.30",
-      "Adj Close": "44.30",
+      "Adj Close": "43.69",
       "Volume": "121000"
     },
     {
       "Date": "2026-11-18",
       "Close": "45.64",
-      "Adj Close": "45.64",
+      "Adj Close": "45.01",
       "Volume": "83400"
     },
     {
       "Date": "2026-11-17",
       "Close": "45.69",
-      "Adj Close": "45.69",
+      "Adj Close": "45.06",
       "Volume": "86100"
     },
     {
       "Date": "2026-11-16",
       "Close": "46.38",
-      "Adj Close": "46.38",
+      "Adj Close": "45.74",
       "Volume": "89100"
     },
     {
       "Date": "2026-11-13",
       "Close": "47.60",
-      "Adj Close": "47.60",
+      "Adj Close": "46.94",
       "Volume": "37600"
     },
     {
       "Date": "2026-11-12",
       "Close": "47.85",
-      "Adj Close": "47.85",
+      "Adj Close": "47.19",
       "Volume": "60300"
     },
     {
       "Date": "2026-11-11",
       "Close": "48.04",
-      "Adj Close": "48.04",
+      "Adj Close": "47.38",
       "Volume": "83100"
     },
     {
       "Date": "2026-11-10",
       "Close": "47.30",
-      "Adj Close": "47.30",
+      "Adj Close": "46.65",
       "Volume": "67500"
     },
     {
       "Date": "2026-11-09",
       "Close": "47.40",
-      "Adj Close": "47.40",
+      "Adj Close": "46.75",
       "Volume": "74100"
     },
     {
       "Date": "2026-11-06",
       "Close": "46.00",
-      "Adj Close": "46.00",
+      "Adj Close": "45.37",
       "Volume": "137200"
     },
     {
       "Date": "2026-11-05",
       "Close": "45.97",
-      "Adj Close": "45.97",
+      "Adj Close": "45.34",
       "Volume": "265300"
     },
     {
       "Date": "2026-11-04",
       "Close": "48.43",
-      "Adj Close": "48.43",
+      "Adj Close": "47.76",
       "Volume": "100600"
     },
     {
       "Date": "2026-11-03",
       "Close": "48.21",
-      "Adj Close": "47.54",
+      "Adj Close": "46.88",
       "Volume": "111300"
     },
     {
       "Date": "2026-11-02",
       "Close": "48.06",
-      "Adj Close": "47.39",
+      "Adj Close": "46.74",
       "Volume": "131200"
     },
     {
       "Date": "2026-10-30",
       "Close": "48.34",
-      "Adj Close": "47.67",
+      "Adj Close": "47.01",
       "Volume": "144600"
     },
     {
       "Date": "2026-10-29",
       "Close": "49.59",
-      "Adj Close": "48.90",
+      "Adj Close": "48.22",
       "Volume": "81800"
     },
     {
       "Date": "2026-10-28",
       "Close": "49.76",
-      "Adj Close": "49.07",
+      "Adj Close": "48.39",
       "Volume": "46700"
     },
     {
       "Date": "2026-10-27",
       "Close": "49.50",
-      "Adj Close": "48.81",
+      "Adj Close": "48.14",
       "Volume": "101600"
     },
     {
       "Date": "2026-10-26",
       "Close": "49.15",
-      "Adj Close": "48.46",
+      "Adj Close": "47.80",
       "Volume": "315300"
     },
     {
       "Date": "2026-10-23",
       "Close": "48.73",
-      "Adj Close": "48.05",
+      "Adj Close": "47.39",
       "Volume": "96100"
     },
     {
       "Date": "2026-10-22",
       "Close": "49.00",
-      "Adj Close": "48.32",
+      "Adj Close": "47.65",
       "Volume": "80400"
     },
     {
       "Date": "2026-10-21",
       "Close": "49.82",
-      "Adj Close": "49.13",
+      "Adj Close": "48.45",
       "Volume": "92300"
     },
     {
       "Date": "2026-10-20",
       "Close": "49.52",
-      "Adj Close": "48.83",
+      "Adj Close": "48.16",
       "Volume": "131200"
     },
     {
       "Date": "2026-10-19",
       "Close": "49.32",
-      "Adj Close": "48.63",
+      "Adj Close": "47.96",
       "Volume": "271700"
     },
     {
       "Date": "2026-10-16",
       "Close": "49.02",
-      "Adj Close": "48.34",
+      "Adj Close": "47.67",
       "Volume": "80100"
     },
     {
       "Date": "2026-10-15",
       "Close": "49.69",
-      "Adj Close": "49.00",
+      "Adj Close": "48.32",
       "Volume": "73700"
     },
     {
       "Date": "2026-10-14",
       "Close": "49.46",
-      "Adj Close": "48.77",
+      "Adj Close": "48.10",
       "Volume": "82000"
     },
     {
       "Date": "2026-10-13",
       "Close": "50.08",
-      "Adj Close": "49.38",
+      "Adj Close": "48.70",
       "Volume": "77200"
     },
     {
       "Date": "2026-10-12",
       "Close": "50.08",
-      "Adj Close": "49.38",
+      "Adj Close": "48.70",
       "Volume": "85300"
     },
     {
       "Date": "2026-10-09",
       "Close": "50.06",
-      "Adj Close": "49.36",
+      "Adj Close": "48.68",
       "Volume": "86600"
     },
     {
       "Date": "2026-10-08",
       "Close": "49.75",
-      "Adj Close": "49.06",
+      "Adj Close": "48.38",
       "Volume": "70500"
     },
     {
       "Date": "2026-10-07",
       "Close": "49.97",
-      "Adj Close": "49.27",
+      "Adj Close": "48.59",
       "Volume": "69400"
     },
     {
       "Date": "2026-10-06",
       "Close": "50.79",
-      "Adj Close": "49.39",
+      "Adj Close": "48.70",
       "Volume": "91900"
     },
     {
       "Date": "2026-10-05",
       "Close": "50.54",
-      "Adj Close": "49.14",
+      "Adj Close": "48.46",
       "Volume": "140700"
     },
     {
       "Date": "2026-10-02",
       "Close": "50.11",
-      "Adj Close": "48.72",
+      "Adj Close": "48.05",
       "Volume": "64300"
     },
     {
       "Date": "2026-10-01",
       "Close": "49.66",
-      "Adj Close": "48.29",
+      "Adj Close": "47.62",
       "Volume": "78900"
     },
     {
       "Date": "2026-09-30",
       "Close": "49.58",
-      "Adj Close": "48.21",
+      "Adj Close": "47.54",
       "Volume": "77600"
     },
     {
       "Date": "2026-09-29",
       "Close": "49.67",
-      "Adj Close": "48.30",
+      "Adj Close": "47.63",
       "Volume": "90100"
     },
     {
       "Date": "2026-09-28",
       "Close": "49.79",
-      "Adj Close": "48.41",
+      "Adj Close": "47.75",
       "Volume": "90100"
     },
     {
       "Date": "2026-09-25",
       "Close": "50.25",
-      "Adj Close": "48.86",
+      "Adj Close": "48.19",
       "Volume": "72100"
     },
     {
       "Date": "2026-09-24",
       "Close": "49.95",
-      "Adj Close": "48.57",
+      "Adj Close": "47.90",
       "Volume": "49600"
     },
     {
       "Date": "2026-09-23",
       "Close": "49.89",
-      "Adj Close": "48.51",
+      "Adj Close": "47.84",
       "Volume": "54600"
     },
     {
       "Date": "2026-09-22",
       "Close": "50.31",
-      "Adj Close": "48.92",
+      "Adj Close": "48.24",
       "Volume": "85400"
     },
     {
       "Date": "2026-09-21",
       "Close": "50.35",
-      "Adj Close": "48.96",
+      "Adj Close": "48.28",
       "Volume": "57300"
     },
     {
       "Date": "2026-09-18",
       "Close": "49.42",
-      "Adj Close": "48.05",
+      "Adj Close": "47.39",
       "Volume": "77400"
     },
     {
       "Date": "2026-09-17",
       "Close": "49.37",
-      "Adj Close": "48.01",
+      "Adj Close": "47.34",
       "Volume": "37900"
     },
     {
       "Date": "2026-09-16",
       "Close": "48.64",
-      "Adj Close": "47.30",
+      "Adj Close": "46.64",
       "Volume": "59400"
     },
     {
       "Date": "2026-09-15",
       "Close": "48.91",
-      "Adj Close": "47.56",
+      "Adj Close": "46.90",
       "Volume": "38200"
     },
     {
       "Date": "2026-09-14",
       "Close": "49.11",
-      "Adj Close": "47.75",
+      "Adj Close": "47.09",
       "Volume": "46500"
     },
     {
       "Date": "2026-09-11",
       "Close": "49.41",
-      "Adj Close": "48.04",
+      "Adj Close": "47.38",
       "Volume": "33600"
     },
     {
       "Date": "2026-09-10",
       "Close": "48.88",
-      "Adj Close": "47.53",
+      "Adj Close": "46.87",
       "Volume": "55200"
     },
     {
       "Date": "2026-09-09",
       "Close": "49.20",
-      "Adj Close": "47.84",
+      "Adj Close": "47.18",
       "Volume": "41600"
     },
     {
       "Date": "2026-09-08",
       "Close": "49.43",
-      "Adj Close": "48.06",
+      "Adj Close": "47.40",
       "Volume": "69300"
     },
     {
       "Date": "2026-09-04",
       "Close": "49.77",
-      "Adj Close": "48.39",
+      "Adj Close": "47.73",
       "Volume": "82500"
     },
     {
       "Date": "2026-09-03",
       "Close": "49.93",
-      "Adj Close": "48.55",
+      "Adj Close": "47.88",
       "Volume": "353600"
     },
     {
       "Date": "2026-09-02",
       "Close": "49.37",
-      "Adj Close": "48.01",
+      "Adj Close": "47.34",
       "Volume": "60200"
     },
     {
       "Date": "2026-09-01",
       "Close": "49.80",
-      "Adj Close": "47.74",
+      "Adj Close": "47.08",
       "Volume": "109600"
     },
     {
       "Date": "2026-08-31",
       "Close": "50.22",
-      "Adj Close": "48.14",
+      "Adj Close": "47.48",
       "Volume": "92200"
     },
     {
       "Date": "2026-08-28",
       "Close": "50.35",
-      "Adj Close": "48.27",
+      "Adj Close": "47.60",
       "Volume": "97400"
     },
     {
       "Date": "2026-08-27",
       "Close": "50.42",
-      "Adj Close": "48.33",
+      "Adj Close": "47.67",
       "Volume": "104100"
     },
     {
       "Date": "2026-08-26",
       "Close": "50.05",
-      "Adj Close": "47.98",
+      "Adj Close": "47.32",
       "Volume": "93600"
     },
     {
       "Date": "2026-08-25",
       "Close": "50.04",
-      "Adj Close": "47.97",
+      "Adj Close": "47.31",
       "Volume": "122500"
     },
     {
       "Date": "2026-08-24",
       "Close": "49.86",
-      "Adj Close": "47.80",
+      "Adj Close": "47.14",
       "Volume": "76200"
     },
     {
       "Date": "2026-08-21",
       "Close": "50.01",
-      "Adj Close": "47.94",
+      "Adj Close": "47.28",
       "Volume": "65200"
     },
     {
       "Date": "2026-08-20",
       "Close": "49.72",
-      "Adj Close": "47.66",
+      "Adj Close": "47.01",
       "Volume": "105800"
     },
     {
       "Date": "2026-08-19",
       "Close": "50.14",
-      "Adj Close": "48.07",
+      "Adj Close": "47.40",
       "Volume": "62900"
     },
     {
       "Date": "2026-08-18",
       "Close": "50.03",
-      "Adj Close": "47.96",
+      "Adj Close": "47.30",
       "Volume": "37800"
     },
     {
       "Date": "2026-08-17",
       "Close": "50.42",
-      "Adj Close": "48.33",
+      "Adj Close": "47.67",
       "Volume": "61300"
     },
     {
       "Date": "2026-08-14",
       "Close": "50.56",
-      "Adj Close": "48.47",
+      "Adj Close": "47.80",
       "Volume": "49700"
     },
     {
       "Date": "2026-08-13",
       "Close": "50.62",
-      "Adj Close": "48.53",
+      "Adj Close": "47.86",
       "Volume": "80800"
     },
     {
       "Date": "2026-08-12",
       "Close": "50.26",
-      "Adj Close": "48.18",
+      "Adj Close": "47.52",
       "Volume": "37200"
     },
     {
       "Date": "2026-08-11",
       "Close": "50.10",
-      "Adj Close": "48.03",
+      "Adj Close": "47.36",
       "Volume": "26900"
     },
     {
       "Date": "2026-08-10",
       "Close": "50.27",
-      "Adj Close": "48.19",
+      "Adj Close": "47.53",
       "Volume": "50600"
     },
     {
       "Date": "2026-08-07",
       "Close": "50.21",
-      "Adj Close": "48.13",
+      "Adj Close": "47.47",
       "Volume": "47000"
     },
     {
       "Date": "2026-08-06",
       "Close": "49.99",
-      "Adj Close": "47.92",
+      "Adj Close": "47.26",
       "Volume": "50700"
     },
     {
       "Date": "2026-08-05",
       "Close": "49.97",
-      "Adj Close": "47.90",
+      "Adj Close": "47.24",
       "Volume": "58600"
     },
     {
       "Date": "2026-08-04",
       "Close": "50.82",
-      "Adj Close": "48.05",
+      "Adj Close": "47.38",
       "Volume": "135500"
     },
     {
       "Date": "2026-08-03",
       "Close": "50.04",
-      "Adj Close": "47.31",
+      "Adj Close": "46.66",
       "Volume": "83200"
     },
     {
       "Date": "2026-07-31",
       "Close": "49.31",
-      "Adj Close": "46.62",
+      "Adj Close": "45.98",
       "Volume": "72900"
     },
     {
       "Date": "2026-07-30",
       "Close": "48.74",
-      "Adj Close": "46.08",
+      "Adj Close": "45.45",
       "Volume": "285700"
     },
     {
       "Date": "2026-07-29",
       "Close": "47.59",
-      "Adj Close": "44.99",
+      "Adj Close": "44.37",
       "Volume": "51900"
     },
     {
       "Date": "2026-07-28",
       "Close": "48.66",
-      "Adj Close": "46.01",
+      "Adj Close": "45.37",
       "Volume": "52700"
     },
     {
       "Date": "2026-07-27",
       "Close": "48.50",
-      "Adj Close": "45.85",
+      "Adj Close": "45.22",
       "Volume": "33700"
     },
     {
       "Date": "2026-07-24",
       "Close": "48.41",
-      "Adj Close": "45.77",
+      "Adj Close": "45.14",
       "Volume": "36900"
     },
     {
       "Date": "2026-07-23",
       "Close": "48.40",
-      "Adj Close": "45.76",
+      "Adj Close": "45.13",
       "Volume": "71900"
     },
     {
       "Date": "2026-07-22",
       "Close": "49.27",
-      "Adj Close": "46.58",
+      "Adj Close": "45.94",
       "Volume": "31700"
     },
     {
       "Date": "2026-07-21",
       "Close": "49.28",
-      "Adj Close": "46.59",
+      "Adj Close": "45.95",
       "Volume": "20500"
     },
     {
       "Date": "2026-07-20",
       "Close": "48.66",
-      "Adj Close": "46.01",
+      "Adj Close": "45.37",
       "Volume": "37600"
     },
     {
       "Date": "2026-07-17",
       "Close": "48.84",
-      "Adj Close": "46.18",
+      "Adj Close": "45.54",
       "Volume": "44000"
     },
     {
       "Date": "2026-07-16",
       "Close": "49.36",
-      "Adj Close": "46.67",
+      "Adj Close": "46.02",
       "Volume": "58500"
     },
     {
       "Date": "2026-07-15",
       "Close": "49.65",
-      "Adj Close": "46.94",
+      "Adj Close": "46.29",
       "Volume": "29000"
     },
     {
       "Date": "2026-07-14",
       "Close": "49.37",
-      "Adj Close": "46.68",
+      "Adj Close": "46.03",
       "Volume": "34700"
     },
     {
       "Date": "2026-07-13",
       "Close": "49.36",
-      "Adj Close": "46.67",
+      "Adj Close": "46.02",
       "Volume": "41000"
     },
     {
       "Date": "2026-07-10",
       "Close": "49.66",
-      "Adj Close": "46.95",
+      "Adj Close": "46.30",
       "Volume": "60700"
     },
     {
       "Date": "2026-07-09",
       "Close": "49.36",
-      "Adj Close": "46.67",
+      "Adj Close": "46.02",
       "Volume": "73700"
     },
     {
       "Date": "2026-07-08",
       "Close": "48.95",
-      "Adj Close": "46.28",
+      "Adj Close": "45.64",
       "Volume": "67300"
     },
     {
       "Date": "2026-07-07",
       "Close": "49.81",
-      "Adj Close": "46.43",
+      "Adj Close": "45.79",
       "Volume": "86200"
     },
     {
       "Date": "2026-07-06",
       "Close": "50.11",
-      "Adj Close": "46.71",
+      "Adj Close": "46.07",
       "Volume": "110400"
     },
     {
       "Date": "2026-07-02",
       "Close": "49.68",
-      "Adj Close": "46.31",
+      "Adj Close": "45.67",
       "Volume": "61200"
     },
     {
       "Date": "2026-07-01",
       "Close": "49.63",
-      "Adj Close": "46.26",
+      "Adj Close": "45.62",
       "Volume": "67300"
     },
     {
       "Date": "2026-06-30",
       "Close": "49.73",
-      "Adj Close": "46.36",
+      "Adj Close": "45.72",
       "Volume": "67700"
     },
     {
       "Date": "2026-06-29",
       "Close": "49.20",
-      "Adj Close": "45.86",
+      "Adj Close": "45.23",
       "Volume": "82100"
     },
     {
       "Date": "2026-06-26",
       "Close": "48.31",
-      "Adj Close": "45.03",
+      "Adj Close": "44.41",
       "Volume": "55700"
     },
     {
       "Date": "2026-06-25",
       "Close": "48.35",
-      "Adj Close": "45.07",
+      "Adj Close": "44.45",
       "Volume": "55900"
     },
     {
       "Date": "2026-06-24",
       "Close": "48.41",
-      "Adj Close": "45.13",
+      "Adj Close": "44.50",
       "Volume": "58400"
     },
     {
       "Date": "2026-06-23",
       "Close": "48.57",
-      "Adj Close": "45.27",
+      "Adj Close": "44.65",
       "Volume": "62300"
     },
     {
       "Date": "2026-06-22",
       "Close": "49.42",
-      "Adj Close": "46.07",
+      "Adj Close": "45.43",
       "Volume": "124000"
     },
     {
       "Date": "2026-06-18",
       "Close": "49.71",
-      "Adj Close": "46.34",
+      "Adj Close": "45.70",
       "Volume": "40200"
     },
     {
       "Date": "2026-06-17",
       "Close": "48.96",
-      "Adj Close": "45.64",
+      "Adj Close": "45.01",
       "Volume": "90300"
     },
     {
       "Date": "2026-06-16",
       "Close": "49.77",
-      "Adj Close": "46.39",
+      "Adj Close": "45.75",
       "Volume": "24500"
     },
     {
       "Date": "2026-06-15",
       "Close": "49.98",
-      "Adj Close": "46.59",
+      "Adj Close": "45.95",
       "Volume": "95600"
     },
     {
       "Date": "2026-06-12",
       "Close": "48.98",
-      "Adj Close": "45.66",
+      "Adj Close": "45.03",
       "Volume": "35100"
     },
     {
       "Date": "2026-06-11",
       "Close": "48.66",
-      "Adj Close": "45.36",
+      "Adj Close": "44.73",
       "Volume": "97900"
     },
     {
       "Date": "2026-06-10",
       "Close": "47.68",
-      "Adj Close": "44.45",
+      "Adj Close": "43.83",
       "Volume": "51600"
     },
     {
       "Date": "2026-06-09",
       "Close": "48.55",
-      "Adj Close": "45.26",
+      "Adj Close": "44.63",
       "Volume": "59300"
     },
     {
       "Date": "2026-06-08",
       "Close": "48.74",
-      "Adj Close": "45.43",
+      "Adj Close": "44.81",
       "Volume": "37500"
     },
     {
       "Date": "2026-06-05",
       "Close": "48.65",
-      "Adj Close": "45.35",
+      "Adj Close": "44.72",
       "Volume": "65000"
     },
     {
       "Date": "2026-06-04",
       "Close": "50.22",
-      "Adj Close": "46.81",
+      "Adj Close": "46.17",
       "Volume": "37500"
     },
     {
       "Date": "2026-06-03",
       "Close": "49.99",
-      "Adj Close": "46.60",
+      "Adj Close": "45.96",
       "Volume": "79700"
     },
     {
       "Date": "2026-06-02",
       "Close": "51.15",
-      "Adj Close": "47.02",
+      "Adj Close": "46.37",
       "Volume": "97900"
     },
     {
       "Date": "2026-06-01",
       "Close": "51.04",
-      "Adj Close": "46.91",
+      "Adj Close": "46.27",
       "Volume": "131200"
     },
     {
       "Date": "2026-05-29",
       "Close": "50.88",
-      "Adj Close": "46.77",
+      "Adj Close": "46.12",
       "Volume": "92100"
     },
     {
       "Date": "2026-05-28",
       "Close": "50.86",
-      "Adj Close": "46.75",
+      "Adj Close": "46.10",
       "Volume": "49000"
     },
     {
       "Date": "2026-05-27",
       "Close": "50.56",
-      "Adj Close": "46.47",
+      "Adj Close": "45.83",
       "Volume": "53200"
     },
     {
       "Date": "2026-05-26",
       "Close": "50.58",
-      "Adj Close": "46.49",
+      "Adj Close": "45.85",
       "Volume": "80500"
     },
     {
       "Date": "2026-05-22",
       "Close": "50.21",
-      "Adj Close": "46.15",
+      "Adj Close": "45.51",
       "Volume": "71200"
     },
     {
       "Date": "2026-05-21",
       "Close": "49.85",
-      "Adj Close": "45.82",
+      "Adj Close": "45.19",
       "Volume": "35500"
     },
     {
       "Date": "2026-05-20",
       "Close": "49.88",
-      "Adj Close": "45.85",
+      "Adj Close": "45.22",
       "Volume": "30000"
     },
     {
       "Date": "2026-05-19",
       "Close": "49.36",
-      "Adj Close": "45.37",
+      "Adj Close": "44.74",
       "Volume": "28800"
     },
     {
       "Date": "2026-05-18",
       "Close": "49.67",
-      "Adj Close": "45.65",
+      "Adj Close": "45.02",
       "Volume": "71000"
     },
     {
       "Date": "2026-05-15",
       "Close": "49.65",
-      "Adj Close": "45.64",
+      "Adj Close": "45.01",
       "Volume": "58100"
     },
     {
       "Date": "2026-05-14",
       "Close": "50.26",
-      "Adj Close": "46.20",
+      "Adj Close": "45.56",
       "Volume": "30000"
     },
     {
       "Date": "2026-05-13",
       "Close": "49.82",
-      "Adj Close": "45.79",
+      "Adj Close": "45.16",
       "Volume": "20100"
     },
     {
       "Date": "2026-05-12",
       "Close": "49.56",
-      "Adj Close": "45.55",
+      "Adj Close": "44.93",
       "Volume": "53200"
     },
     {
       "Date": "2026-05-11",
       "Close": "49.68",
-      "Adj Close": "45.66",
+      "Adj Close": "45.03",
       "Volume": "57600"
     },
     {
       "Date": "2026-05-08",
       "Close": "49.43",
-      "Adj Close": "45.43",
+      "Adj Close": "44.81",
       "Volume": "43900"
     },
     {
       "Date": "2026-05-07",
       "Close": "49.05",
-      "Adj Close": "45.08",
+      "Adj Close": "44.46",
       "Volume": "97500"
     },
     {
       "Date": "2026-05-06",
       "Close": "49.24",
-      "Adj Close": "45.26",
+      "Adj Close": "44.64",
       "Volume": "95600"
     },
     {
       "Date": "2026-05-05",
       "Close": "49.32",
-      "Adj Close": "44.71",
+      "Adj Close": "44.09",
       "Volume": "91600"
     },
     {
       "Date": "2026-05-04",
       "Close": "48.92",
-      "Adj Close": "44.34",
+      "Adj Close": "43.73",
       "Volume": "144100"
     },
     {
       "Date": "2026-05-01",
       "Close": "49.17",
-      "Adj Close": "44.57",
+      "Adj Close": "43.95",
       "Volume": "73900"
     },
     {
       "Date": "2026-04-30",
       "Close": "48.96",
-      "Adj Close": "44.38",
+      "Adj Close": "43.77",
       "Volume": "33700"
     },
     {
       "Date": "2026-04-29",
       "Close": "48.64",
-      "Adj Close": "44.09",
+      "Adj Close": "43.48",
       "Volume": "22900"
     },
     {
       "Date": "2026-04-28",
       "Close": "48.58",
-      "Adj Close": "44.03",
+      "Adj Close": "43.43",
       "Volume": "28700"
     },
     {
       "Date": "2026-04-27",
       "Close": "48.72",
-      "Adj Close": "44.16",
+      "Adj Close": "43.55",
       "Volume": "48800"
     },
     {
       "Date": "2026-04-24",
       "Close": "48.65",
-      "Adj Close": "44.10",
+      "Adj Close": "43.49",
       "Volume": "46300"
     },
     {
       "Date": "2026-04-23",
       "Close": "48.33",
-      "Adj Close": "43.81",
+      "Adj Close": "43.20",
       "Volume": "34900"
     },
     {
       "Date": "2026-04-22",
       "Close": "48.38",
-      "Adj Close": "43.85",
+      "Adj Close": "43.25",
       "Volume": "21500"
     },
     {
       "Date": "2026-04-21",
       "Close": "48.02",
-      "Adj Close": "43.53",
+      "Adj Close": "42.93",
       "Volume": "82800"
     },
     {
       "Date": "2026-04-20",
       "Close": "48.33",
-      "Adj Close": "43.81",
+      "Adj Close": "43.20",
       "Volume": "27000"
     },
     {
       "Date": "2026-04-17",
       "Close": "48.43",
-      "Adj Close": "43.90",
+      "Adj Close": "43.29",
       "Volume": "31000"
     },
     {
       "Date": "2026-04-16",
       "Close": "47.95",
-      "Adj Close": "43.46",
+      "Adj Close": "42.86",
       "Volume": "39900"
     },
     {
       "Date": "2026-04-15",
       "Close": "47.83",
-      "Adj Close": "43.35",
+      "Adj Close": "42.76",
       "Volume": "32200"
     },
     {
       "Date": "2026-04-14",
       "Close": "47.52",
-      "Adj Close": "43.07",
+      "Adj Close": "42.48",
       "Volume": "32700"
     },
     {
       "Date": "2026-04-13",
       "Close": "46.97",
-      "Adj Close": "42.58",
+      "Adj Close": "41.99",
       "Volume": "30400"
     },
     {
       "Date": "2026-04-10",
       "Close": "46.48",
-      "Adj Close": "42.13",
+      "Adj Close": "41.55",
       "Volume": "42400"
     },
     {
       "Date": "2026-04-09",
       "Close": "46.60",
-      "Adj Close": "42.24",
+      "Adj Close": "41.66",
       "Volume": "17700"
     },
     {
       "Date": "2026-04-08",
       "Close": "46.20",
-      "Adj Close": "41.88",
+      "Adj Close": "41.30",
       "Volume": "51800"
     },
     {
       "Date": "2026-04-07",
       "Close": "45.56",
-      "Adj Close": "40.72",
+      "Adj Close": "40.16",
       "Volume": "37700"
     },
     {
       "Date": "2026-04-06",
       "Close": "45.54",
-      "Adj Close": "40.70",
+      "Adj Close": "40.14",
       "Volume": "67000"
     },
     {
       "Date": "2026-04-02",
       "Close": "45.19",
-      "Adj Close": "40.39",
+      "Adj Close": "39.83",
       "Volume": "28200"
     },
     {
       "Date": "2026-04-01",
       "Close": "45.28",
-      "Adj Close": "40.47",
+      "Adj Close": "39.91",
       "Volume": "23900"
     },
     {
       "Date": "2026-03-31",
       "Close": "44.85",
-      "Adj Close": "40.08",
+      "Adj Close": "39.53",
       "Volume": "18400"
     },
     {
       "Date": "2026-03-30",
       "Close": "42.99",
-      "Adj Close": "38.42",
+      "Adj Close": "37.89",
       "Volume": "17500"
     },
     {
       "Date": "2026-03-27",
       "Close": "43.27",
-      "Adj Close": "38.67",
+      "Adj Close": "38.14",
       "Volume": "21600"
     },
     {
       "Date": "2026-03-26",
       "Close": "44.37",
-      "Adj Close": "39.66",
+      "Adj Close": "39.11",
       "Volume": "23600"
     },
     {
       "Date": "2026-03-25",
       "Close": "45.50",
-      "Adj Close": "40.67",
+      "Adj Close": "40.10",
       "Volume": "48000"
     },
     {
       "Date": "2026-03-24",
       "Close": "45.11",
-      "Adj Close": "40.32",
+      "Adj Close": "39.76",
       "Volume": "10100"
     },
     {
       "Date": "2026-03-23",
       "Close": "45.43",
-      "Adj Close": "40.60",
+      "Adj Close": "40.04",
       "Volume": "20000"
     },
     {
       "Date": "2026-03-20",
       "Close": "44.80",
-      "Adj Close": "40.04",
+      "Adj Close": "39.49",
       "Volume": "35300"
     },
     {
       "Date": "2026-03-19",
       "Close": "45.68",
-      "Adj Close": "40.83",
+      "Adj Close": "40.26",
       "Volume": "18800"
     },
     {
       "Date": "2026-03-18",
       "Close": "45.98",
-      "Adj Close": "41.09",
+      "Adj Close": "40.53",
       "Volume": "20900"
     },
     {
       "Date": "2026-03-17",
       "Close": "46.74",
-      "Adj Close": "41.77",
+      "Adj Close": "41.20",
       "Volume": "13700"
     },
     {
       "Date": "2026-03-16",
       "Close": "46.55",
-      "Adj Close": "41.60",
+      "Adj Close": "41.03",
       "Volume": "18300"
     },
     {
       "Date": "2026-03-13",
       "Close": "45.86",
-      "Adj Close": "40.99",
+      "Adj Close": "40.42",
       "Volume": "33900"
     },
     {
       "Date": "2026-03-12",
       "Close": "46.26",
-      "Adj Close": "41.34",
+      "Adj Close": "40.77",
       "Volume": "25900"
     },
     {
       "Date": "2026-03-11",
       "Close": "47.19",
-      "Adj Close": "42.18",
+      "Adj Close": "41.59",
       "Volume": "30800"
     },
     {
       "Date": "2026-03-10",
       "Close": "47.17",
-      "Adj Close": "42.16",
+      "Adj Close": "41.58",
       "Volume": "25000"
     },
     {
       "Date": "2026-03-09",
       "Close": "47.26",
-      "Adj Close": "42.24",
+      "Adj Close": "41.66",
       "Volume": "23900"
     },
     {
       "Date": "2026-03-06",
       "Close": "46.79",
-      "Adj Close": "41.82",
+      "Adj Close": "41.24",
       "Volume": "43400"
     },
     {
       "Date": "2026-03-05",
       "Close": "47.63",
-      "Adj Close": "42.57",
+      "Adj Close": "41.98",
       "Volume": "50600"
     },
     {
       "Date": "2026-03-04",
       "Close": "47.98",
-      "Adj Close": "42.88",
+      "Adj Close": "42.29",
       "Volume": "35900"
     },
     {
       "Date": "2026-03-03",
       "Close": "48.29",
-      "Adj Close": "42.55",
+      "Adj Close": "41.96",
       "Volume": "80000"
     },
     {
       "Date": "2026-03-02",
       "Close": "48.77",
-      "Adj Close": "42.97",
+      "Adj Close": "42.38",
       "Volume": "30500"
     },
     {
       "Date": "2026-02-27",
       "Close": "48.69",
-      "Adj Close": "42.90",
+      "Adj Close": "42.31",
       "Volume": "42700"
     },
     {
       "Date": "2026-02-26",
       "Close": "48.94",
-      "Adj Close": "43.12",
+      "Adj Close": "42.53",
       "Volume": "34100"
     },
     {
       "Date": "2026-02-25",
       "Close": "49.31",
-      "Adj Close": "43.45",
+      "Adj Close": "42.85",
       "Volume": "80200"
     },
     {
       "Date": "2026-02-24",
       "Close": "48.78",
-      "Adj Close": "42.98",
+      "Adj Close": "42.39",
       "Volume": "26900"
     },
     {
       "Date": "2026-02-23",
       "Close": "48.23",
-      "Adj Close": "42.50",
+      "Adj Close": "41.91",
       "Volume": "29100"
     },
     {
       "Date": "2026-02-20",
       "Close": "48.91",
-      "Adj Close": "43.10",
+      "Adj Close": "42.50",
       "Volume": "29300"
     },
     {
       "Date": "2026-02-19",
       "Close": "48.55",
-      "Adj Close": "42.78",
+      "Adj Close": "42.19",
       "Volume": "37000"
     },
     {
       "Date": "2026-02-18",
       "Close": "48.70",
-      "Adj Close": "42.91",
+      "Adj Close": "42.32",
       "Volume": "20500"
     },
     {
       "Date": "2026-02-17",
       "Close": "48.30",
-      "Adj Close": "42.56",
+      "Adj Close": "41.97",
       "Volume": "23300"
     },
     {
       "Date": "2026-02-13",
       "Close": "48.19",
-      "Adj Close": "42.46",
+      "Adj Close": "41.88",
       "Volume": "15500"
     },
     {
       "Date": "2026-02-12",
       "Close": "48.17",
-      "Adj Close": "42.44",
+      "Adj Close": "41.86",
       "Volume": "38200"
     },
     {
       "Date": "2026-02-11",
       "Close": "49.17",
-      "Adj Close": "43.32",
+      "Adj Close": "42.73",
       "Volume": "42100"
     },
     {
       "Date": "2026-02-10",
       "Close": "49.14",
-      "Adj Close": "43.30",
+      "Adj Close": "42.70",
       "Volume": "33200"
     },
     {
       "Date": "2026-02-09",
       "Close": "49.33",
-      "Adj Close": "43.47",
+      "Adj Close": "42.87",
       "Volume": "32100"
     },
     {
       "Date": "2026-02-06",
       "Close": "49.09",
-      "Adj Close": "43.25",
+      "Adj Close": "42.66",
       "Volume": "37800"
     },
     {
       "Date": "2026-02-05",
       "Close": "47.84",
-      "Adj Close": "42.15",
+      "Adj Close": "41.57",
       "Volume": "13200"
     },
     {
       "Date": "2026-02-04",
       "Close": "48.60",
-      "Adj Close": "42.82",
+      "Adj Close": "42.23",
       "Volume": "33300"
     },
     {
       "Date": "2026-02-03",
       "Close": "49.57",
-      "Adj Close": "43.06",
+      "Adj Close": "42.47",
       "Volume": "48300"
     }
   ]

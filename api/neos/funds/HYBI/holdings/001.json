@@ -18,7 +18,7 @@
       "Ticker": "912797WZ6",
       "Identifier": "912797WZ6",
       "Weight": "98.04%",
-      "Market Value": "$201591503.75",
+      "Market Value": "$201607194.96",
       "Shares Held": "203,371,000",
       "Asset Category": "Treasury"
     },
@@ -26,8 +26,8 @@
       "Name": "SPXW US 12/10/26 P6375",
       "Ticker": "SPXW 261210P06375000",
       "Identifier": "SPXW 261210P06375000",
-      "Weight": "0.01%",
-      "Market Value": "$15200.00",
+      "Weight": "0.00%",
+      "Market Value": "$8312.50",
       "Shares Held": "95",
       "Asset Category": "Option"
     },
@@ -35,8 +35,8 @@
       "Name": "SPXW US 12/10/26 P6475",
       "Ticker": "SPXW 261210P06475000",
       "Identifier": "SPXW 261210P06475000",
-      "Weight": "0.01%",
-      "Market Value": "$17812.50",
+      "Weight": "0.00%",
+      "Market Value": "$9737.50",
       "Shares Held": "95",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "SPXW US 12/10/26 P6500",
       "Ticker": "SPXW 261210P06500000",
       "Identifier": "SPXW 261210P06500000",
-      "Weight": "0.01%",
-      "Market Value": "$18762.50",
+      "Weight": "0.00%",
+      "Market Value": "$10212.50",
       "Shares Held": "95",
       "Asset Category": "Option"
     },
@@ -54,7 +54,7 @@
       "Ticker": "SPXW 261210P06670000",
       "Identifier": "SPXW 261210P06670000",
       "Weight": "-0.01%",
-      "Market Value": "$-25650.00",
+      "Market Value": "$-14962.50",
       "Shares Held": "-95",
       "Asset Category": "Option"
     },
@@ -63,7 +63,7 @@
       "Ticker": "SPXW 261210P06740000",
       "Identifier": "SPXW 261210P06740000",
       "Weight": "-0.01%",
-      "Market Value": "$-30400.00",
+      "Market Value": "$-17812.50",
       "Shares Held": "-95",
       "Asset Category": "Option"
     },
@@ -71,8 +71,8 @@
       "Name": "SPXW US 12/10/26 P6810",
       "Ticker": "SPXW 261210P06810000",
       "Identifier": "SPXW 261210P06810000",
-      "Weight": "-0.02%",
-      "Market Value": "$-36575.00",
+      "Weight": "-0.01%",
+      "Market Value": "$-21612.50",
       "Shares Held": "-95",
       "Asset Category": "Option"
     },
@@ -80,9 +80,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.98%",
-      "Market Value": "$4076480.08",
-      "Shares Held": "4,076,480",
+      "Weight": "1.97%",
+      "Market Value": "$4057887.33",
+      "Shares Held": "4,057,887",
       "Asset Category": "Cash"
     }
   ]

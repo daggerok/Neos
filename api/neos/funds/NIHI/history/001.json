@@ -2,7 +2,7 @@
   "ticker": "NIHI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 305,
+  "totalRows": 306,
   "headers": [
     "Date",
     "Close",
@@ -11,10 +11,16 @@
   ],
   "rows": [
     {
+      "Date": "2026-12-03",
+      "Close": "49.48",
+      "Adj Close": "49.48",
+      "Volume": "73094"
+    },
+    {
       "Date": "2026-12-02",
       "Close": "49.47",
       "Adj Close": "49.47",
-      "Volume": "31847"
+      "Volume": "31800"
     },
     {
       "Date": "2026-12-01",

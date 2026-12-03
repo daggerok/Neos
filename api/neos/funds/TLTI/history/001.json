@@ -2,7 +2,7 @@
   "ticker": "TLTI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 495,
+  "totalRows": 496,
   "headers": [
     "Date",
     "Close",
@@ -11,10 +11,16 @@
   ],
   "rows": [
     {
+      "Date": "2026-12-03",
+      "Close": "42.11",
+      "Adj Close": "42.11",
+      "Volume": "713"
+    },
+    {
       "Date": "2026-12-02",
       "Close": "42.10",
       "Adj Close": "42.10",
-      "Volume": "2154"
+      "Volume": "2200"
     },
     {
       "Date": "2026-12-01",
