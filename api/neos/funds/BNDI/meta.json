@@ -15,37 +15,37 @@
   "nav": {
     "display": "$45.02",
     "value": 45.02,
-    "asOfDate": "Dec 02 2026",
-    "dailyChangeText": "$-0.01 (-0.03%)",
+    "asOfDate": "Dec 03 2026",
+    "dailyChangeText": "$0.01 (0.01%)",
     "kind": "official (fund page Fund Details)"
   },
   "navValue": 45.02,
   "aum": {
     "display": "$215.20M",
     "value": 215199424,
-    "asOfDate": "Dec 02 2026",
+    "asOfDate": "Dec 03 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
   "aumValue": 215199424,
-  "asOfDate": "Dec 02 2026",
+  "asOfDate": "Dec 03 2026",
   "inceptionDate": "Aug 29 2022",
   "inceptionDateFundPage": "Aug 29 2022",
   "exchange": "NYSE",
-  "closePrice": "$45.01",
-  "closePriceValue": 45.01,
+  "closePrice": "$45.04",
+  "closePriceValue": 45.04,
   "premiumDiscount": {
-    "display": "-0.01%",
-    "value": -0.01,
-    "derivedValue": -0.02,
+    "display": "0.04%",
+    "value": 0.04,
+    "derivedValue": 0.04,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": -0.01,
-  "premiumDiscountDerivedValue": -0.02,
+  "premiumDiscountValue": 0.04,
+  "premiumDiscountDerivedValue": 0.04,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
     "display": "0.07%",
     "value": 0.07,
-    "asOfDate": "Dec 02 2026",
+    "asOfDate": "Dec 03 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
   "bidAskSpreadValue": 0.07,
@@ -56,7 +56,7 @@
     "value": 4780000,
     "asOfDate": "Dec 04 2026"
   },
-  "netAssetsAsOf": "Dec 02 2026",
+  "netAssetsAsOf": "Dec 03 2026",
   "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -543,9 +543,9 @@
       "./history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1069,
-    "asOfDate": "Dec 02 2026",
-    "asOf": "2026-12-02",
+    "totalRows": 1071,
+    "asOfDate": "Dec 04 2026",
+    "asOf": "2026-12-04",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/BNDI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -585,10 +585,10 @@
     "managementFeeValue": 0.58
   },
   "marketPrice": {
-    "display": "$45.01",
-    "value": 45.01,
-    "asOfDate": "Dec 02 2026",
-    "dailyChangeText": "$-0.05 (-0.11%)",
+    "display": "$45.04",
+    "value": 45.04,
+    "asOfDate": "Dec 03 2026",
+    "dailyChangeText": "$0.03 (0.07%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {
@@ -609,8 +609,8 @@
   },
   "navIndex": {
     "startDate": "2022-08-29",
-    "endDate": "2026-12-02",
-    "points": 1557,
+    "endDate": "2026-12-03",
+    "points": 1558,
     "benchmarkName": "Bloomberg U.S. Aggregate Bond Index",
     "source": "NEOS fund page \"Growth of $10,000 at NAV Since Inception\" chart series"
   },

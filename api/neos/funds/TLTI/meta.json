@@ -13,39 +13,39 @@
   "managementFee": "0.58%",
   "managementFeeValue": 0.58,
   "nav": {
-    "display": "$42.10",
-    "value": 42.1,
-    "asOfDate": "Dec 02 2026",
-    "dailyChangeText": "$-0.04 (-0.10%)",
+    "display": "$42.14",
+    "value": 42.14,
+    "asOfDate": "Dec 03 2026",
+    "dailyChangeText": "$0.04 (0.10%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 42.1,
+  "navValue": 42.14,
   "aum": {
     "display": "$24.86M",
     "value": 24861538,
-    "asOfDate": "Dec 02 2026",
+    "asOfDate": "Dec 03 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
   "aumValue": 24861538,
-  "asOfDate": "Dec 02 2026",
+  "asOfDate": "Dec 03 2026",
   "inceptionDate": "Dec 10 2024",
   "inceptionDateFundPage": "Dec 10 2024",
   "exchange": "Cboe",
-  "closePrice": "$42.10",
-  "closePriceValue": 42.1,
+  "closePrice": "$42.14",
+  "closePriceValue": 42.14,
   "premiumDiscount": {
-    "display": "0.02%",
-    "value": 0.02,
+    "display": "-0.01%",
+    "value": -0.01,
     "derivedValue": 0,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": 0.02,
+  "premiumDiscountValue": -0.01,
   "premiumDiscountDerivedValue": 0,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
     "display": "0.14%",
     "value": 0.14,
-    "asOfDate": "Dec 02 2026",
+    "asOfDate": "Dec 03 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
   "bidAskSpreadValue": 0.14,
@@ -56,7 +56,7 @@
     "value": 590000,
     "asOfDate": "Dec 04 2026"
   },
-  "netAssetsAsOf": "Dec 02 2026",
+  "netAssetsAsOf": "Dec 03 2026",
   "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -353,9 +353,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 495,
-    "asOfDate": "Dec 02 2026",
-    "asOf": "2026-12-02",
+    "totalRows": 497,
+    "asOfDate": "Dec 04 2026",
+    "asOf": "2026-12-04",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLTI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -395,10 +395,10 @@
     "managementFeeValue": 0.58
   },
   "marketPrice": {
-    "display": "$42.10",
-    "value": 42.1,
-    "asOfDate": "Dec 02 2026",
-    "dailyChangeText": "$0.02 (0.06%)",
+    "display": "$42.14",
+    "value": 42.14,
+    "asOfDate": "Dec 03 2026",
+    "dailyChangeText": "$0.03 (0.08%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {
@@ -419,8 +419,8 @@
   },
   "navIndex": {
     "startDate": "2024-12-10",
-    "endDate": "2026-12-02",
-    "points": 723,
+    "endDate": "2026-12-03",
+    "points": 724,
     "benchmarkName": "ICE US Treasury 20+ Year Bond Total Return Index",
     "source": "NEOS fund page \"Growth of $10,000 at NAV Since Inception\" chart series"
   },

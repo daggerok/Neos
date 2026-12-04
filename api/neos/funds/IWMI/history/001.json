@@ -2,7 +2,7 @@
   "ticker": "IWMI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 613,
+  "totalRows": 615,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-04",
+      "Close": "48.10",
+      "Adj Close": "48.10",
+      "Volume": "235284"
+    },
+    {
+      "Date": "2026-12-03",
+      "Close": "48.22",
+      "Adj Close": "48.22",
+      "Volume": "239400"
+    },
     {
       "Date": "2026-12-02",
       "Close": "48.24",
