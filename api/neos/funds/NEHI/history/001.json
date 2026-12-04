@@ -2,7 +2,7 @@
   "ticker": "NEHI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 252,
+  "totalRows": 251,
   "headers": [
     "Date",
     "Close",
@@ -10,12 +10,6 @@
     "Volume"
   ],
   "rows": [
-    {
-      "Date": "2026-12-03",
-      "Close": "19.69",
-      "Adj Close": "19.69",
-      "Volume": "84458"
-    },
     {
       "Date": "2026-12-02",
       "Close": "20.38",

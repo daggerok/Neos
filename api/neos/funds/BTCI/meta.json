@@ -21,12 +21,12 @@
   },
   "navValue": 23.25,
   "aum": {
-    "display": "$1.02B",
-    "value": 1019617740,
+    "display": "$908.24M",
+    "value": 908235540,
     "asOfDate": "Dec 02 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 1019617740,
+  "aumValue": 908235540,
   "asOfDate": "Dec 02 2026",
   "inceptionDate": "Oct 16 2024",
   "inceptionDateFundPage": "Oct 16 2024",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.12,
   "acquiredFundFeesText": "0.01%",
-  "totalNetAssets": 1019617740,
+  "totalNetAssets": 908235540,
   "sharesOutstanding": {
-    "display": "43,850,000",
-    "value": 43850000,
-    "asOfDate": "Dec 03 2026"
+    "display": "43,950,000",
+    "value": 43950000,
+    "asOfDate": "Dec 04 2026"
   },
   "netAssetsAsOf": "Dec 02 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -357,8 +357,8 @@
     ],
     "pageSize": 250,
     "totalRows": 8,
-    "asOfDate": "Dec 03 2026",
-    "asOf": "2026-12-03",
+    "asOfDate": "Dec 04 2026",
+    "asOf": "2026-12-04",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=BTCI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -367,9 +367,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 534,
-    "asOfDate": "Dec 03 2026",
-    "asOf": "2026-12-03",
+    "totalRows": 533,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "2026-12-02",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/BTCI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

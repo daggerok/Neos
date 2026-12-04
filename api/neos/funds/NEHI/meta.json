@@ -21,12 +21,12 @@
   },
   "navValue": 20.41,
   "aum": {
-    "display": "$78.97M",
-    "value": 78969672,
+    "display": "$77.82M",
+    "value": 77823108,
     "asOfDate": "Dec 02 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 78969672,
+  "aumValue": 77823108,
   "asOfDate": "Dec 02 2026",
   "inceptionDate": "Dec 02 2025",
   "inceptionDateFundPage": "Dec 02 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.15,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 78969672,
+  "totalNetAssets": 77823108,
   "sharesOutstanding": {
-    "display": "3,870,000",
-    "value": 3870000,
-    "asOfDate": "Dec 03 2026"
+    "display": "3,960,000",
+    "value": 3960000,
+    "asOfDate": "Dec 04 2026"
   },
   "netAssetsAsOf": "Dec 02 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -259,8 +259,8 @@
     ],
     "pageSize": 250,
     "totalRows": 7,
-    "asOfDate": "Dec 03 2026",
-    "asOf": "2026-12-03",
+    "asOfDate": "Dec 04 2026",
+    "asOf": "2026-12-04",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=NEHI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -269,9 +269,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 252,
-    "asOfDate": "Dec 03 2026",
-    "asOf": "2026-12-03",
+    "totalRows": 251,
+    "asOfDate": "Dec 02 2026",
+    "asOf": "2026-12-02",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NEHI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

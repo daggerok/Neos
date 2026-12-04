@@ -18,8 +18,8 @@
       "Ticker": "XYZ",
       "Identifier": "852234103",
       "Weight": "0.06%",
-      "Market Value": "$8265043.79",
-      "Shares Held": "103,559",
+      "Market Value": "$8130339.00",
+      "Shares Held": "104,075",
       "Asset Category": "Equity"
     },
     {
@@ -27,8 +27,8 @@
       "Ticker": "YUM",
       "Identifier": "988498101",
       "Weight": "0.07%",
-      "Market Value": "$8808846.44",
-      "Shares Held": "53,332",
+      "Market Value": "$8945778.70",
+      "Shares Held": "53,590",
       "Asset Category": "Equity"
     },
     {
@@ -36,8 +36,8 @@
       "Ticker": "ZBH",
       "Identifier": "98956P102",
       "Weight": "0.03%",
-      "Market Value": "$3840173.28",
-      "Shares Held": "36,324",
+      "Market Value": "$3867298.77",
+      "Shares Held": "36,453",
       "Asset Category": "Equity"
     },
     {
@@ -45,7 +45,7 @@
       "Ticker": "ZBRA",
       "Identifier": "989207105",
       "Weight": "0.02%",
-      "Market Value": "$2609494.24",
+      "Market Value": "$2605137.69",
       "Shares Held": "7,921",
       "Asset Category": "Equity"
     },
@@ -54,17 +54,17 @@
       "Ticker": "ZTS",
       "Identifier": "98978V103",
       "Weight": "0.05%",
-      "Market Value": "$6340464.00",
-      "Shares Held": "81,288",
+      "Market Value": "$6418838.25",
+      "Shares Held": "81,675",
       "Asset Category": "Equity"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "2.03%",
-      "Market Value": "$258402342.73",
-      "Shares Held": "258,402,343",
+      "Weight": "2.11%",
+      "Market Value": "$270220388.35",
+      "Shares Held": "270,220,388",
       "Asset Category": "Cash"
     }
   ]
