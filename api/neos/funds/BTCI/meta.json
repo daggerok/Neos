@@ -21,12 +21,12 @@
   },
   "navValue": 20.67,
   "aum": {
-    "display": "$908.24M",
-    "value": 908235540,
+    "display": "$834.99M",
+    "value": 834988310,
     "asOfDate": "Dec 03 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 908235540,
+  "aumValue": 834988310,
   "asOfDate": "Dec 03 2026",
   "inceptionDate": "Oct 16 2024",
   "inceptionDateFundPage": "Oct 16 2024",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.12,
   "acquiredFundFeesText": "0.01%",
-  "totalNetAssets": 908235540,
+  "totalNetAssets": 834988310,
   "sharesOutstanding": {
-    "display": "43,950,000",
-    "value": 43950000,
-    "asOfDate": "Dec 04 2026"
+    "display": "43,420,000",
+    "value": 43420000,
+    "asOfDate": "Dec 07 2026"
   },
   "netAssetsAsOf": "Dec 03 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -357,8 +357,8 @@
     ],
     "pageSize": 250,
     "totalRows": 8,
-    "asOfDate": "Dec 04 2026",
-    "asOf": "2026-12-04",
+    "asOfDate": "Dec 07 2026",
+    "asOf": "2026-12-07",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=BTCI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

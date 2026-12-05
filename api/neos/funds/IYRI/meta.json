@@ -21,12 +21,12 @@
   },
   "navValue": 46.85,
   "aum": {
-    "display": "$297.03M",
-    "value": 297034706,
+    "display": "$299.35M",
+    "value": 299350708,
     "asOfDate": "Dec 03 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 297034706,
+  "aumValue": 299350708,
   "asOfDate": "Dec 03 2026",
   "inceptionDate": "Jan 14 2025",
   "inceptionDateFundPage": "Jan 14 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.15,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 297034706,
+  "totalNetAssets": 299350708,
   "sharesOutstanding": {
     "display": "6,340,000",
     "value": 6340000,
-    "asOfDate": "Dec 04 2026"
+    "asOfDate": "Dec 07 2026"
   },
   "netAssetsAsOf": "Dec 03 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -336,8 +336,8 @@
     ],
     "pageSize": 250,
     "totalRows": 61,
-    "asOfDate": "Dec 04 2026",
-    "asOf": "2026-12-04",
+    "asOfDate": "Dec 07 2026",
+    "asOf": "2026-12-07",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=IYRI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

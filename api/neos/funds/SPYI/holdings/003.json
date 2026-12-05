@@ -2,7 +2,7 @@
   "ticker": "SPYI",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 506,
+  "totalRows": 507,
   "headers": [
     "Name",
     "Ticker",
@@ -14,12 +14,21 @@
   ],
   "rows": [
     {
+      "Name": "Xylem Inc/NY",
+      "Ticker": "XYL",
+      "Identifier": "98419M100",
+      "Weight": "0.04%",
+      "Market Value": "$4443480.27",
+      "Shares Held": "44,271",
+      "Asset Category": "Equity"
+    },
+    {
       "Name": "Block Inc",
       "Ticker": "XYZ",
       "Identifier": "852234103",
       "Weight": "0.06%",
-      "Market Value": "$8130339.00",
-      "Shares Held": "104,075",
+      "Market Value": "$8019225.38",
+      "Shares Held": "104,227",
       "Asset Category": "Equity"
     },
     {
@@ -27,8 +36,8 @@
       "Ticker": "YUM",
       "Identifier": "988498101",
       "Weight": "0.07%",
-      "Market Value": "$8945778.70",
-      "Shares Held": "53,590",
+      "Market Value": "$9048087.60",
+      "Shares Held": "53,666",
       "Asset Category": "Equity"
     },
     {
@@ -36,8 +45,8 @@
       "Ticker": "ZBH",
       "Identifier": "98956P102",
       "Weight": "0.03%",
-      "Market Value": "$3867298.77",
-      "Shares Held": "36,453",
+      "Market Value": "$3984087.38",
+      "Shares Held": "36,491",
       "Asset Category": "Equity"
     },
     {
@@ -45,7 +54,7 @@
       "Ticker": "ZBRA",
       "Identifier": "989207105",
       "Weight": "0.02%",
-      "Market Value": "$2605137.69",
+      "Market Value": "$2630960.15",
       "Shares Held": "7,921",
       "Asset Category": "Equity"
     },
@@ -54,17 +63,17 @@
       "Ticker": "ZTS",
       "Identifier": "98978V103",
       "Weight": "0.05%",
-      "Market Value": "$6418838.25",
-      "Shares Held": "81,675",
+      "Market Value": "$6665803.50",
+      "Shares Held": "81,789",
       "Asset Category": "Equity"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "2.11%",
-      "Market Value": "$270220388.35",
-      "Shares Held": "270,220,388",
+      "Weight": "2.16%",
+      "Market Value": "$274040745.40",
+      "Shares Held": "274,040,745",
       "Asset Category": "Cash"
     }
   ]
