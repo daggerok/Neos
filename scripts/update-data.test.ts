@@ -780,6 +780,10 @@ describe("pipeline", () => {
       expect(urls.filter((url) => /chart\/[^?]+\?period1=0&.*includePrePost=false/.test(url)).map((url) => /chart\/([^?]+)/.exec(url)?.[1]).sort()).toEqual(["IWMI", "QQQ", "SPY", "SPYI", "XSPI"]);
       expect(index.funds.map((fund: { ticker: string }) => fund.ticker)).toEqual(["IWMI", "SPYI", "XSPI"]);
       expect(index.generatedAt).toMatch(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/);
+      // ranges.json (shared price-ranges block) from the same chart request: one entry per fund; the mock's 2 bars cover no window, so every window is null
+      const ranges = readJson(root, "ranges.json");
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([["1W", "1M", "1Q", "6M", "1Y", "2Y", "3Y", "5Y", "10Y"], { symbols: 3 }, ["IWMI", "SPYI", "XSPI"]]);
+      expect(ranges.ranges.SPYI).toEqual({ asOf: "2026-09-22", close: 54.3, since: "2026-09-21", low: Array(9).fill(null), high: Array(9).fill(null) });
       expect(readdirSync(path.join(root, "funds")).sort()).toEqual(["IWMI", "SPYI", "XSPI"]);
       const keys = Object.keys(index.funds[0].metrics);
       expect(keys).toContain("dividendYieldBasis");
