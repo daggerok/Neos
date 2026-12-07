@@ -2,7 +2,7 @@
   "ticker": "BNDI",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1071,
+  "totalRows": 1072,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-09",
+      "Close": "48.70",
+      "Adj Close": "39.19",
+      "Volume": "400"
+    },
     {
       "Date": "2022-12-08",
       "Close": "48.98",
