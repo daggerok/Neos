@@ -13,50 +13,50 @@
   "managementFee": "0.98%",
   "managementFeeValue": 0.98,
   "nav": {
-    "display": "$55.45",
-    "value": 55.45,
-    "asOfDate": "Dec 04 2026",
-    "dailyChangeText": "$-1.39 (-2.45%)",
+    "display": "$54.33",
+    "value": 54.33,
+    "asOfDate": "Dec 07 2026",
+    "dailyChangeText": "$-1.13 (-2.03%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 55.45,
+  "navValue": 54.33,
   "aum": {
-    "display": "$4.44M",
-    "value": 4436360,
-    "asOfDate": "Dec 04 2026",
+    "display": "$4.35M",
+    "value": 4346264,
+    "asOfDate": "Dec 07 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 4436360,
-  "asOfDate": "Dec 04 2026",
+  "aumValue": 4346264,
+  "asOfDate": "Dec 07 2026",
   "inceptionDate": "Dec 09 2025",
   "inceptionDateFundPage": "Dec 09 2025",
   "exchange": "Cboe",
-  "closePrice": "$55.41",
-  "closePriceValue": 55.41,
+  "closePrice": "$54.38",
+  "closePriceValue": 54.38,
   "premiumDiscount": {
-    "display": "-0.08%",
-    "value": -0.08,
-    "derivedValue": -0.07,
+    "display": "0.10%",
+    "value": 0.1,
+    "derivedValue": 0.09,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": -0.08,
-  "premiumDiscountDerivedValue": -0.07,
+  "premiumDiscountValue": 0.1,
+  "premiumDiscountDerivedValue": 0.09,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
-    "display": "0.15%",
-    "value": 0.15,
-    "asOfDate": "Dec 04 2026",
+    "display": "0.14%",
+    "value": 0.14,
+    "asOfDate": "Dec 07 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
-  "bidAskSpreadValue": 0.15,
+  "bidAskSpreadValue": 0.14,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 4436360,
+  "totalNetAssets": 4346264,
   "sharesOutstanding": {
     "display": "80,000",
     "value": 80000,
-    "asOfDate": "Dec 07 2026"
+    "asOfDate": "Dec 08 2026"
   },
-  "netAssetsAsOf": "Dec 04 2026",
+  "netAssetsAsOf": "Dec 07 2026",
   "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -249,8 +249,8 @@
     ],
     "pageSize": 250,
     "totalRows": 68,
-    "asOfDate": "Dec 07 2026",
-    "asOf": "2026-12-07",
+    "asOfDate": "Dec 08 2026",
+    "asOf": "2026-12-08",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=NLSI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -259,9 +259,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 249,
-    "asOfDate": "Dec 07 2026",
-    "asOf": "2026-12-07",
+    "totalRows": 250,
+    "asOfDate": "Dec 08 2026",
+    "asOf": "2026-12-08",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NLSI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -301,10 +301,10 @@
     "managementFeeValue": 0.98
   },
   "marketPrice": {
-    "display": "$55.41",
-    "value": 55.41,
-    "asOfDate": "Dec 04 2026",
-    "dailyChangeText": "$-1.46 (-2.57%)",
+    "display": "$54.38",
+    "value": 54.38,
+    "asOfDate": "Dec 07 2026",
+    "dailyChangeText": "$-1.03 (-1.86%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {

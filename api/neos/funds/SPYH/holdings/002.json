@@ -2,7 +2,7 @@
   "ticker": "SPYH",
   "page": 2,
   "pageSize": 250,
-  "totalRows": 505,
+  "totalRows": 506,
   "headers": [
     "Name",
     "Ticker",
@@ -18,7 +18,7 @@
       "Ticker": "ITW",
       "Identifier": "452308109",
       "Weight": "0.12%",
-      "Market Value": "$43234.50",
+      "Market Value": "$42346.50",
       "Shares Held": "150",
       "Asset Category": "Equity"
     },
@@ -27,7 +27,7 @@
       "Ticker": "IVZ",
       "Identifier": "G491BT108",
       "Weight": "0.03%",
-      "Market Value": "$9599.70",
+      "Market Value": "$9441.30",
       "Shares Held": "330",
       "Asset Category": "Equity"
     },
@@ -36,7 +36,7 @@
       "Ticker": "J",
       "Identifier": "46982L108",
       "Weight": "0.03%",
-      "Market Value": "$10259.04",
+      "Market Value": "$10022.76",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -45,7 +45,7 @@
       "Ticker": "JBHT",
       "Identifier": "445658107",
       "Weight": "0.02%",
-      "Market Value": "$8533.44",
+      "Market Value": "$8324.28",
       "Shares Held": "36",
       "Asset Category": "Equity"
     },
@@ -54,7 +54,7 @@
       "Ticker": "JBL",
       "Identifier": "466313103",
       "Weight": "0.04%",
-      "Market Value": "$16214.88",
+      "Market Value": "$15605.70",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -63,7 +63,7 @@
       "Ticker": "JCI",
       "Identifier": "G51502105",
       "Weight": "0.14%",
-      "Market Value": "$51367.24",
+      "Market Value": "$48786.24",
       "Shares Held": "356",
       "Asset Category": "Equity"
     },
@@ -72,7 +72,7 @@
       "Ticker": "JKHY",
       "Identifier": "426281101",
       "Weight": "0.03%",
-      "Market Value": "$11519.64",
+      "Market Value": "$11459.58",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -80,8 +80,8 @@
       "Name": "Johnson & Johnson",
       "Ticker": "JNJ",
       "Identifier": "478160104",
-      "Weight": "1.03%",
-      "Market Value": "$372386.52",
+      "Weight": "1.04%",
+      "Market Value": "$371859.08",
       "Shares Held": "1,388",
       "Asset Category": "Equity"
     },
@@ -90,7 +90,7 @@
       "Ticker": "JPM",
       "Identifier": "46625H100",
       "Weight": "1.31%",
-      "Market Value": "$474550.05",
+      "Market Value": "$469966.54",
       "Shares Held": "1,493",
       "Asset Category": "Equity"
     },
@@ -99,7 +99,7 @@
       "Ticker": "KDP",
       "Identifier": "49271V100",
       "Weight": "0.08%",
-      "Market Value": "$27846.72",
+      "Market Value": "$27545.76",
       "Shares Held": "792",
       "Asset Category": "Equity"
     },
@@ -108,7 +108,7 @@
       "Ticker": "KEY",
       "Identifier": "493267108",
       "Weight": "0.04%",
-      "Market Value": "$12685.20",
+      "Market Value": "$12573.00",
       "Shares Held": "660",
       "Asset Category": "Equity"
     },
@@ -117,7 +117,7 @@
       "Ticker": "KEYS",
       "Identifier": "49338L103",
       "Weight": "0.07%",
-      "Market Value": "$26256.60",
+      "Market Value": "$26145.90",
       "Shares Held": "90",
       "Asset Category": "Equity"
     },
@@ -126,7 +126,7 @@
       "Ticker": "KHC",
       "Identifier": "500754106",
       "Weight": "0.04%",
-      "Market Value": "$15170.76",
+      "Market Value": "$15253.92",
       "Shares Held": "594",
       "Asset Category": "Equity"
     },
@@ -135,7 +135,7 @@
       "Ticker": "KIM",
       "Identifier": "49446R109",
       "Weight": "0.03%",
-      "Market Value": "$11725.56",
+      "Market Value": "$11647.02",
       "Shares Held": "462",
       "Asset Category": "Equity"
     },
@@ -144,7 +144,7 @@
       "Ticker": "KKR",
       "Identifier": "48251W104",
       "Weight": "0.10%",
-      "Market Value": "$35633.52",
+      "Market Value": "$34907.84",
       "Shares Held": "376",
       "Asset Category": "Equity"
     },
@@ -153,7 +153,7 @@
       "Ticker": "KLAC",
       "Identifier": "482480100",
       "Weight": "0.29%",
-      "Market Value": "$106324.50",
+      "Market Value": "$102331.40",
       "Shares Held": "730",
       "Asset Category": "Equity"
     },
@@ -162,7 +162,7 @@
       "Ticker": "KMB",
       "Identifier": "494368103",
       "Weight": "0.11%",
-      "Market Value": "$39078.12",
+      "Market Value": "$38946.40",
       "Shares Held": "356",
       "Asset Category": "Equity"
     },
@@ -171,7 +171,7 @@
       "Ticker": "KMI",
       "Identifier": "49456B101",
       "Weight": "0.10%",
-      "Market Value": "$37350.52",
+      "Market Value": "$37125.72",
       "Shares Held": "1,124",
       "Asset Category": "Equity"
     },
@@ -180,7 +180,7 @@
       "Ticker": "KO",
       "Identifier": "191216100",
       "Weight": "0.58%",
-      "Market Value": "$207808.12",
+      "Market Value": "$209154.14",
       "Shares Held": "2,171",
       "Asset Category": "Equity"
     },
@@ -189,7 +189,7 @@
       "Ticker": "KR",
       "Identifier": "501044101",
       "Weight": "0.07%",
-      "Market Value": "$23902.00",
+      "Market Value": "$23908.80",
       "Shares Held": "340",
       "Asset Category": "Equity"
     },
@@ -198,7 +198,7 @@
       "Ticker": "L",
       "Identifier": "540424108",
       "Weight": "0.04%",
-      "Market Value": "$14410.44",
+      "Market Value": "$14373.48",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -207,7 +207,7 @@
       "Ticker": "LDOS",
       "Identifier": "525327102",
       "Weight": "0.03%",
-      "Market Value": "$9284.22",
+      "Market Value": "$9098.10",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -216,7 +216,7 @@
       "Ticker": "LEN",
       "Identifier": "526057104",
       "Weight": "0.03%",
-      "Market Value": "$10516.44",
+      "Market Value": "$10371.24",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -225,7 +225,7 @@
       "Ticker": "LH",
       "Identifier": "504922105",
       "Weight": "0.04%",
-      "Market Value": "$14127.71",
+      "Market Value": "$14220.21",
       "Shares Held": "37",
       "Asset Category": "Equity"
     },
@@ -234,7 +234,7 @@
       "Ticker": "LHX",
       "Identifier": "502431109",
       "Weight": "0.07%",
-      "Market Value": "$26474.70",
+      "Market Value": "$25886.70",
       "Shares Held": "98",
       "Asset Category": "Equity"
     },
@@ -243,7 +243,7 @@
       "Ticker": "LII",
       "Identifier": "526107107",
       "Weight": "0.02%",
-      "Market Value": "$6626.52",
+      "Market Value": "$6549.66",
       "Shares Held": "18",
       "Asset Category": "Equity"
     },
@@ -252,7 +252,7 @@
       "Ticker": "LIN",
       "Identifier": "G54950103",
       "Weight": "0.39%",
-      "Market Value": "$142279.48",
+      "Market Value": "$140461.04",
       "Shares Held": "269",
       "Asset Category": "Equity"
     },
@@ -261,7 +261,7 @@
       "Ticker": "LITE",
       "Identifier": "55024U109",
       "Weight": "0.08%",
-      "Market Value": "$28315.63",
+      "Market Value": "$27062.21",
       "Shares Held": "49",
       "Asset Category": "Equity"
     },
@@ -269,8 +269,8 @@
       "Name": "Eli Lilly & Co",
       "Ticker": "LLY",
       "Identifier": "532457108",
-      "Weight": "1.78%",
-      "Market Value": "$642255.57",
+      "Weight": "1.80%",
+      "Market Value": "$644271.54",
       "Shares Held": "451",
       "Asset Category": "Equity"
     },
@@ -279,7 +279,7 @@
       "Ticker": "LMT",
       "Identifier": "539830109",
       "Weight": "0.20%",
-      "Market Value": "$71490.54",
+      "Market Value": "$70479.36",
       "Shares Held": "114",
       "Asset Category": "Equity"
     },
@@ -288,7 +288,7 @@
       "Ticker": "LNT",
       "Identifier": "018802108",
       "Weight": "0.04%",
-      "Market Value": "$14570.82",
+      "Market Value": "$14507.46",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -297,7 +297,7 @@
       "Ticker": "LOW",
       "Identifier": "548661107",
       "Weight": "0.22%",
-      "Market Value": "$80242.55",
+      "Market Value": "$78172.25",
       "Shares Held": "335",
       "Asset Category": "Equity"
     },
@@ -305,8 +305,8 @@
       "Name": "Lam Research Corp",
       "Ticker": "LRCX",
       "Identifier": "512807306",
-      "Weight": "0.39%",
-      "Market Value": "$139122.00",
+      "Weight": "0.38%",
+      "Market Value": "$134817.36",
       "Shares Held": "708",
       "Asset Category": "Equity"
     },
@@ -315,7 +315,7 @@
       "Ticker": "LULU",
       "Identifier": "550021109",
       "Weight": "0.02%",
-      "Market Value": "$6768.96",
+      "Market Value": "$6394.74",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -324,7 +324,7 @@
       "Ticker": "LUV",
       "Identifier": "844741108",
       "Weight": "0.04%",
-      "Market Value": "$13129.94",
+      "Market Value": "$12637.88",
       "Shares Held": "278",
       "Asset Category": "Equity"
     },
@@ -333,7 +333,7 @@
       "Ticker": "LVS",
       "Identifier": "517834107",
       "Weight": "0.01%",
-      "Market Value": "$5235.84",
+      "Market Value": "$5276.16",
       "Shares Held": "144",
       "Asset Category": "Equity"
     },
@@ -342,7 +342,7 @@
       "Ticker": "LYB",
       "Identifier": "N53745100",
       "Weight": "0.03%",
-      "Market Value": "$10965.24",
+      "Market Value": "$10569.24",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -351,7 +351,7 @@
       "Ticker": "LYV",
       "Identifier": "538034109",
       "Weight": "0.05%",
-      "Market Value": "$16290.25",
+      "Market Value": "$16266.45",
       "Shares Held": "85",
       "Asset Category": "Equity"
     },
@@ -359,8 +359,8 @@
       "Name": "Mastercard Inc",
       "Ticker": "MA",
       "Identifier": "57636Q104",
-      "Weight": "0.86%",
-      "Market Value": "$309979.84",
+      "Weight": "0.87%",
+      "Market Value": "$312991.20",
       "Shares Held": "464",
       "Asset Category": "Equity"
     },
@@ -369,7 +369,7 @@
       "Ticker": "MAA",
       "Identifier": "59522J103",
       "Weight": "0.02%",
-      "Market Value": "$7813.08",
+      "Market Value": "$7712.10",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -377,8 +377,8 @@
       "Name": "Marriott International Inc/MD",
       "Ticker": "MAR",
       "Identifier": "571903202",
-      "Weight": "0.15%",
-      "Market Value": "$55839.96",
+      "Weight": "0.16%",
+      "Market Value": "$56208.24",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -387,7 +387,7 @@
       "Ticker": "MAS",
       "Identifier": "574599106",
       "Weight": "0.03%",
-      "Market Value": "$11606.76",
+      "Market Value": "$11312.40",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -396,7 +396,7 @@
       "Ticker": "MCD",
       "Identifier": "580135101",
       "Weight": "0.33%",
-      "Market Value": "$117840.96",
+      "Market Value": "$117604.98",
       "Shares Held": "414",
       "Asset Category": "Equity"
     },
@@ -405,7 +405,7 @@
       "Ticker": "MCHP",
       "Identifier": "595017104",
       "Weight": "0.05%",
-      "Market Value": "$19000.00",
+      "Market Value": "$18410.24",
       "Shares Held": "304",
       "Asset Category": "Equity"
     },
@@ -414,7 +414,7 @@
       "Ticker": "MCK",
       "Identifier": "58155Q103",
       "Weight": "0.20%",
-      "Market Value": "$70870.80",
+      "Market Value": "$71286.60",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -422,8 +422,8 @@
       "Name": "Moody's Corp",
       "Ticker": "MCO",
       "Identifier": "615369105",
-      "Weight": "0.11%",
-      "Market Value": "$41291.88",
+      "Weight": "0.12%",
+      "Market Value": "$41743.80",
       "Shares Held": "84",
       "Asset Category": "Equity"
     },
@@ -432,7 +432,7 @@
       "Ticker": "MDLZ",
       "Identifier": "609207105",
       "Weight": "0.14%",
-      "Market Value": "$48899.55",
+      "Market Value": "$48804.00",
       "Shares Held": "735",
       "Asset Category": "Equity"
     },
@@ -440,8 +440,8 @@
       "Name": "Medtronic PLC",
       "Ticker": "MDT",
       "Identifier": "G5960L103",
-      "Weight": "0.19%",
-      "Market Value": "$70168.76",
+      "Weight": "0.20%",
+      "Market Value": "$70213.52",
       "Shares Held": "746",
       "Asset Category": "Equity"
     },
@@ -450,7 +450,7 @@
       "Ticker": "MET",
       "Identifier": "59156R108",
       "Weight": "0.08%",
-      "Market Value": "$30356.65",
+      "Market Value": "$30188.90",
       "Shares Held": "305",
       "Asset Category": "Equity"
     },
@@ -458,8 +458,8 @@
       "Name": "Meta Platforms Inc",
       "Ticker": "META",
       "Identifier": "30303M102",
-      "Weight": "2.14%",
-      "Market Value": "$773990.90",
+      "Weight": "2.24%",
+      "Market Value": "$804792.20",
       "Shares Held": "1,237",
       "Asset Category": "Equity"
     },
@@ -468,7 +468,7 @@
       "Ticker": "MGM",
       "Identifier": "552953101",
       "Weight": "0.01%",
-      "Market Value": "$4325.64",
+      "Market Value": "$4336.20",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -477,7 +477,7 @@
       "Ticker": "MKC",
       "Identifier": "579780206",
       "Weight": "0.03%",
-      "Market Value": "$9729.72",
+      "Market Value": "$9846.54",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -486,7 +486,7 @@
       "Ticker": "MLM",
       "Identifier": "573284106",
       "Weight": "0.05%",
-      "Market Value": "$18903.66",
+      "Market Value": "$18315.12",
       "Shares Held": "34",
       "Asset Category": "Equity"
     },
@@ -495,7 +495,7 @@
       "Ticker": "MMM",
       "Identifier": "88579Y101",
       "Weight": "0.16%",
-      "Market Value": "$56267.72",
+      "Market Value": "$55986.44",
       "Shares Held": "293",
       "Asset Category": "Equity"
     },
@@ -504,7 +504,7 @@
       "Ticker": "MNST",
       "Identifier": "61174X109",
       "Weight": "0.10%",
-      "Market Value": "$36390.90",
+      "Market Value": "$36423.14",
       "Shares Held": "806",
       "Asset Category": "Equity"
     },
@@ -513,7 +513,7 @@
       "Ticker": "MO",
       "Identifier": "02209S103",
       "Weight": "0.21%",
-      "Market Value": "$74443.92",
+      "Market Value": "$74387.58",
       "Shares Held": "939",
       "Asset Category": "Equity"
     },
@@ -522,7 +522,7 @@
       "Ticker": "MOS",
       "Identifier": "61945C103",
       "Weight": "0.01%",
-      "Market Value": "$4239.18",
+      "Market Value": "$4120.38",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -531,7 +531,7 @@
       "Ticker": "MPC",
       "Identifier": "56585A102",
       "Weight": "0.17%",
-      "Market Value": "$60569.81",
+      "Market Value": "$59618.30",
       "Shares Held": "161",
       "Asset Category": "Equity"
     },
@@ -540,7 +540,7 @@
       "Ticker": "MPWR",
       "Identifier": "609839105",
       "Weight": "0.10%",
-      "Market Value": "$36172.98",
+      "Market Value": "$35296.56",
       "Shares Held": "27",
       "Asset Category": "Equity"
     },
@@ -549,7 +549,7 @@
       "Ticker": "MRK",
       "Identifier": "58933Y105",
       "Weight": "0.56%",
-      "Market Value": "$201516.64",
+      "Market Value": "$199411.70",
       "Shares Held": "1,394",
       "Asset Category": "Equity"
     },
@@ -558,7 +558,7 @@
       "Ticker": "MRNA",
       "Identifier": "60770K107",
       "Weight": "0.15%",
-      "Market Value": "$53454.74",
+      "Market Value": "$54520.29",
       "Shares Held": "211",
       "Asset Category": "Equity"
     },
@@ -567,7 +567,7 @@
       "Ticker": "MRSH",
       "Identifier": "571748102",
       "Weight": "0.17%",
-      "Market Value": "$60063.12",
+      "Market Value": "$60261.21",
       "Shares Held": "279",
       "Asset Category": "Equity"
     },
@@ -575,8 +575,8 @@
       "Name": "MARVELL TECHNOLOGY INC",
       "Ticker": "MRVL",
       "Identifier": "573874104",
-      "Weight": "0.21%",
-      "Market Value": "$74132.08",
+      "Weight": "0.20%",
+      "Market Value": "$71594.48",
       "Shares Held": "488",
       "Asset Category": "Equity"
     },
@@ -584,8 +584,8 @@
       "Name": "Morgan Stanley",
       "Ticker": "MS",
       "Identifier": "617446448",
-      "Weight": "0.33%",
-      "Market Value": "$118080.50",
+      "Weight": "0.32%",
+      "Market Value": "$116266.55",
       "Shares Held": "695",
       "Asset Category": "Equity"
     },
@@ -593,8 +593,8 @@
       "Name": "MSCI Inc",
       "Ticker": "MSCI",
       "Identifier": "55354G100",
-      "Weight": "0.07%",
-      "Market Value": "$27089.52",
+      "Weight": "0.08%",
+      "Market Value": "$27043.60",
       "Shares Held": "41",
       "Asset Category": "Equity"
     },
@@ -602,8 +602,8 @@
       "Name": "Microsoft Corp",
       "Ticker": "MSFT",
       "Identifier": "594918104",
-      "Weight": "5.18%",
-      "Market Value": "$1871550.00",
+      "Weight": "5.32%",
+      "Market Value": "$1907192.63",
       "Shares Held": "4,159",
       "Asset Category": "Equity"
     },
@@ -611,8 +611,8 @@
       "Name": "Motorola Solutions Inc",
       "Ticker": "MSI",
       "Identifier": "620076307",
-      "Weight": "0.15%",
-      "Market Value": "$52728.21",
+      "Weight": "0.14%",
+      "Market Value": "$51589.89",
       "Shares Held": "93",
       "Asset Category": "Equity"
     },
@@ -621,7 +621,7 @@
       "Ticker": "MTB",
       "Identifier": "55261F104",
       "Weight": "0.05%",
-      "Market Value": "$16765.38",
+      "Market Value": "$16528.05",
       "Shares Held": "81",
       "Asset Category": "Equity"
     },
@@ -630,7 +630,7 @@
       "Ticker": "MTD",
       "Identifier": "592688105",
       "Weight": "0.05%",
-      "Market Value": "$18822.87",
+      "Market Value": "$18743.56",
       "Shares Held": "11",
       "Asset Category": "Equity"
     },
@@ -638,8 +638,8 @@
       "Name": "Micron Technology Inc",
       "Ticker": "MU",
       "Identifier": "595112103",
-      "Weight": "1.27%",
-      "Market Value": "$459514.56",
+      "Weight": "1.19%",
+      "Market Value": "$428571.84",
       "Shares Held": "632",
       "Asset Category": "Equity"
     },
@@ -648,7 +648,7 @@
       "Ticker": "NCLH",
       "Identifier": "G66721104",
       "Weight": "0.02%",
-      "Market Value": "$6151.20",
+      "Market Value": "$6019.20",
       "Shares Held": "330",
       "Asset Category": "Equity"
     },
@@ -657,7 +657,7 @@
       "Ticker": "NDAQ",
       "Identifier": "631103108",
       "Weight": "0.08%",
-      "Market Value": "$29367.36",
+      "Market Value": "$29663.04",
       "Shares Held": "264",
       "Asset Category": "Equity"
     },
@@ -666,7 +666,7 @@
       "Ticker": "NDSN",
       "Identifier": "655663102",
       "Weight": "0.02%",
-      "Market Value": "$5715.91",
+      "Market Value": "$5576.00",
       "Shares Held": "17",
       "Asset Category": "Equity"
     },
@@ -675,7 +675,7 @@
       "Ticker": "NEE",
       "Identifier": "65339F101",
       "Weight": "0.29%",
-      "Market Value": "$104490.80",
+      "Market Value": "$104000.85",
       "Shares Held": "1,195",
       "Asset Category": "Equity"
     },
@@ -684,7 +684,7 @@
       "Ticker": "NEM",
       "Identifier": "651639106",
       "Weight": "0.19%",
-      "Market Value": "$69916.73",
+      "Market Value": "$68749.72",
       "Shares Held": "611",
       "Asset Category": "Equity"
     },
@@ -693,7 +693,7 @@
       "Ticker": "NFLX",
       "Identifier": "64110L106",
       "Weight": "0.38%",
-      "Market Value": "$135615.22",
+      "Market Value": "$137954.22",
       "Shares Held": "2,339",
       "Asset Category": "Equity"
     },
@@ -702,7 +702,7 @@
       "Ticker": "NI",
       "Identifier": "65473P105",
       "Weight": "0.04%",
-      "Market Value": "$14747.70",
+      "Market Value": "$14737.80",
       "Shares Held": "330",
       "Asset Category": "Equity"
     },
@@ -711,7 +711,7 @@
       "Ticker": "NKE",
       "Identifier": "654106103",
       "Weight": "0.06%",
-      "Market Value": "$23380.02",
+      "Market Value": "$23009.87",
       "Shares Held": "673",
       "Asset Category": "Equity"
     },
@@ -720,7 +720,7 @@
       "Ticker": "NOC",
       "Identifier": "666807102",
       "Weight": "0.12%",
-      "Market Value": "$44010.00",
+      "Market Value": "$43131.75",
       "Shares Held": "75",
       "Asset Category": "Equity"
     },
@@ -729,7 +729,7 @@
       "Ticker": "NOW",
       "Identifier": "81762P102",
       "Weight": "0.14%",
-      "Market Value": "$50422.62",
+      "Market Value": "$49843.53",
       "Shares Held": "597",
       "Asset Category": "Equity"
     },
@@ -738,7 +738,7 @@
       "Ticker": "NRG",
       "Identifier": "629377508",
       "Weight": "0.04%",
-      "Market Value": "$13119.48",
+      "Market Value": "$13027.08",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -747,7 +747,7 @@
       "Ticker": "NSC",
       "Identifier": "655844108",
       "Weight": "0.12%",
-      "Market Value": "$44736.12",
+      "Market Value": "$44190.96",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -756,7 +756,7 @@
       "Ticker": "NTAP",
       "Identifier": "64110D104",
       "Weight": "0.06%",
-      "Market Value": "$22759.44",
+      "Market Value": "$22771.32",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -765,7 +765,7 @@
       "Ticker": "NTRS",
       "Identifier": "665859104",
       "Weight": "0.06%",
-      "Market Value": "$22228.80",
+      "Market Value": "$21934.44",
       "Shares Held": "132",
       "Asset Category": "Fund"
     },
@@ -774,7 +774,7 @@
       "Ticker": "NUE",
       "Identifier": "670346105",
       "Weight": "0.10%",
-      "Market Value": "$36189.12",
+      "Market Value": "$35185.92",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -782,8 +782,8 @@
       "Name": "NVIDIA Corp",
       "Ticker": "NVDA",
       "Identifier": "67066G104",
-      "Weight": "5.22%",
-      "Market Value": "$1884484.56",
+      "Weight": "4.95%",
+      "Market Value": "$1776691.12",
       "Shares Held": "13,576",
       "Asset Category": "Equity"
     },
@@ -792,7 +792,7 @@
       "Ticker": "NVR",
       "Identifier": "62944T105",
       "Weight": "0.02%",
-      "Market Value": "$5667.34",
+      "Market Value": "$5569.08",
       "Shares Held": "1",
       "Asset Category": "Equity"
     },
@@ -801,7 +801,7 @@
       "Ticker": "NWS",
       "Identifier": "65249B208",
       "Weight": "0.01%",
-      "Market Value": "$1942.38",
+      "Market Value": "$1972.08",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -810,7 +810,7 @@
       "Ticker": "NWSA",
       "Identifier": "65249B109",
       "Weight": "0.02%",
-      "Market Value": "$6916.80",
+      "Market Value": "$7003.92",
       "Shares Held": "264",
       "Asset Category": "Equity"
     },
@@ -819,7 +819,7 @@
       "Ticker": "NXPI",
       "Identifier": "N6596X109",
       "Weight": "0.10%",
-      "Market Value": "$36529.60",
+      "Market Value": "$35123.36",
       "Shares Held": "136",
       "Asset Category": "Equity"
     },
@@ -828,7 +828,7 @@
       "Ticker": "O",
       "Identifier": "756109104",
       "Weight": "0.10%",
-      "Market Value": "$35788.50",
+      "Market Value": "$35539.02",
       "Shares Held": "594",
       "Asset Category": "Equity"
     },
@@ -837,7 +837,7 @@
       "Ticker": "ODFL",
       "Identifier": "679580100",
       "Weight": "0.05%",
-      "Market Value": "$17646.24",
+      "Market Value": "$17102.07",
       "Shares Held": "97",
       "Asset Category": "Equity"
     },
@@ -846,7 +846,7 @@
       "Ticker": "OKE",
       "Identifier": "30609A109",
       "Weight": "0.10%",
-      "Market Value": "$36495.36",
+      "Market Value": "$36432.00",
       "Shares Held": "396",
       "Asset Category": "Equity"
     },
@@ -854,8 +854,8 @@
       "Name": "Okta Inc",
       "Ticker": "OKTA",
       "Identifier": "679295105",
-      "Weight": "0.06%",
-      "Market Value": "$21470.54",
+      "Weight": "0.05%",
+      "Market Value": "$19621.56",
       "Shares Held": "94",
       "Asset Category": "Equity"
     },
@@ -864,7 +864,7 @@
       "Ticker": "OMC",
       "Identifier": "681919106",
       "Weight": "0.04%",
-      "Market Value": "$14300.91",
+      "Market Value": "$14449.32",
       "Shares Held": "153",
       "Asset Category": "Equity"
     },
@@ -873,7 +873,7 @@
       "Ticker": "ON",
       "Identifier": "682189105",
       "Weight": "0.05%",
-      "Market Value": "$17526.96",
+      "Market Value": "$16880.16",
       "Shares Held": "264",
       "Asset Category": "Equity"
     },
@@ -881,8 +881,8 @@
       "Name": "Oracle Corp",
       "Ticker": "ORCL",
       "Identifier": "68389X105",
-      "Weight": "0.30%",
-      "Market Value": "$107369.52",
+      "Weight": "0.29%",
+      "Market Value": "$104374.80",
       "Shares Held": "1,101",
       "Asset Category": "Equity"
     },
@@ -891,7 +891,7 @@
       "Ticker": "ORLY",
       "Identifier": "67103H107",
       "Weight": "0.12%",
-      "Market Value": "$42347.55",
+      "Market Value": "$42928.80",
       "Shares Held": "465",
       "Asset Category": "Equity"
     },
@@ -900,7 +900,7 @@
       "Ticker": "OTIS",
       "Identifier": "68902V107",
       "Weight": "0.06%",
-      "Market Value": "$20919.36",
+      "Market Value": "$20526.00",
       "Shares Held": "264",
       "Asset Category": "Equity"
     },
@@ -918,7 +918,7 @@
       "Ticker": "P",
       "Identifier": "74624M102",
       "Weight": "0.05%",
-      "Market Value": "$19559.34",
+      "Market Value": "$18826.80",
       "Shares Held": "174",
       "Asset Category": "Equity"
     },
@@ -926,8 +926,8 @@
       "Name": "Palo Alto Networks Inc",
       "Ticker": "PANW",
       "Identifier": "697435105",
-      "Weight": "0.60%",
-      "Market Value": "$215573.82",
+      "Weight": "0.59%",
+      "Market Value": "$210274.68",
       "Shares Held": "462",
       "Asset Category": "Equity"
     },
@@ -936,7 +936,7 @@
       "Ticker": "PAYX",
       "Identifier": "704326107",
       "Weight": "0.06%",
-      "Market Value": "$23025.42",
+      "Market Value": "$22952.16",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -945,7 +945,7 @@
       "Ticker": "PCAR",
       "Identifier": "693718108",
       "Weight": "0.10%",
-      "Market Value": "$37517.70",
+      "Market Value": "$36781.80",
       "Shares Held": "330",
       "Asset Category": "Equity"
     },
@@ -954,7 +954,7 @@
       "Ticker": "PCG",
       "Identifier": "69331C108",
       "Weight": "0.06%",
-      "Market Value": "$22117.26",
+      "Market Value": "$21798.48",
       "Shares Held": "1,518",
       "Asset Category": "Equity"
     },
@@ -963,7 +963,7 @@
       "Ticker": "PEG",
       "Identifier": "744573106",
       "Weight": "0.07%",
-      "Market Value": "$25165.80",
+      "Market Value": "$25179.00",
       "Shares Held": "330",
       "Asset Category": "Equity"
     },
@@ -972,7 +972,7 @@
       "Ticker": "PEP",
       "Identifier": "713448108",
       "Weight": "0.31%",
-      "Market Value": "$110950.51",
+      "Market Value": "$110532.95",
       "Shares Held": "803",
       "Asset Category": "Equity"
     },
@@ -981,7 +981,7 @@
       "Ticker": "PFE",
       "Identifier": "717081103",
       "Weight": "0.26%",
-      "Market Value": "$94025.88",
+      "Market Value": "$94221.36",
       "Shares Held": "3,258",
       "Asset Category": "Equity"
     },
@@ -990,7 +990,7 @@
       "Ticker": "PFG",
       "Identifier": "74251V102",
       "Weight": "0.04%",
-      "Market Value": "$14484.36",
+      "Market Value": "$14149.08",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -999,7 +999,7 @@
       "Ticker": "PG",
       "Identifier": "742718109",
       "Weight": "0.64%",
-      "Market Value": "$229699.28",
+      "Market Value": "$230861.62",
       "Shares Held": "1,306",
       "Asset Category": "Equity"
     },
@@ -1008,7 +1008,7 @@
       "Ticker": "PGR",
       "Identifier": "743315103",
       "Weight": "0.22%",
-      "Market Value": "$78372.72",
+      "Market Value": "$78406.92",
       "Shares Held": "342",
       "Asset Category": "Equity"
     },
@@ -1017,7 +1017,7 @@
       "Ticker": "PH",
       "Identifier": "701094104",
       "Weight": "0.17%",
-      "Market Value": "$62772.60",
+      "Market Value": "$62571.96",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1026,7 +1026,7 @@
       "Ticker": "PHM",
       "Identifier": "745867101",
       "Weight": "0.05%",
-      "Market Value": "$16917.12",
+      "Market Value": "$16923.72",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1035,7 +1035,7 @@
       "Ticker": "PKG",
       "Identifier": "695156109",
       "Weight": "0.05%",
-      "Market Value": "$16323.12",
+      "Market Value": "$16210.26",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1044,7 +1044,7 @@
       "Ticker": "PLD",
       "Identifier": "74340W103",
       "Weight": "0.20%",
-      "Market Value": "$71630.46",
+      "Market Value": "$71195.22",
       "Shares Held": "558",
       "Asset Category": "Equity"
     },
@@ -1053,7 +1053,7 @@
       "Ticker": "PLTR",
       "Identifier": "69608A108",
       "Weight": "0.64%",
-      "Market Value": "$231473.92",
+      "Market Value": "$231005.56",
       "Shares Held": "1,301",
       "Asset Category": "Equity"
     },
@@ -1062,7 +1062,7 @@
       "Ticker": "PM",
       "Identifier": "718172109",
       "Weight": "0.48%",
-      "Market Value": "$172129.86",
+      "Market Value": "$170612.82",
       "Shares Held": "903",
       "Asset Category": "Equity"
     },
@@ -1071,7 +1071,7 @@
       "Ticker": "PNC",
       "Identifier": "693475105",
       "Weight": "0.13%",
-      "Market Value": "$47884.50",
+      "Market Value": "$47441.25",
       "Shares Held": "225",
       "Asset Category": "Equity"
     },
@@ -1080,7 +1080,7 @@
       "Ticker": "PNR",
       "Identifier": "G7S00T104",
       "Weight": "0.03%",
-      "Market Value": "$9398.40",
+      "Market Value": "$9257.16",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1089,7 +1089,7 @@
       "Ticker": "PNW",
       "Identifier": "723484101",
       "Weight": "0.02%",
-      "Market Value": "$6951.12",
+      "Market Value": "$6852.12",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1098,7 +1098,7 @@
       "Ticker": "PODD",
       "Identifier": "45784P101",
       "Weight": "0.02%",
-      "Market Value": "$8785.26",
+      "Market Value": "$8869.08",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1107,7 +1107,7 @@
       "Ticker": "PPG",
       "Identifier": "693506107",
       "Weight": "0.05%",
-      "Market Value": "$16558.08",
+      "Market Value": "$16337.64",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1116,7 +1116,7 @@
       "Ticker": "PPL",
       "Identifier": "69351T106",
       "Weight": "0.05%",
-      "Market Value": "$18912.96",
+      "Market Value": "$18807.36",
       "Shares Held": "528",
       "Asset Category": "Equity"
     },
@@ -1125,7 +1125,7 @@
       "Ticker": "PRU",
       "Identifier": "744320102",
       "Weight": "0.07%",
-      "Market Value": "$23842.00",
+      "Market Value": "$23578.00",
       "Shares Held": "200",
       "Asset Category": "Equity"
     },
@@ -1134,7 +1134,7 @@
       "Ticker": "PSA",
       "Identifier": "74460D109",
       "Weight": "0.09%",
-      "Market Value": "$31790.80",
+      "Market Value": "$31776.70",
       "Shares Held": "94",
       "Asset Category": "Equity"
     },
@@ -1143,7 +1143,7 @@
       "Ticker": "PSX",
       "Identifier": "718546104",
       "Weight": "0.16%",
-      "Market Value": "$56158.09",
+      "Market Value": "$55783.45",
       "Shares Held": "223",
       "Asset Category": "Equity"
     },
@@ -1152,7 +1152,7 @@
       "Ticker": "PTC",
       "Identifier": "69370C100",
       "Weight": "0.04%",
-      "Market Value": "$12969.00",
+      "Market Value": "$12943.92",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1161,7 +1161,7 @@
       "Ticker": "PWR",
       "Identifier": "74762E102",
       "Weight": "0.15%",
-      "Market Value": "$55007.40",
+      "Market Value": "$52305.96",
       "Shares Held": "84",
       "Asset Category": "Equity"
     },
@@ -1170,7 +1170,7 @@
       "Ticker": "PYPL",
       "Identifier": "70450Y103",
       "Weight": "0.08%",
-      "Market Value": "$28985.04",
+      "Market Value": "$29151.36",
       "Shares Held": "504",
       "Asset Category": "Equity"
     },
@@ -1179,7 +1179,7 @@
       "Ticker": "Q",
       "Identifier": "74743L100",
       "Weight": "0.04%",
-      "Market Value": "$15242.04",
+      "Market Value": "$14579.40",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1187,8 +1187,8 @@
       "Name": "QUALCOMM Inc",
       "Ticker": "QCOM",
       "Identifier": "747525103",
-      "Weight": "0.26%",
-      "Market Value": "$92322.90",
+      "Weight": "0.25%",
+      "Market Value": "$88880.10",
       "Shares Held": "570",
       "Asset Category": "Equity"
     },
@@ -1197,7 +1197,7 @@
       "Ticker": "RCL",
       "Identifier": "V7780T103",
       "Weight": "0.12%",
-      "Market Value": "$44498.70",
+      "Market Value": "$43842.60",
       "Shares Held": "135",
       "Asset Category": "Equity"
     },
@@ -1206,7 +1206,7 @@
       "Ticker": "RDDT",
       "Identifier": "75734B100",
       "Weight": "0.02%",
-      "Market Value": "$6817.30",
+      "Market Value": "$6759.90",
       "Shares Held": "70",
       "Asset Category": "Equity"
     },
@@ -1215,7 +1215,7 @@
       "Ticker": "REG",
       "Identifier": "758849103",
       "Weight": "0.03%",
-      "Market Value": "$10061.04",
+      "Market Value": "$9987.12",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1224,7 +1224,7 @@
       "Ticker": "REGN",
       "Identifier": "75886F107",
       "Weight": "0.16%",
-      "Market Value": "$56036.20",
+      "Market Value": "$56937.65",
       "Shares Held": "55",
       "Asset Category": "Equity"
     },
@@ -1233,7 +1233,7 @@
       "Ticker": "RF",
       "Identifier": "7591EP100",
       "Weight": "0.04%",
-      "Market Value": "$15699.42",
+      "Market Value": "$15562.80",
       "Shares Held": "594",
       "Asset Category": "Equity"
     },
@@ -1242,8 +1242,17 @@
       "Ticker": "RJF",
       "Identifier": "754730109",
       "Weight": "0.04%",
-      "Market Value": "$15032.52",
+      "Market Value": "$14831.64",
       "Shares Held": "93",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Rocket Cos Inc",
+      "Ticker": "RKT",
+      "Identifier": "77311W101",
+      "Weight": "0.02%",
+      "Market Value": "$7141.36",
+      "Shares Held": "472",
       "Asset Category": "Equity"
     },
     {
@@ -1251,7 +1260,7 @@
       "Ticker": "RL",
       "Identifier": "751212101",
       "Weight": "0.02%",
-      "Market Value": "$8399.37",
+      "Market Value": "$8143.59",
       "Shares Held": "21",
       "Asset Category": "Equity"
     },
@@ -1260,7 +1269,7 @@
       "Ticker": "RMD",
       "Identifier": "761152107",
       "Weight": "0.05%",
-      "Market Value": "$16537.92",
+      "Market Value": "$16484.79",
       "Shares Held": "69",
       "Asset Category": "Equity"
     },
@@ -1269,7 +1278,7 @@
       "Ticker": "ROK",
       "Identifier": "773903109",
       "Weight": "0.07%",
-      "Market Value": "$26572.92",
+      "Market Value": "$25794.12",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1278,7 +1287,7 @@
       "Ticker": "ROL",
       "Identifier": "775711104",
       "Weight": "0.02%",
-      "Market Value": "$7357.68",
+      "Market Value": "$7452.72",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -1287,7 +1296,7 @@
       "Ticker": "ROP",
       "Identifier": "776696106",
       "Weight": "0.09%",
-      "Market Value": "$32509.62",
+      "Market Value": "$32317.56",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1296,7 +1305,7 @@
       "Ticker": "ROST",
       "Identifier": "778296103",
       "Weight": "0.11%",
-      "Market Value": "$40595.94",
+      "Market Value": "$38872.35",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -1305,7 +1314,7 @@
       "Ticker": "RSG",
       "Identifier": "760759100",
       "Weight": "0.09%",
-      "Market Value": "$33171.60",
+      "Market Value": "$33133.32",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1314,7 +1323,7 @@
       "Ticker": "RTX",
       "Identifier": "75513E101",
       "Weight": "0.44%",
-      "Market Value": "$159438.98",
+      "Market Value": "$157042.68",
       "Shares Held": "773",
       "Asset Category": "Equity"
     },
@@ -1323,7 +1332,7 @@
       "Ticker": "RVTY",
       "Identifier": "714046109",
       "Weight": "0.03%",
-      "Market Value": "$10396.98",
+      "Market Value": "$10379.16",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1332,7 +1341,7 @@
       "Ticker": "SBAC",
       "Identifier": "78410G104",
       "Weight": "0.03%",
-      "Market Value": "$11992.20",
+      "Market Value": "$12010.68",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1341,7 +1350,7 @@
       "Ticker": "SBUX",
       "Identifier": "855244109",
       "Weight": "0.19%",
-      "Market Value": "$69668.69",
+      "Market Value": "$69585.88",
       "Shares Held": "637",
       "Asset Category": "Equity"
     },
@@ -1350,7 +1359,7 @@
       "Ticker": "SCHW",
       "Identifier": "808513105",
       "Weight": "0.23%",
-      "Market Value": "$81799.90",
+      "Market Value": "$82992.00",
       "Shares Held": "910",
       "Asset Category": "Equity"
     },
@@ -1359,7 +1368,7 @@
       "Ticker": "SHW",
       "Identifier": "824348106",
       "Weight": "0.13%",
-      "Market Value": "$47850.00",
+      "Market Value": "$47554.32",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1368,7 +1377,7 @@
       "Ticker": "SJM",
       "Identifier": "832696405",
       "Weight": "0.02%",
-      "Market Value": "$8986.56",
+      "Market Value": "$8920.56",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1377,7 +1386,7 @@
       "Ticker": "SKYD",
       "Identifier": "69932A204",
       "Weight": "0.01%",
-      "Market Value": "$2538.36",
+      "Market Value": "$2550.24",
       "Shares Held": "396",
       "Asset Category": "Equity"
     },
@@ -1386,7 +1395,7 @@
       "Ticker": "SLB",
       "Identifier": "806857108",
       "Weight": "0.11%",
-      "Market Value": "$40390.62",
+      "Market Value": "$39489.90",
       "Shares Held": "834",
       "Asset Category": "Equity"
     },
@@ -1395,7 +1404,7 @@
       "Ticker": "SMCI",
       "Identifier": "86800U302",
       "Weight": "0.02%",
-      "Market Value": "$8094.90",
+      "Market Value": "$7616.40",
       "Shares Held": "330",
       "Asset Category": "Equity"
     },
@@ -1404,7 +1413,7 @@
       "Ticker": "SMDS",
       "Identifier": "23335X204",
       "Weight": "0.00%",
-      "Market Value": "$0.00",
+      "Market Value": "$1243.75",
       "Shares Held": "142",
       "Asset Category": "Equity"
     },
@@ -1413,7 +1422,7 @@
       "Ticker": "SN",
       "Identifier": "G8068L108",
       "Weight": "0.03%",
-      "Market Value": "$12347.37",
+      "Market Value": "$12418.81",
       "Shares Held": "47",
       "Asset Category": "Equity"
     },
@@ -1422,7 +1431,7 @@
       "Ticker": "SNA",
       "Identifier": "833034101",
       "Weight": "0.03%",
-      "Market Value": "$10465.52",
+      "Market Value": "$10358.22",
       "Shares Held": "29",
       "Asset Category": "Equity"
     },
@@ -1430,8 +1439,8 @@
       "Name": "Sandisk Corp",
       "Ticker": "SNDK",
       "Identifier": "80004C200",
-      "Weight": "0.17%",
-      "Market Value": "$62090.76",
+      "Weight": "0.15%",
+      "Market Value": "$55042.98",
       "Shares Held": "606",
       "Asset Category": "Equity"
     },
@@ -1440,7 +1449,7 @@
       "Ticker": "SNPS",
       "Identifier": "871607107",
       "Weight": "0.12%",
-      "Market Value": "$43490.15",
+      "Market Value": "$42789.30",
       "Shares Held": "107",
       "Asset Category": "Equity"
     },
@@ -1449,7 +1458,7 @@
       "Ticker": "SO",
       "Identifier": "842587107",
       "Weight": "0.17%",
-      "Market Value": "$60654.06",
+      "Market Value": "$60464.16",
       "Shares Held": "633",
       "Asset Category": "Equity"
     },
@@ -1458,7 +1467,7 @@
       "Ticker": "SOLV",
       "Identifier": "83444M101",
       "Weight": "0.02%",
-      "Market Value": "$5721.54",
+      "Market Value": "$5806.68",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1467,7 +1476,7 @@
       "Ticker": "SPG",
       "Identifier": "828806109",
       "Weight": "0.13%",
-      "Market Value": "$46052.82",
+      "Market Value": "$45686.52",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -1476,7 +1485,7 @@
       "Ticker": "SPGI",
       "Identifier": "78409V104",
       "Weight": "0.22%",
-      "Market Value": "$78818.88",
+      "Market Value": "$79855.44",
       "Shares Held": "168",
       "Asset Category": "Equity"
     },
@@ -1484,8 +1493,8 @@
       "Name": "SPX US 01/15/27 C7550",
       "Ticker": "SPX 270115C07550000",
       "Identifier": "SPX 270115C07550000",
-      "Weight": "-0.58%",
-      "Market Value": "$-207900.00",
+      "Weight": "-0.43%",
+      "Market Value": "$-154260.00",
       "Shares Held": "-36",
       "Asset Category": "Option"
     },
@@ -1493,8 +1502,8 @@
       "Name": "SPX US 01/15/27 P6225",
       "Ticker": "SPX 270115P06225000",
       "Identifier": "SPX 270115P06225000",
-      "Weight": "-0.28%",
-      "Market Value": "$-101760.00",
+      "Weight": "-0.31%",
+      "Market Value": "$-112320.00",
       "Shares Held": "-48",
       "Asset Category": "Option"
     },
@@ -1502,8 +1511,8 @@
       "Name": "SPX US 01/15/27 P6810",
       "Ticker": "SPX 270115P06810000",
       "Identifier": "SPX 270115P06810000",
-      "Weight": "0.75%",
-      "Market Value": "$269280.00",
+      "Weight": "0.90%",
+      "Market Value": "$324240.00",
       "Shares Held": "48",
       "Asset Category": "Option"
     },
@@ -1512,7 +1521,7 @@
       "Ticker": "SRE",
       "Identifier": "816851109",
       "Weight": "0.08%",
-      "Market Value": "$30113.44",
+      "Market Value": "$30098.72",
       "Shares Held": "368",
       "Asset Category": "Equity"
     },
@@ -1521,7 +1530,7 @@
       "Ticker": "STE",
       "Identifier": "G8473T100",
       "Weight": "0.05%",
-      "Market Value": "$17183.76",
+      "Market Value": "$17231.28",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1530,7 +1539,7 @@
       "Ticker": "STLD",
       "Identifier": "858119100",
       "Weight": "0.04%",
-      "Market Value": "$15372.06",
+      "Market Value": "$14834.16",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1539,7 +1548,7 @@
       "Ticker": "STT",
       "Identifier": "857477103",
       "Weight": "0.07%",
-      "Market Value": "$25457.64",
+      "Market Value": "$25075.44",
       "Shares Held": "156",
       "Asset Category": "Equity"
     },
@@ -1547,8 +1556,8 @@
       "Name": "Seagate Technology Holdings PLC",
       "Ticker": "STX",
       "Identifier": "G7997R103",
-      "Weight": "0.20%",
-      "Market Value": "$71691.84",
+      "Weight": "0.19%",
+      "Market Value": "$67271.16",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1557,7 +1566,7 @@
       "Ticker": "STZ",
       "Identifier": "21036P108",
       "Weight": "0.03%",
-      "Market Value": "$11490.18",
+      "Market Value": "$11419.98",
       "Shares Held": "78",
       "Asset Category": "Equity"
     },
@@ -1566,7 +1575,7 @@
       "Ticker": "SW",
       "Identifier": "G8267P108",
       "Weight": "0.04%",
-      "Market Value": "$13866.60",
+      "Market Value": "$13612.50",
       "Shares Held": "330",
       "Asset Category": "Equity"
     },
@@ -1575,7 +1584,7 @@
       "Ticker": "SWK",
       "Identifier": "854502101",
       "Weight": "0.04%",
-      "Market Value": "$14464.56",
+      "Market Value": "$14512.08",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1584,7 +1593,7 @@
       "Ticker": "SWKS",
       "Identifier": "83088M102",
       "Weight": "0.03%",
-      "Market Value": "$10783.08",
+      "Market Value": "$10322.40",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1593,7 +1602,7 @@
       "Ticker": "SYF",
       "Identifier": "87165B103",
       "Weight": "0.03%",
-      "Market Value": "$11881.80",
+      "Market Value": "$11964.60",
       "Shares Held": "180",
       "Asset Category": "Equity"
     },
@@ -1602,7 +1611,7 @@
       "Ticker": "SYK",
       "Identifier": "863667101",
       "Weight": "0.18%",
-      "Market Value": "$63258.00",
+      "Market Value": "$62774.00",
       "Shares Held": "200",
       "Asset Category": "Equity"
     },
@@ -1611,7 +1620,7 @@
       "Ticker": "SYY",
       "Identifier": "871829107",
       "Weight": "0.06%",
-      "Market Value": "$22179.08",
+      "Market Value": "$22136.52",
       "Shares Held": "266",
       "Asset Category": "Equity"
     },
@@ -1619,8 +1628,8 @@
       "Name": "AT&T Inc",
       "Ticker": "T",
       "Identifier": "00206R102",
-      "Weight": "0.24%",
-      "Market Value": "$87890.20",
+      "Weight": "0.25%",
+      "Market Value": "$88197.24",
       "Shares Held": "3,838",
       "Asset Category": "Equity"
     },
@@ -1629,7 +1638,7 @@
       "Ticker": "TDG",
       "Identifier": "893641100",
       "Weight": "0.10%",
-      "Market Value": "$37721.42",
+      "Market Value": "$37010.28",
       "Shares Held": "31",
       "Asset Category": "Equity"
     },
@@ -1638,7 +1647,7 @@
       "Ticker": "TDY",
       "Identifier": "879360105",
       "Weight": "0.05%",
-      "Market Value": "$17518.80",
+      "Market Value": "$16889.86",
       "Shares Held": "26",
       "Asset Category": "Equity"
     },
@@ -1647,7 +1656,7 @@
       "Ticker": "TEL",
       "Identifier": "G87052109",
       "Weight": "0.10%",
-      "Market Value": "$35307.43",
+      "Market Value": "$34513.62",
       "Shares Held": "163",
       "Asset Category": "Equity"
     },
@@ -1656,7 +1665,7 @@
       "Ticker": "TER",
       "Identifier": "880770102",
       "Weight": "0.05%",
-      "Market Value": "$19790.40",
+      "Market Value": "$18632.04",
       "Shares Held": "84",
       "Asset Category": "Equity"
     },
@@ -1665,7 +1674,7 @@
       "Ticker": "TFC",
       "Identifier": "89832Q109",
       "Weight": "0.09%",
-      "Market Value": "$34160.10",
+      "Market Value": "$33885.93",
       "Shares Held": "741",
       "Asset Category": "Equity"
     },
@@ -1674,7 +1683,7 @@
       "Ticker": "TGT",
       "Identifier": "87612E106",
       "Weight": "0.13%",
-      "Market Value": "$47039.44",
+      "Market Value": "$47534.20",
       "Shares Held": "266",
       "Asset Category": "Equity"
     },
@@ -1682,8 +1691,8 @@
       "Name": "TJX Cos Inc/The",
       "Ticker": "TJX",
       "Identifier": "872540109",
-      "Weight": "0.25%",
-      "Market Value": "$88851.20",
+      "Weight": "0.24%",
+      "Market Value": "$87852.80",
       "Shares Held": "640",
       "Asset Category": "Equity"
     },
@@ -1692,7 +1701,7 @@
       "Ticker": "TKO",
       "Identifier": "87256C101",
       "Weight": "0.02%",
-      "Market Value": "$6459.47",
+      "Market Value": "$6518.68",
       "Shares Held": "31",
       "Asset Category": "Equity"
     },
@@ -1700,8 +1709,8 @@
       "Name": "Thermo Fisher Scientific Inc",
       "Ticker": "TMO",
       "Identifier": "883556102",
-      "Weight": "0.40%",
-      "Market Value": "$144713.60",
+      "Weight": "0.41%",
+      "Market Value": "$145414.70",
       "Shares Held": "205",
       "Asset Category": "Equity"
     },
@@ -1710,7 +1719,7 @@
       "Ticker": "TMUS",
       "Identifier": "872590104",
       "Weight": "0.13%",
-      "Market Value": "$46246.75",
+      "Market Value": "$46439.25",
       "Shares Held": "275",
       "Asset Category": "Equity"
     },
@@ -1719,7 +1728,7 @@
       "Ticker": "TPL",
       "Identifier": "88262P102",
       "Weight": "0.03%",
-      "Market Value": "$9230.10",
+      "Market Value": "$9018.57",
       "Shares Held": "33",
       "Asset Category": "Equity"
     },
@@ -1728,7 +1737,7 @@
       "Ticker": "TPR",
       "Identifier": "876030107",
       "Weight": "0.05%",
-      "Market Value": "$16934.28",
+      "Market Value": "$16522.44",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1737,7 +1746,7 @@
       "Ticker": "TRGP",
       "Identifier": "87612G101",
       "Weight": "0.11%",
-      "Market Value": "$41195.88",
+      "Market Value": "$40838.16",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1746,7 +1755,7 @@
       "Ticker": "TRMB",
       "Identifier": "896239100",
       "Weight": "0.03%",
-      "Market Value": "$10771.20",
+      "Market Value": "$10854.36",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -1755,7 +1764,7 @@
       "Ticker": "TROW",
       "Identifier": "74144T108",
       "Weight": "0.04%",
-      "Market Value": "$13778.16",
+      "Market Value": "$13564.32",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1764,7 +1773,7 @@
       "Ticker": "TRV",
       "Identifier": "89417E109",
       "Weight": "0.15%",
-      "Market Value": "$53819.04",
+      "Market Value": "$53952.36",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1773,7 +1782,7 @@
       "Ticker": "TSCO",
       "Identifier": "892356106",
       "Weight": "0.04%",
-      "Market Value": "$14806.44",
+      "Market Value": "$13776.84",
       "Shares Held": "396",
       "Asset Category": "Equity"
     },
@@ -1781,8 +1790,8 @@
       "Name": "Tesla Inc",
       "Ticker": "TSLA",
       "Identifier": "88160R101",
-      "Weight": "1.81%",
-      "Market Value": "$655397.40",
+      "Weight": "1.64%",
+      "Market Value": "$587519.52",
       "Shares Held": "1,596",
       "Asset Category": "Equity"
     },
@@ -1790,8 +1799,8 @@
       "Name": "Tyson Foods Inc",
       "Ticker": "TSN",
       "Identifier": "902494103",
-      "Weight": "0.03%",
-      "Market Value": "$12576.96",
+      "Weight": "0.04%",
+      "Market Value": "$12672.00",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -1800,7 +1809,7 @@
       "Ticker": "TT",
       "Identifier": "G8994E103",
       "Weight": "0.15%",
-      "Market Value": "$55750.20",
+      "Market Value": "$53553.72",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1809,7 +1818,7 @@
       "Ticker": "TTWO",
       "Identifier": "874054109",
       "Weight": "0.06%",
-      "Market Value": "$21611.34",
+      "Market Value": "$21578.79",
       "Shares Held": "93",
       "Asset Category": "Equity"
     },
@@ -1818,7 +1827,7 @@
       "Ticker": "TWLO",
       "Identifier": "90138F102",
       "Weight": "0.04%",
-      "Market Value": "$14154.75",
+      "Market Value": "$13656.00",
       "Shares Held": "75",
       "Asset Category": "Equity"
     },
@@ -1826,8 +1835,8 @@
       "Name": "Texas Instruments Inc",
       "Ticker": "TXN",
       "Identifier": "882508104",
-      "Weight": "0.42%",
-      "Market Value": "$150689.46",
+      "Weight": "0.41%",
+      "Market Value": "$146481.54",
       "Shares Held": "534",
       "Asset Category": "Equity"
     },
@@ -1836,7 +1845,7 @@
       "Ticker": "TXT",
       "Identifier": "883203101",
       "Weight": "0.03%",
-      "Market Value": "$10994.28",
+      "Market Value": "$10666.92",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -1845,7 +1854,7 @@
       "Ticker": "TYL",
       "Identifier": "902252105",
       "Weight": "0.02%",
-      "Market Value": "$8949.99",
+      "Market Value": "$8930.46",
       "Shares Held": "21",
       "Asset Category": "Equity"
     },
@@ -1854,7 +1863,7 @@
       "Ticker": "UAL",
       "Identifier": "910047109",
       "Weight": "0.05%",
-      "Market Value": "$18611.04",
+      "Market Value": "$17748.00",
       "Shares Held": "174",
       "Asset Category": "Equity"
     },
@@ -1863,7 +1872,7 @@
       "Ticker": "UBER",
       "Identifier": "90353T100",
       "Weight": "0.22%",
-      "Market Value": "$77988.48",
+      "Market Value": "$77142.88",
       "Shares Held": "1,208",
       "Asset Category": "Equity"
     },
@@ -1872,7 +1881,7 @@
       "Ticker": "UDR",
       "Identifier": "902653104",
       "Weight": "0.02%",
-      "Market Value": "$7399.26",
+      "Market Value": "$7353.72",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -1881,7 +1890,7 @@
       "Ticker": "UHS",
       "Identifier": "913903100",
       "Weight": "0.01%",
-      "Market Value": "$3561.00",
+      "Market Value": "$3608.80",
       "Shares Held": "20",
       "Asset Category": "Equity"
     },
@@ -1890,7 +1899,7 @@
       "Ticker": "ULTA",
       "Identifier": "90384S303",
       "Weight": "0.04%",
-      "Market Value": "$16173.36",
+      "Market Value": "$15714.24",
       "Shares Held": "24",
       "Asset Category": "Equity"
     },
@@ -1899,7 +1908,7 @@
       "Ticker": "UNH",
       "Identifier": "91324P102",
       "Weight": "0.53%",
-      "Market Value": "$191075.04",
+      "Market Value": "$190416.60",
       "Shares Held": "531",
       "Asset Category": "Equity"
     },
@@ -1908,7 +1917,7 @@
       "Ticker": "UNP",
       "Identifier": "907818108",
       "Weight": "0.29%",
-      "Market Value": "$103970.56",
+      "Market Value": "$102942.00",
       "Shares Held": "344",
       "Asset Category": "Equity"
     },
@@ -1917,7 +1926,7 @@
       "Ticker": "UPS",
       "Identifier": "911312106",
       "Weight": "0.14%",
-      "Market Value": "$51570.30",
+      "Market Value": "$50258.31",
       "Shares Held": "433",
       "Asset Category": "Equity"
     },
@@ -1926,7 +1935,7 @@
       "Ticker": "URI",
       "Identifier": "911363109",
       "Weight": "0.11%",
-      "Market Value": "$39820.55",
+      "Market Value": "$39727.10",
       "Shares Held": "35",
       "Asset Category": "Equity"
     },
@@ -1935,7 +1944,7 @@
       "Ticker": "USB",
       "Identifier": "902973304",
       "Weight": "0.14%",
-      "Market Value": "$50934.56",
+      "Market Value": "$50422.70",
       "Shares Held": "898",
       "Asset Category": "Equity"
     },
@@ -1943,8 +1952,8 @@
       "Name": "Visa Inc",
       "Ticker": "V",
       "Identifier": "92826C839",
-      "Weight": "1.14%",
-      "Market Value": "$412438.29",
+      "Weight": "1.16%",
+      "Market Value": "$414916.92",
       "Shares Held": "957",
       "Asset Category": "Equity"
     },
@@ -1953,7 +1962,7 @@
       "Ticker": "VEEV",
       "Identifier": "922475108",
       "Weight": "0.06%",
-      "Market Value": "$21154.21",
+      "Market Value": "$21630.84",
       "Shares Held": "77",
       "Asset Category": "Equity"
     },
@@ -1962,7 +1971,7 @@
       "Ticker": "VICI",
       "Identifier": "925652109",
       "Weight": "0.05%",
-      "Market Value": "$17917.68",
+      "Market Value": "$17765.22",
       "Shares Held": "726",
       "Asset Category": "Equity"
     },
@@ -1971,7 +1980,7 @@
       "Ticker": "VLO",
       "Identifier": "91913Y100",
       "Weight": "0.16%",
-      "Market Value": "$58089.94",
+      "Market Value": "$57201.59",
       "Shares Held": "163",
       "Asset Category": "Equity"
     },
@@ -1980,7 +1989,7 @@
       "Ticker": "VLTO",
       "Identifier": "92338C103",
       "Weight": "0.05%",
-      "Market Value": "$16846.20",
+      "Market Value": "$16695.00",
       "Shares Held": "140",
       "Asset Category": "Equity"
     },
@@ -1989,7 +1998,7 @@
       "Ticker": "VMC",
       "Identifier": "929160109",
       "Weight": "0.05%",
-      "Market Value": "$19281.90",
+      "Market Value": "$18544.02",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -1998,7 +2007,7 @@
       "Ticker": "VMRK",
       "Identifier": "29476L107",
       "Weight": "0.08%",
-      "Market Value": "$29211.60",
+      "Market Value": "$28978.40",
       "Shares Held": "440",
       "Asset Category": "Equity"
     },
@@ -2007,7 +2016,7 @@
       "Ticker": "VRSK",
       "Identifier": "92345Y106",
       "Weight": "0.04%",
-      "Market Value": "$13366.32",
+      "Market Value": "$13363.68",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -2016,7 +2025,7 @@
       "Ticker": "VRSN",
       "Identifier": "92343E102",
       "Weight": "0.03%",
-      "Market Value": "$12484.54",
+      "Market Value": "$12077.17",
       "Shares Held": "37",
       "Asset Category": "Equity"
     },
@@ -2024,8 +2033,8 @@
       "Name": "Vertiv Holdings Co",
       "Ticker": "VRT",
       "Identifier": "92537N108",
-      "Weight": "0.11%",
-      "Market Value": "$38499.54",
+      "Weight": "0.10%",
+      "Market Value": "$35128.77",
       "Shares Held": "201",
       "Asset Category": "Equity"
     },
@@ -2034,7 +2043,7 @@
       "Ticker": "VRTX",
       "Identifier": "92532F100",
       "Weight": "0.21%",
-      "Market Value": "$74438.24",
+      "Market Value": "$74262.80",
       "Shares Held": "136",
       "Asset Category": "Equity"
     },
@@ -2043,7 +2052,7 @@
       "Ticker": "VST",
       "Identifier": "92840M102",
       "Weight": "0.07%",
-      "Market Value": "$25551.90",
+      "Market Value": "$25583.58",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -2052,7 +2061,7 @@
       "Ticker": "VTR",
       "Identifier": "92276F100",
       "Weight": "0.07%",
-      "Market Value": "$23955.36",
+      "Market Value": "$23720.40",
       "Shares Held": "264",
       "Asset Category": "Equity"
     },
@@ -2060,8 +2069,8 @@
       "Name": "Viatris Inc",
       "Ticker": "VTRS",
       "Identifier": "92556V106",
-      "Weight": "0.04%",
-      "Market Value": "$16204.32",
+      "Weight": "0.05%",
+      "Market Value": "$16236.00",
       "Shares Held": "792",
       "Asset Category": "Equity"
     },
@@ -2070,7 +2079,7 @@
       "Ticker": "VYLR",
       "Identifier": "92892R108",
       "Weight": "0.07%",
-      "Market Value": "$26449.20",
+      "Market Value": "$26575.68",
       "Shares Held": "372",
       "Asset Category": "Equity"
     },
@@ -2078,8 +2087,8 @@
       "Name": "Verizon Communications Inc",
       "Ticker": "VZ",
       "Identifier": "92343V104",
-      "Weight": "0.31%",
-      "Market Value": "$112646.25",
+      "Weight": "0.32%",
+      "Market Value": "$113274.00",
       "Shares Held": "2,325",
       "Asset Category": "Equity"
     },
@@ -2088,7 +2097,7 @@
       "Ticker": "WAB",
       "Identifier": "929740108",
       "Weight": "0.08%",
-      "Market Value": "$27476.72",
+      "Market Value": "$27010.28",
       "Shares Held": "92",
       "Asset Category": "Equity"
     },
@@ -2097,7 +2106,7 @@
       "Ticker": "WAT",
       "Identifier": "941848103",
       "Weight": "0.07%",
-      "Market Value": "$26754.20",
+      "Market Value": "$26490.75",
       "Shares Held": "55",
       "Asset Category": "Equity"
     },
@@ -2106,7 +2115,7 @@
       "Ticker": "WDAY",
       "Identifier": "98138H101",
       "Weight": "0.06%",
-      "Market Value": "$22904.64",
+      "Market Value": "$22597.08",
       "Shares Held": "132",
       "Asset Category": "Equity"
     },
@@ -2114,8 +2123,8 @@
       "Name": "Western Digital Corp",
       "Ticker": "WDC",
       "Identifier": "958102105",
-      "Weight": "0.18%",
-      "Market Value": "$63759.28",
+      "Weight": "0.17%",
+      "Market Value": "$60363.66",
       "Shares Held": "202",
       "Asset Category": "Equity"
     },
@@ -2124,7 +2133,7 @@
       "Ticker": "WEC",
       "Identifier": "92939U106",
       "Weight": "0.07%",
-      "Market Value": "$23625.36",
+      "Market Value": "$23605.56",
       "Shares Held": "198",
       "Asset Category": "Equity"
     },
@@ -2133,7 +2142,7 @@
       "Ticker": "WELL",
       "Identifier": "95040Q104",
       "Weight": "0.28%",
-      "Market Value": "$100627.56",
+      "Market Value": "$100778.04",
       "Shares Held": "396",
       "Asset Category": "Equity"
     },
@@ -2142,7 +2151,7 @@
       "Ticker": "WFC",
       "Identifier": "949746101",
       "Weight": "0.38%",
-      "Market Value": "$136600.05",
+      "Market Value": "$135345.75",
       "Shares Held": "1,695",
       "Asset Category": "Equity"
     },
@@ -2160,7 +2169,7 @@
       "Ticker": "WMB",
       "Identifier": "969457100",
       "Weight": "0.14%",
-      "Market Value": "$51462.40",
+      "Market Value": "$51103.36",
       "Shares Held": "704",
       "Asset Category": "Equity"
     },
@@ -2169,7 +2178,7 @@
       "Ticker": "WMT",
       "Identifier": "931142103",
       "Weight": "0.88%",
-      "Market Value": "$318421.12",
+      "Market Value": "$315808.64",
       "Shares Held": "2,512",
       "Asset Category": "Equity"
     },
@@ -2178,7 +2187,7 @@
       "Ticker": "WRB",
       "Identifier": "084423102",
       "Weight": "0.03%",
-      "Market Value": "$9457.47",
+      "Market Value": "$9490.68",
       "Shares Held": "123",
       "Asset Category": "Equity"
     },
@@ -2186,8 +2195,8 @@
       "Name": "Williams-Sonoma Inc",
       "Ticker": "WSM",
       "Identifier": "969904101",
-      "Weight": "0.04%",
-      "Market Value": "$12759.12",
+      "Weight": "0.03%",
+      "Market Value": "$12472.68",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -2196,7 +2205,7 @@
       "Ticker": "WST",
       "Identifier": "955306105",
       "Weight": "0.03%",
-      "Market Value": "$11371.73",
+      "Market Value": "$11586.87",
       "Shares Held": "31",
       "Asset Category": "Equity"
     },
@@ -2204,8 +2213,8 @@
       "Name": "Willis Towers Watson PLC",
       "Ticker": "WTW",
       "Identifier": "G96629103",
-      "Weight": "0.06%",
-      "Market Value": "$23470.26",
+      "Weight": "0.07%",
+      "Market Value": "$23540.22",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -2214,7 +2223,7 @@
       "Ticker": "WY",
       "Identifier": "962166104",
       "Weight": "0.03%",
-      "Market Value": "$10670.88",
+      "Market Value": "$10797.60",
       "Shares Held": "528",
       "Asset Category": "Equity"
     },
@@ -2223,7 +2232,7 @@
       "Ticker": "WYNN",
       "Identifier": "983134107",
       "Weight": "0.02%",
-      "Market Value": "$5468.10",
+      "Market Value": "$5499.78",
       "Shares Held": "66",
       "Asset Category": "Equity"
     },
@@ -2232,7 +2241,7 @@
       "Ticker": "XEL",
       "Identifier": "98389B100",
       "Weight": "0.09%",
-      "Market Value": "$32376.96",
+      "Market Value": "$32040.36",
       "Shares Held": "396",
       "Asset Category": "Equity"
     },
@@ -2240,8 +2249,8 @@
       "Name": "ExxonMobil Holdings Corp",
       "Ticker": "XOM",
       "Identifier": "30233Q108",
-      "Weight": "1.04%",
-      "Market Value": "$375237.60",
+      "Weight": "1.05%",
+      "Market Value": "$374890.80",
       "Shares Held": "2,312",
       "Asset Category": "Equity"
     },
@@ -2250,17 +2259,8 @@
       "Ticker": "XYL",
       "Identifier": "98419M100",
       "Weight": "0.04%",
-      "Market Value": "$13750.69",
+      "Market Value": "$13571.22",
       "Shares Held": "137",
-      "Asset Category": "Equity"
-    },
-    {
-      "Name": "Block Inc",
-      "Ticker": "XYZ",
-      "Identifier": "852234103",
-      "Weight": "0.07%",
-      "Market Value": "$25544.08",
-      "Shares Held": "332",
       "Asset Category": "Equity"
     }
   ]
