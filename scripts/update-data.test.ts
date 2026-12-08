@@ -784,6 +784,10 @@ describe("pipeline", () => {
       const ranges = readJson(root, "ranges.json");
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([["1W", "1M", "1Q", "6M", "1Y", "2Y", "3Y", "5Y", "10Y"], { symbols: 3 }, ["IWMI", "SPYI", "XSPI"]]);
       expect(ranges.ranges.SPYI).toEqual({ asOf: "2026-09-22", close: 54.3, since: "2026-09-21", low: Array(9).fill(null), high: Array(9).fill(null) });
+      // candles.json (shared candles block) from the same chart request: one entry per fund, the mock has 2 bars
+      const candles = readJson(root, "candles.json");
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([["D", "W", "M", "Q", "Y"], { symbols: 3 }, ["IWMI", "SPYI", "XSPI"]]);
+      expect(candles.candles.SPYI).toEqual({ asOf: "2026-09-22", close: 54.3, since: "2026-09-21", D: [null, ["2026-09-21", 54.1, 54.1, 54.1], ["2026-09-22", 54.3, 54.3, 54.3]], W: [null, null, ["2026-09-21", 54.1, 54.3, 54.3]], M: [null, null, ["2026-09-01", 54.1, 54.3, 54.3]], Q: [null, null, ["2026-07-01", 54.1, 54.3, 54.3]], Y: [null, null, ["2026-01-01", 54.1, 54.3, 54.3]], ath: [null, null] });
       expect(readdirSync(path.join(root, "funds")).sort()).toEqual(["IWMI", "SPYI", "XSPI"]);
       const keys = Object.keys(index.funds[0].metrics);
       expect(keys).toContain("dividendYieldBasis");
