@@ -98,7 +98,7 @@ import {
 
 const REPO_ROOT = path.join(import.meta.dir, "..");
 const config = () => JSON.parse(readFileSync(path.join(REPO_ROOT, "scripts", "update-data.config.json"), "utf8"));
-const SEC_UA = "daggerok ETF feed daggerok@gmail.com";
+const SEC_UA = "";
 
 // ---------------------------------------------------------------------------
 // Isolation: clean env, pinned TZ, restored globals, temp dirs removed in finally
