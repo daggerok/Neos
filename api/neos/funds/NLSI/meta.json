@@ -22,11 +22,11 @@
   "navValue": 54.33,
   "aum": {
     "display": "$4.35M",
-    "value": 4346264,
+    "value": 4349544,
     "asOfDate": "Dec 07 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 4346264,
+  "aumValue": 4349544,
   "asOfDate": "Dec 07 2026",
   "inceptionDate": "Dec 09 2025",
   "inceptionDateFundPage": "Dec 09 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.14,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 4346264,
+  "totalNetAssets": 4349544,
   "sharesOutstanding": {
     "display": "80,000",
     "value": 80000,
-    "asOfDate": "Dec 08 2026"
+    "asOfDate": "Dec 09 2026"
   },
   "netAssetsAsOf": "Dec 07 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -249,8 +249,8 @@
     ],
     "pageSize": 250,
     "totalRows": 68,
-    "asOfDate": "Dec 08 2026",
-    "asOf": "2026-12-08",
+    "asOfDate": "Dec 09 2026",
+    "asOf": "2026-12-09",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=NLSI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
