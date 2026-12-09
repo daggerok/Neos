@@ -1139,6 +1139,54 @@ describe("pipeline 4", () => {
       expect(lines).toEqual(["NEW FUNDS: IWMI"]);
     });
   });
+
+  test("a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund", async () => {
+    await inTempRoot(async (root) => {
+      mockFetch(site(RICH_PAGES));
+      await main({ ...RUN_ENV, TICKERS: "SPYI" });
+      const history = () => Object.fromEntries(Object.entries(snapshot(root)).filter(([file]) => file.startsWith(path.join("funds", "SPYI", "history"))));
+      const published = history();
+      const meta = readFileSync(path.join(root, "funds", "SPYI", "meta.json"), "utf8");
+      const last = 1_790_086_400; // the last published day (Sep 22 2026) of the default chart: closes 54.1 and 54.3
+      const chart = (timestamps: number[]) => {
+        const close = timestamps.map((ts) => (ts === last ? 54.3 : 54.1));
+        return JSON.stringify({ chart: { result: [{ timestamp: timestamps, indicators: { quote: [{ close, volume: close.map(() => 5) }], adjclose: [{ adjclose: close }] }, meta: { exchangeName: "PCX" }, events: {} }] } });
+      };
+      const day = (ts: number) => Math.floor(ts / 86_400) * 86_400;
+      let retry: number[] | null = null;
+      const chartUrls: string[] = [];
+      const pages = { SPYI: RICH_PAGES.SPYI.replace("$53.640", "$54.000") };
+      const base = site(pages);
+      mockFetch((url) => {
+        if (!url.includes("finance.yahoo.com/v8/finance/chart/SPYI?") || url.includes("includePrePost=false")) return base(url);
+        chartUrls.push(url);
+        return new Response(chart(url.includes("period1=0&") ? [last + 13 * 86_400] : retry ?? [last + 13 * 86_400]));
+      });
+      const warned: string[] = [];
+      const realWarn = console.warn;
+      console.warn = (...args: unknown[]) => { warned.push(args.join(" ")); };
+      try {
+        // no overlap twice (Yahoo serves one bar of Oct 5): the history stays byte for byte, the new NAV is published, not failed
+        await main({ ...RUN_ENV, TICKERS: "SPYI" });
+        expect(history()).toEqual(published);
+        expect(readFileSync(path.join(root, "funds", "SPYI", "meta.json"), "utf8")).not.toBe(meta);
+        expect(readFileSync(path.join(root, "funds", "SPYI", "meta.json"), "utf8")).toContain("54.00");
+        expect(chartUrls.some((url) => url.includes(`period1=${day(last) - 10 * 86_400}&`))).toBe(true); // Sep 22 minus 10 days
+        expect(warned.filter((line) => line.startsWith("[ chart    ] SPYI:"))).toHaveLength(1);
+        expect(warned[warned.length - 1]).toContain("kept the published history");
+        expect(process.exitCode ?? 0).toBe(0);
+
+        // the request from Sep 12 overlaps the published days: joined, the history grows
+        retry = [last - 86_400, last, last + 13 * 86_400];
+        await main({ ...RUN_ENV, TICKERS: "SPYI" });
+        expect(readJson(root, "funds", "SPYI", "meta.json").history.totalRows).toBe(3);
+        expect(warned[warned.length - 1]).toContain("joined it");
+        expect(process.exitCode ?? 0).toBe(0);
+      } finally {
+        console.warn = realWarn;
+      }
+    });
+  });
 });
 
 describe("network", () => {
