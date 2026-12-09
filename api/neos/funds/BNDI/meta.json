@@ -74,7 +74,7 @@
         "Ex-Div Date": "12/09/2026",
         "Record Date": "12/09/2026",
         "Payable Date": "12/11/2025",
-        "Amount ($)": "$0.1542"
+        "Amount ($)": "$0.2166"
       },
       {
         "Declaration Date": "11/09/2026",
@@ -543,9 +543,9 @@
       "./history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1072,
-    "asOfDate": "Dec 07 2026",
-    "asOf": "2026-12-07",
+    "totalRows": 1073,
+    "asOfDate": "Dec 08 2026",
+    "asOf": "2026-12-08",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/BNDI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
