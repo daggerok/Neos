@@ -42,9 +42,9 @@ bun scripts/update-data.ts
 
 Run `bun scripts/update-data.ts --help` to print every control with its default and usage examples.
 
-Every control is listed in [`scripts/update-data.config.json`](./scripts/update-data.config.json) (a flat object, all values strings). The updater and the workflow use the same resolver (`resolveControls` in `scripts/update-data.ts`), with this precedence: file defaults < `advanced` JSON < nonblank workflow inputs < protected Actions variable or environment variable. A blank input inherits the file value; `advanced` can set a key to an empty string on purpose. Unknown keys, non-scalar values and multiline values are rejected. All supplied filters use **AND** logic.
+Every control is listed in [`scripts/update-data.config.json`](./scripts/update-data.config.json) (a flat object, all values strings). The updater and the workflow use the same resolver (`resolveControls` in `scripts/update-data.ts`), with this precedence: file defaults < `advanced` JSON < nonblank workflow inputs < environment variable (`SEC_UA`: the repository secret in the workflow). A blank input inherits the file value; `advanced` can set a key to an empty string on purpose. Unknown keys, non-scalar values and multiline values are rejected. All supplied filters use **AND** logic.
 
-The **Update NEOS ETF data** GitHub Actions workflow (`.github/workflows/update-data.yml`) runs every workday at 9:37 and 20:07 New York time and on `workflow_dispatch`. It exposes the most common controls as individual inputs plus an `advanced` JSON object for the rest, and commits `api/neos/**` and nothing else - a data run never rewrites app code or CI config. The `SEC_UA` repository Actions variable, when nonblank, wins over every other layer.
+The **Update NEOS ETF data** GitHub Actions workflow (`.github/workflows/update-data.yml`) runs every workday at 9:37 and 20:07 New York time and on `workflow_dispatch`. It exposes the most common controls as individual inputs plus an `advanced` JSON object for the rest, and commits `api/neos/**` and nothing else - a data run never rewrites app code or CI config. the repository secret `SEC_UA`, when nonblank, wins over every other layer.
 
 ### Data sources
 
@@ -171,7 +171,7 @@ Defaults below are the values in `scripts/update-data.config.json`. Environment 
 | `HISTORY_PAGE_SIZE` | `1000` | Rows per generated history JSON page |
 | `HISTORY_RANGE` | `max` | Yahoo history window: `max` or `Ny` (for example `5y`); sent as explicit period1/period2 because Yahoo ignores `range` when period1=0. A window keeps the older published history (Adj Close rescaled by the overlapping days), and a window that does not join it keeps the published history |
 | `STORE_RAW_DOWNLOADS` | `false` | Keep raw samples under `api/neos/raw` |
-| `SEC_UA` | `daggerok ETF feed daggerok@gmail.com` | Declared User-Agent for SEC EDGAR requests; redacted in config logs, the `SEC_UA` repository Actions variable overrides it |
+| `SEC_UA` | the line of `~/.config/daggerok/sec-ua` | SEC User-Agent with your contact (`<your name> <your email>`); SEC policy requires automated tools to declare one. Never in a repo file. Order: the environment variable `SEC_UA` (your shell; in the workflow the repository secret `SEC_UA`, masked, passed only to the updater step, never a workflow input), else the one line of `~/.config/daggerok/sec-ua` (outside every repo: the first run of `investments/scripts/update-data.sh` asks for it once and saves it there), else blank: no request reaches SEC EDGAR, the EDGAR fallback is skipped with one `[ notice   ]` line and the published data is kept. Redacted in logs |
 | `EDGAR_FALLBACK` | `true` | Use the fund's own N-PORT-P filing (its series id from SEC's fund ticker table, the report period strictly newer than the published holdings) when a holdings CSV is unavailable |
 | `SKIP_YAHOO` | `false` | Do not call Yahoo; the previously published history pages and manifest stay untouched |
 | `SKIP_NEOS` | `false` | Do not read neosfunds.com; the published fund data stays as it is and only the Yahoo history is refreshed |
