@@ -13,39 +13,39 @@
   "managementFee": "0.98%",
   "managementFeeValue": 0.98,
   "nav": {
-    "display": "$18.77",
-    "value": 18.77,
-    "asOfDate": "Dec 08 2026",
-    "dailyChangeText": "$-0.13 (-0.66%)",
+    "display": "$19.82",
+    "value": 19.82,
+    "asOfDate": "Dec 09 2026",
+    "dailyChangeText": "$1.05 (5.58%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 18.77,
+  "navValue": 19.82,
   "aum": {
     "display": "$847.30M",
     "value": 847296450,
-    "asOfDate": "Dec 08 2026",
+    "asOfDate": "Dec 09 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
   "aumValue": 847296450,
-  "asOfDate": "Dec 08 2026",
+  "asOfDate": "Dec 09 2026",
   "inceptionDate": "Oct 16 2024",
   "inceptionDateFundPage": "Oct 16 2024",
   "exchange": "Cboe",
-  "closePrice": "$18.78",
-  "closePriceValue": 18.78,
+  "closePrice": "$19.79",
+  "closePriceValue": 19.79,
   "premiumDiscount": {
-    "display": "0.04%",
-    "value": 0.04,
-    "derivedValue": 0.05,
+    "display": "-0.15%",
+    "value": -0.15,
+    "derivedValue": -0.15,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": 0.04,
-  "premiumDiscountDerivedValue": 0.05,
+  "premiumDiscountValue": -0.15,
+  "premiumDiscountDerivedValue": -0.15,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
     "display": "0.12%",
     "value": 0.12,
-    "asOfDate": "Dec 08 2026",
+    "asOfDate": "Dec 09 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
   "bidAskSpreadValue": 0.12,
@@ -56,7 +56,7 @@
     "value": 42750000,
     "asOfDate": "Dec 10 2026"
   },
-  "netAssetsAsOf": "Dec 08 2026",
+  "netAssetsAsOf": "Dec 09 2026",
   "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -367,9 +367,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 538,
-    "asOfDate": "Dec 09 2026",
-    "asOf": "2026-12-09",
+    "totalRows": 539,
+    "asOfDate": "Dec 10 2026",
+    "asOf": "2026-12-10",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/BTCI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -409,10 +409,10 @@
     "managementFeeValue": 0.98
   },
   "marketPrice": {
-    "display": "$18.78",
-    "value": 18.78,
-    "asOfDate": "Dec 08 2026",
-    "dailyChangeText": "$-0.13 (-0.69%)",
+    "display": "$19.79",
+    "value": 19.79,
+    "asOfDate": "Dec 09 2026",
+    "dailyChangeText": "$1.01 (5.38%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {
@@ -433,8 +433,8 @@
   },
   "navIndex": {
     "startDate": "2024-10-16",
-    "endDate": "2026-12-08",
-    "points": 784,
+    "endDate": "2026-12-09",
+    "points": 785,
     "benchmarkName": "S&P Bitcoin Index (USD)",
     "source": "NEOS fund page \"Growth of $10,000 at NAV Since Inception\" chart series"
   },
