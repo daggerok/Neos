@@ -22,11 +22,11 @@
   "navValue": 49.52,
   "aum": {
     "display": "$2.05B",
-    "value": 2047223388,
+    "value": 2048036984,
     "asOfDate": "Dec 08 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 2047223388,
+  "aumValue": 2048036984,
   "asOfDate": "Dec 08 2026",
   "inceptionDate": "Aug 29 2022",
   "inceptionDateFundPage": "Aug 29 2022",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.02,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 2047223388,
+  "totalNetAssets": 2048036984,
   "sharesOutstanding": {
     "display": "41,510,000",
     "value": 41510000,
-    "asOfDate": "Dec 09 2026"
+    "asOfDate": "Dec 10 2026"
   },
   "netAssetsAsOf": "Dec 08 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -532,8 +532,8 @@
     ],
     "pageSize": 250,
     "totalRows": 24,
-    "asOfDate": "Dec 09 2026",
-    "asOf": "2026-12-09",
+    "asOfDate": "Dec 10 2026",
+    "asOf": "2026-12-10",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=CSHI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

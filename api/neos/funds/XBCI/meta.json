@@ -21,12 +21,12 @@
   },
   "navValue": 15.86,
   "aum": {
-    "display": "$133.05M",
-    "value": 133046942,
+    "display": "$143.01M",
+    "value": 143008389,
     "asOfDate": "Dec 08 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 133046942,
+  "aumValue": 143008389,
   "asOfDate": "Dec 08 2026",
   "inceptionDate": "Feb 02 2026",
   "inceptionDateFundPage": "Feb 02 2026",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.27,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 133046942,
+  "totalNetAssets": 143008389,
   "sharesOutstanding": {
     "display": "8,390,000",
     "value": 8390000,
-    "asOfDate": "Dec 09 2026"
+    "asOfDate": "Dec 10 2026"
   },
   "netAssetsAsOf": "Dec 08 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -245,8 +245,8 @@
     ],
     "pageSize": 250,
     "totalRows": 7,
-    "asOfDate": "Dec 09 2026",
-    "asOf": "2026-12-09",
+    "asOfDate": "Dec 10 2026",
+    "asOf": "2026-12-10",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=XBCI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

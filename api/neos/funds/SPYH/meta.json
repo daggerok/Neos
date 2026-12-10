@@ -22,11 +22,11 @@
   "navValue": 53.73,
   "aum": {
     "display": "$36.00M",
-    "value": 35998028,
+    "value": 35997224,
     "asOfDate": "Dec 08 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 35998028,
+  "aumValue": 35997224,
   "asOfDate": "Dec 08 2026",
   "inceptionDate": "Apr 02 2025",
   "inceptionDateFundPage": "Apr 02 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.11,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 35998028,
+  "totalNetAssets": 35997224,
   "sharesOutstanding": {
     "display": "670,000",
     "value": 670000,
-    "asOfDate": "Dec 09 2026"
+    "asOfDate": "Dec 10 2026"
   },
   "netAssetsAsOf": "Dec 08 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -307,8 +307,8 @@
     ],
     "pageSize": 250,
     "totalRows": 506,
-    "asOfDate": "Dec 09 2026",
-    "asOf": "2026-12-09",
+    "asOfDate": "Dec 10 2026",
+    "asOf": "2026-12-10",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=SPYH",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

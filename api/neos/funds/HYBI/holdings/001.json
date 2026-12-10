@@ -17,8 +17,8 @@
       "Name": "United States Treasury Bill 02/16/2027",
       "Ticker": "912797WZ6",
       "Identifier": "912797WZ6",
-      "Weight": "99.17%",
-      "Market Value": "$196389620.82",
+      "Weight": "99.13%",
+      "Market Value": "$196412841.71",
       "Shares Held": "197,971,000",
       "Asset Category": "Treasury"
     },
@@ -26,8 +26,8 @@
       "Name": "SPXW US 12/17/26 P6575",
       "Ticker": "SPXW 261217P06575000",
       "Identifier": "SPXW 261217P06575000",
-      "Weight": "0.03%",
-      "Market Value": "$49595.00",
+      "Weight": "0.02%",
+      "Market Value": "$34125.00",
       "Shares Held": "91",
       "Asset Category": "Option"
     },
@@ -35,8 +35,8 @@
       "Name": "SPXW US 12/17/26 P6660",
       "Ticker": "SPXW 261217P06660000",
       "Identifier": "SPXW 261217P06660000",
-      "Weight": "0.03%",
-      "Market Value": "$64155.00",
+      "Weight": "0.02%",
+      "Market Value": "$44590.00",
       "Shares Held": "91",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "SPXW US 12/17/26 P6725",
       "Ticker": "SPXW 261217P06725000",
       "Identifier": "SPXW 261217P06725000",
-      "Weight": "0.04%",
-      "Market Value": "$78260.00",
+      "Weight": "0.03%",
+      "Market Value": "$55510.00",
       "Shares Held": "91",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "SPXW US 12/17/26 P6875",
       "Ticker": "SPXW 261217P06875000",
       "Identifier": "SPXW 261217P06875000",
-      "Weight": "-0.07%",
-      "Market Value": "$-145600.00",
+      "Weight": "-0.06%",
+      "Market Value": "$-115570.00",
       "Shares Held": "-91",
       "Asset Category": "Option"
     },
@@ -62,8 +62,8 @@
       "Name": "SPXW US 12/17/26 P6950",
       "Ticker": "SPXW 261217P06950000",
       "Identifier": "SPXW 261217P06950000",
-      "Weight": "-0.10%",
-      "Market Value": "$-202930.00",
+      "Weight": "-0.08%",
+      "Market Value": "$-150605.00",
       "Shares Held": "-91",
       "Asset Category": "Option"
     },
@@ -71,8 +71,8 @@
       "Name": "SPXW US 12/17/26 P7020",
       "Ticker": "SPXW 261217P07020000",
       "Identifier": "SPXW 261217P07020000",
-      "Weight": "-0.14%",
-      "Market Value": "$-270270.00",
+      "Weight": "-0.11%",
+      "Market Value": "$-215670.00",
       "Shares Held": "-91",
       "Asset Category": "Option"
     },
@@ -80,9 +80,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.05%",
-      "Market Value": "$2071205.43",
-      "Shares Held": "2,071,205",
+      "Weight": "1.04%",
+      "Market Value": "$2067864.59",
+      "Shares Held": "2,067,865",
       "Asset Category": "Cash"
     }
   ]

@@ -17,8 +17,8 @@
       "Name": "AMLP 01/15/2027 50 C",
       "Ticker": "2AMLP 270115C00050000",
       "Identifier": "2AMLP 270115C00050000",
-      "Weight": "-0.63%",
-      "Market Value": "$-5929334.38",
+      "Weight": "-0.64%",
+      "Market Value": "$-5979932.54",
       "Shares Held": "-54,998",
       "Asset Category": "Option"
     },
@@ -27,7 +27,7 @@
       "Ticker": "2AMLP 270115C00051000",
       "Identifier": "2AMLP 270115C00051000",
       "Weight": "-0.34%",
-      "Market Value": "$-3196483.76",
+      "Market Value": "$-3218482.96",
       "Shares Held": "-54,998",
       "Asset Category": "Option"
     },
@@ -36,7 +36,7 @@
       "Ticker": "AM",
       "Identifier": "03676B102",
       "Weight": "2.48%",
-      "Market Value": "$23345812.43",
+      "Market Value": "$23269696.60",
       "Shares Held": "1,087,369",
       "Asset Category": "Equity"
     },
@@ -45,7 +45,7 @@
       "Ticker": "CQP",
       "Identifier": "16411Q101",
       "Weight": "3.38%",
-      "Market Value": "$31761381.44",
+      "Market Value": "$31714031.36",
       "Shares Held": "526,112",
       "Asset Category": "Equity"
     },
@@ -53,8 +53,8 @@
       "Name": "Centuri Holdings Inc",
       "Ticker": "CTRI",
       "Identifier": "155923105",
-      "Weight": "3.14%",
-      "Market Value": "$29561924.88",
+      "Weight": "3.37%",
+      "Market Value": "$31550800.56",
       "Shares Held": "1,506,724",
       "Asset Category": "Equity"
     },
@@ -63,7 +63,7 @@
       "Ticker": "DKL",
       "Identifier": "24664T103",
       "Weight": "1.04%",
-      "Market Value": "$9773751.68",
+      "Market Value": "$9764177.08",
       "Shares Held": "191,492",
       "Asset Category": "Equity"
     },
@@ -71,8 +71,8 @@
       "Name": "DT Midstream Inc",
       "Ticker": "DTM",
       "Identifier": "23345M107",
-      "Weight": "4.37%",
-      "Market Value": "$41086143.56",
+      "Weight": "4.34%",
+      "Market Value": "$40696351.08",
       "Shares Held": "336,028",
       "Asset Category": "Equity"
     },
@@ -80,8 +80,8 @@
       "Name": "Enbridge Inc",
       "Ticker": "ENB CN",
       "Identifier": "2466149",
-      "Weight": "9.58%",
-      "Market Value": "$90028546.59",
+      "Weight": "9.59%",
+      "Market Value": "$89934319.19",
       "Shares Held": "1,850,594",
       "Asset Category": "Equity"
     },
@@ -89,8 +89,8 @@
       "Name": "Enterprise Products Partners LP",
       "Ticker": "EPD",
       "Identifier": "293792107",
-      "Weight": "2.75%",
-      "Market Value": "$25873166.70",
+      "Weight": "2.73%",
+      "Market Value": "$25603005.12",
       "Shares Held": "692,722",
       "Asset Category": "Equity"
     },
@@ -99,7 +99,7 @@
       "Ticker": "GEL",
       "Identifier": "371927104",
       "Weight": "0.89%",
-      "Market Value": "$8361132.31",
+      "Market Value": "$8347850.13",
       "Shares Held": "664,109",
       "Asset Category": "Equity"
     },
@@ -108,7 +108,7 @@
       "Ticker": "HESM",
       "Identifier": "428103105",
       "Weight": "1.94%",
-      "Market Value": "$18281077.92",
+      "Market Value": "$18202488.63",
       "Shares Held": "604,533",
       "Asset Category": "Equity"
     },
@@ -116,8 +116,8 @@
       "Name": "Kinder Morgan Inc",
       "Ticker": "KMI",
       "Identifier": "49456B101",
-      "Weight": "6.83%",
-      "Market Value": "$64231627.59",
+      "Weight": "6.78%",
+      "Market Value": "$63536605.47",
       "Shares Held": "1,930,617",
       "Asset Category": "Equity"
     },
@@ -125,8 +125,8 @@
       "Name": "Kinetik Holdings Inc",
       "Ticker": "KNTK",
       "Identifier": "02215L209",
-      "Weight": "3.62%",
-      "Market Value": "$34021106.74",
+      "Weight": "3.60%",
+      "Market Value": "$33779985.16",
       "Shares Held": "574,099",
       "Asset Category": "Equity"
     },
@@ -134,8 +134,8 @@
       "Name": "Cheniere Energy Inc",
       "Ticker": "LNG",
       "Identifier": "16411R208",
-      "Weight": "5.51%",
-      "Market Value": "$51805822.64",
+      "Weight": "5.49%",
+      "Market Value": "$51425774.40",
       "Shares Held": "159,016",
       "Asset Category": "Equity"
     },
@@ -143,8 +143,8 @@
       "Name": "MPLX LP",
       "Ticker": "MPLX",
       "Identifier": "55336V100",
-      "Weight": "4.68%",
-      "Market Value": "$44023113.62",
+      "Weight": "4.64%",
+      "Market Value": "$43538851.92",
       "Shares Held": "745,018",
       "Asset Category": "Equity"
     },
@@ -153,7 +153,7 @@
       "Ticker": "NEXT",
       "Identifier": "65342K105",
       "Weight": "2.54%",
-      "Market Value": "$23850164.11",
+      "Market Value": "$23774328.93",
       "Shares Held": "3,791,759",
       "Asset Category": "Equity"
     },
@@ -161,8 +161,8 @@
       "Name": "ONEOK Inc",
       "Ticker": "OKE",
       "Identifier": "30609A109",
-      "Weight": "6.57%",
-      "Market Value": "$61721762.69",
+      "Weight": "6.56%",
+      "Market Value": "$61471156.11",
       "Shares Held": "659,491",
       "Asset Category": "Equity"
     },
@@ -170,8 +170,8 @@
       "Name": "Plains All American Pipeline LP",
       "Ticker": "PAA",
       "Identifier": "726503105",
-      "Weight": "3.02%",
-      "Market Value": "$28361665.50",
+      "Weight": "2.99%",
+      "Market Value": "$28025955.99",
       "Shares Held": "1,157,619",
       "Asset Category": "Equity"
     },
@@ -180,7 +180,7 @@
       "Ticker": "PAGP",
       "Identifier": "72651A207",
       "Weight": "2.32%",
-      "Market Value": "$21819399.27",
+      "Market Value": "$21711258.90",
       "Shares Held": "831,849",
       "Asset Category": "Equity"
     },
@@ -188,8 +188,8 @@
       "Name": "PEMBINA PIPELINE CORP",
       "Ticker": "PPL CN",
       "Identifier": "B4PT2P8",
-      "Weight": "5.17%",
-      "Market Value": "$48627157.69",
+      "Weight": "5.22%",
+      "Market Value": "$48922826.46",
       "Shares Held": "934,883",
       "Asset Category": "Equity"
     },
@@ -197,8 +197,8 @@
       "Name": "Rockpoint Gas Storage Inc",
       "Ticker": "RGSI CN",
       "Identifier": "BNNSTV5",
-      "Weight": "2.85%",
-      "Market Value": "$26799306.55",
+      "Weight": "2.82%",
+      "Market Value": "$26471393.27",
       "Shares Held": "1,509,472",
       "Asset Category": "Equity"
     },
@@ -206,8 +206,8 @@
       "Name": "Teekay Tankers Ltd",
       "Ticker": "TNK",
       "Identifier": "G8726X106",
-      "Weight": "3.32%",
-      "Market Value": "$31170132.40",
+      "Weight": "3.29%",
+      "Market Value": "$30834048.52",
       "Shares Held": "329,494",
       "Asset Category": "Equity"
     },
@@ -215,8 +215,8 @@
       "Name": "Targa Resources Corp",
       "Ticker": "TRGP",
       "Identifier": "87612G101",
-      "Weight": "5.23%",
-      "Market Value": "$49122552.64",
+      "Weight": "5.21%",
+      "Market Value": "$48804051.52",
       "Shares Held": "156,128",
       "Asset Category": "Equity"
     },
@@ -224,8 +224,8 @@
       "Name": "TC Energy Corp",
       "Ticker": "TRP CN",
       "Identifier": "BJMY6G0",
-      "Weight": "8.88%",
-      "Market Value": "$83447212.43",
+      "Weight": "8.91%",
+      "Market Value": "$83557650.17",
       "Shares Held": "1,248,120",
       "Asset Category": "Equity"
     },
@@ -234,7 +234,7 @@
       "Ticker": "WMB",
       "Identifier": "969457100",
       "Weight": "9.79%",
-      "Market Value": "$91994633.01",
+      "Market Value": "$91756920.78",
       "Shares Held": "1,251,117",
       "Asset Category": "Equity"
     },
@@ -243,8 +243,8 @@
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
       "Weight": "1.07%",
-      "Market Value": "$10034936.79",
-      "Shares Held": "10,034,937",
+      "Market Value": "$10018375.88",
+      "Shares Held": "10,018,376",
       "Asset Category": "Cash"
     }
   ]
