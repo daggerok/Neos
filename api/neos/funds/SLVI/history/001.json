@@ -2,7 +2,7 @@
   "ticker": "SLVI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 46,
+  "totalRows": 47,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-11",
+      "Close": "35.04",
+      "Adj Close": "35.04",
+      "Volume": "2600"
+    },
     {
       "Date": "2026-12-10",
       "Close": "35.54",
