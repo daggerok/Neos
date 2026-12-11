@@ -21,12 +21,12 @@
   },
   "navValue": 52.46,
   "aum": {
-    "display": "$937.53M",
-    "value": 937529893,
+    "display": "$925.76M",
+    "value": 925759197,
     "asOfDate": "Dec 09 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 937529893,
+  "aumValue": 925759197,
   "asOfDate": "Dec 09 2026",
   "inceptionDate": "Dec 17 2025",
   "inceptionDateFundPage": "Dec 17 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.17,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 937529893,
+  "totalNetAssets": 925759197,
   "sharesOutstanding": {
-    "display": "17,870,000",
-    "value": 17870000,
-    "asOfDate": "Dec 10 2026"
+    "display": "17,890,000",
+    "value": 17890000,
+    "asOfDate": "Dec 11 2026"
   },
   "netAssetsAsOf": "Dec 09 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -249,8 +249,8 @@
     ],
     "pageSize": 250,
     "totalRows": 26,
-    "asOfDate": "Dec 10 2026",
-    "asOf": "2026-12-10",
+    "asOfDate": "Dec 11 2026",
+    "asOf": "2026-12-11",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=MLPI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
