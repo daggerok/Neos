@@ -21,12 +21,12 @@
   },
   "navValue": 47.55,
   "aum": {
-    "display": "$14.36B",
-    "value": 14355971455,
+    "display": "$14.57B",
+    "value": 14566915285,
     "asOfDate": "Dec 10 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 14355971455,
+  "aumValue": 14566915285,
   "asOfDate": "Dec 10 2026",
   "inceptionDate": "Jan 29 2024",
   "inceptionDateFundPage": "Jan 29 2024",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.02,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 14355971455,
+  "totalNetAssets": 14566915285,
   "sharesOutstanding": {
-    "display": "301,910,000",
-    "value": 301910000,
-    "asOfDate": "Dec 11 2026"
+    "display": "302,510,000",
+    "value": 302510000,
+    "asOfDate": "Dec 14 2026"
   },
   "netAssetsAsOf": "Dec 10 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -413,8 +413,8 @@
     ],
     "pageSize": 250,
     "totalRows": 104,
-    "asOfDate": "Dec 11 2026",
-    "asOf": "2026-12-11",
+    "asOfDate": "Dec 14 2026",
+    "asOf": "2026-12-14",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=QQQI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

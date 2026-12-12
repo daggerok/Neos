@@ -18,7 +18,7 @@
       "Ticker": "XEL",
       "Identifier": "98389B100",
       "Weight": "0.07%",
-      "Market Value": "$96985.50",
+      "Market Value": "$94009.95",
       "Shares Held": "1,245",
       "Asset Category": "Equity"
     },
@@ -26,8 +26,8 @@
       "Name": "ExxonMobil Holdings Corp",
       "Ticker": "XOM",
       "Identifier": "30233Q108",
-      "Weight": "1.17%",
-      "Market Value": "$1532171.16",
+      "Weight": "1.11%",
+      "Market Value": "$1451570.64",
       "Shares Held": "9,516",
       "Asset Category": "Equity"
     },
@@ -45,7 +45,7 @@
       "Ticker": "XYZ",
       "Identifier": "852234103",
       "Weight": "0.06%",
-      "Market Value": "$73626.30",
+      "Market Value": "$74555.37",
       "Shares Held": "999",
       "Asset Category": "Equity"
     },
@@ -54,7 +54,7 @@
       "Ticker": "YUM",
       "Identifier": "988498101",
       "Weight": "0.08%",
-      "Market Value": "$100272.12",
+      "Market Value": "$100970.61",
       "Shares Held": "597",
       "Asset Category": "Equity"
     },
@@ -63,7 +63,7 @@
       "Ticker": "ZBH",
       "Identifier": "98956P102",
       "Weight": "0.03%",
-      "Market Value": "$36808.64",
+      "Market Value": "$37554.88",
       "Shares Held": "352",
       "Asset Category": "Equity"
     },
@@ -72,7 +72,7 @@
       "Ticker": "ZBRA",
       "Identifier": "989207105",
       "Weight": "0.01%",
-      "Market Value": "$16515.36",
+      "Market Value": "$16611.48",
       "Shares Held": "54",
       "Asset Category": "Equity"
     },
@@ -81,7 +81,7 @@
       "Ticker": "ZTS",
       "Identifier": "98978V103",
       "Weight": "0.06%",
-      "Market Value": "$73147.08",
+      "Market Value": "$72771.60",
       "Shares Held": "894",
       "Asset Category": "Equity"
     },
@@ -89,9 +89,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "5.14%",
-      "Market Value": "$6716742.54",
-      "Shares Held": "6,716,743",
+      "Weight": "5.12%",
+      "Market Value": "$6718626.17",
+      "Shares Held": "6,718,626",
       "Asset Category": "Cash"
     }
   ]

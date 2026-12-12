@@ -22,11 +22,11 @@
   "navValue": 46.36,
   "aum": {
     "display": "$1.27B",
-    "value": 1273489971,
+    "value": 1270012269,
     "asOfDate": "Dec 10 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 1273489971,
+  "aumValue": 1270012269,
   "asOfDate": "Dec 10 2026",
   "inceptionDate": "Jun 24 2024",
   "inceptionDateFundPage": "Jun 24 2024",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.02,
   "acquiredFundFeesText": "0.08%",
-  "totalNetAssets": 1273489971,
+  "totalNetAssets": 1270012269,
   "sharesOutstanding": {
     "display": "27,470,000",
     "value": 27470000,
-    "asOfDate": "Dec 11 2026"
+    "asOfDate": "Dec 14 2026"
   },
   "netAssetsAsOf": "Dec 10 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -385,8 +385,8 @@
     ],
     "pageSize": 250,
     "totalRows": 4,
-    "asOfDate": "Dec 11 2026",
-    "asOf": "2026-12-11",
+    "asOfDate": "Dec 14 2026",
+    "asOf": "2026-12-14",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=IWMI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
