@@ -2,7 +2,7 @@
   "ticker": "SPYI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1073,
+  "totalRows": 1076,
   "headers": [
     "Date",
     "Close",
@@ -11,10 +11,28 @@
   ],
   "rows": [
     {
+      "Date": "2026-12-11",
+      "Close": "49.19",
+      "Adj Close": "49.19",
+      "Volume": "2959000"
+    },
+    {
+      "Date": "2026-12-10",
+      "Close": "49.03",
+      "Adj Close": "49.03",
+      "Volume": "3980300"
+    },
+    {
+      "Date": "2026-12-09",
+      "Close": "50.37",
+      "Adj Close": "50.37",
+      "Volume": "2241000"
+    },
+    {
       "Date": "2026-12-08",
       "Close": "50.35",
       "Adj Close": "50.35",
-      "Volume": "1974600"
+      "Volume": "2006000"
     },
     {
       "Date": "2026-12-07",
@@ -5990,24 +6008,6 @@
       "Date": "2022-12-16",
       "Close": "46.54",
       "Adj Close": "29.00",
-      "Volume": "100"
-    },
-    {
-      "Date": "2022-12-15",
-      "Close": "46.94",
-      "Adj Close": "29.25",
-      "Volume": "400"
-    },
-    {
-      "Date": "2022-12-14",
-      "Close": "48.01",
-      "Adj Close": "29.91",
-      "Volume": "100"
-    },
-    {
-      "Date": "2022-12-13",
-      "Close": "48.14",
-      "Adj Close": "29.99",
       "Volume": "100"
     }
   ]

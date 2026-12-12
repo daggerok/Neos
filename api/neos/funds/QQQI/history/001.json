@@ -2,7 +2,7 @@
   "ticker": "QQQI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 718,
+  "totalRows": 721,
   "headers": [
     "Date",
     "Close",
@@ -11,10 +11,28 @@
   ],
   "rows": [
     {
+      "Date": "2026-12-11",
+      "Close": "48.12",
+      "Adj Close": "48.12",
+      "Volume": "3798500"
+    },
+    {
+      "Date": "2026-12-10",
+      "Close": "47.57",
+      "Adj Close": "47.57",
+      "Volume": "5380200"
+    },
+    {
+      "Date": "2026-12-09",
+      "Close": "48.98",
+      "Adj Close": "48.98",
+      "Volume": "3098900"
+    },
+    {
       "Date": "2026-12-08",
       "Close": "48.72",
       "Adj Close": "48.72",
-      "Volume": "2633900"
+      "Volume": "2668600"
     },
     {
       "Date": "2026-12-07",
