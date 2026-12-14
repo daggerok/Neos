@@ -2,7 +2,7 @@
   "ticker": "HYBI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 553,
+  "totalRows": 554,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-14",
+      "Close": "46.85",
+      "Adj Close": "46.85",
+      "Volume": "46211"
+    },
     {
       "Date": "2026-12-11",
       "Close": "46.87",

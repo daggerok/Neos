@@ -255,9 +255,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 217,
-    "asOfDate": "Dec 11 2026",
-    "asOf": "2026-12-11",
+    "totalRows": 218,
+    "asOfDate": "Dec 14 2026",
+    "asOf": "2026-12-14",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/XQQI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
