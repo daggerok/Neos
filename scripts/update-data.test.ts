@@ -1172,7 +1172,7 @@ describe("pipeline 4", () => {
         expect(readFileSync(path.join(root, "funds", "SPYI", "meta.json"), "utf8")).not.toBe(meta);
         expect(readFileSync(path.join(root, "funds", "SPYI", "meta.json"), "utf8")).toContain("54.00");
         expect(chartUrls.some((url) => url.includes(`period1=${day(last) - 10 * 86_400}&`))).toBe(true); // Sep 22 minus 10 days
-        expect(warned.filter((line) => line.startsWith("[ chart    ] SPYI:"))).toHaveLength(1);
+        expect(warned.filter((line) => line.startsWith("[ chart     ] SPYI:"))).toHaveLength(1);
         expect(warned[warned.length - 1]).toContain("kept the published history");
         expect(process.exitCode ?? 0).toBe(0);
 
