@@ -94,6 +94,7 @@ import {
   writeJsonIfContentChanged,
   yahooChartProvenanceUrl,
   yahooChartUrl,
+  cliFlags, CLI_FLAGS_HELP,
 } from "./update-data";
 
 const REPO_ROOT = path.join(import.meta.dir, "..");
@@ -408,7 +409,9 @@ describe("controls", () => {
     expect(set.totalReturnRanges["1Y"]).toEqual({ min: 0, max: Infinity });
     expect(set).toMatchObject({ holdingsPageSize: 100, historyPageSize: 500, storeRawDownloads: true, skipYahoo: true, historyRange: "10y", category: "Fixed Income" });
   });
+});
 
+describe("controls 2", () => {
   test("ranges need the explicit min:max syntax; AUM also takes presets and K/M/B/T amounts", () => {
     expect(parseRange("", "TER")).toBeUndefined();
     expect(parseRange(":", "TER")).toBeUndefined();
@@ -436,6 +439,7 @@ describe("controls", () => {
       expect(usage).toContain(tenor ? `${tenor[1]}_YTD|1Y|3Y|5Y|10Y` : name);
     }
   });
+  test("cli flags set their env vars", () => { expect(cliFlags(["-l", "3", "-p", "2"]).env).toEqual({ MAX_FETCHES: "3", CONCURRENCY: "2" }); expect(CLI_FLAGS_HELP).toContain("--limit"); expect(CLI_FLAGS_HELP).toContain("for tests"); });
 });
 
 // ---------------------------------------------------------------------------
