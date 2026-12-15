@@ -2,7 +2,7 @@
   "ticker": "XSPI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 218,
+  "totalRows": 219,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-15",
+      "Close": "42.24",
+      "Adj Close": "42.24",
+      "Volume": "15925"
+    },
     {
       "Date": "2026-12-14",
       "Close": "42.51",
