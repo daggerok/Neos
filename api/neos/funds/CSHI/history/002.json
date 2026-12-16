@@ -2,7 +2,7 @@
   "ticker": "CSHI",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1078,
+  "totalRows": 1077,
   "headers": [
     "Date",
     "Close",
@@ -10,12 +10,6 @@
     "Volume"
   ],
   "rows": [
-    {
-      "Date": "2022-12-19",
-      "Close": "50.08",
-      "Adj Close": "40.10",
-      "Volume": "4100"
-    },
     {
       "Date": "2022-12-16",
       "Close": "50.08",

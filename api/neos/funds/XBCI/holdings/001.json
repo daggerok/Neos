@@ -17,8 +17,8 @@
       "Name": "United States Treasury Bill 01/26/2027",
       "Ticker": "912797WR4",
       "Identifier": "912797WR4",
-      "Weight": "175.89%",
-      "Market Value": "$232106013.09",
+      "Weight": "181.12%",
+      "Market Value": "$232132133.37",
       "Shares Held": "233,222,000",
       "Asset Category": "Treasury"
     },
@@ -26,8 +26,8 @@
       "Name": "CBTX US 01/15/27 C1480",
       "Ticker": "CBTX 270115C01480000",
       "Identifier": "CBTX 270115C01480000",
-      "Weight": "-0.13%",
-      "Market Value": "$-173550.00",
+      "Weight": "-0.17%",
+      "Market Value": "$-222500.00",
       "Shares Held": "-445",
       "Asset Category": "Option"
     },
@@ -35,8 +35,8 @@
       "Name": "CBTX US 01/15/27 C1540",
       "Ticker": "CBTX 270115C01540000",
       "Identifier": "CBTX 270115C01540000",
-      "Weight": "-0.11%",
-      "Market Value": "$-146850.00",
+      "Weight": "-0.17%",
+      "Market Value": "$-222500.00",
       "Shares Held": "-445",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "CBTX US 01/15/27 C1980",
       "Ticker": "CBTX 270115C01980000",
       "Identifier": "CBTX 270115C01980000",
-      "Weight": "0.27%",
-      "Market Value": "$360570.01",
+      "Weight": "0.55%",
+      "Market Value": "$707000.01",
       "Shares Held": "1,414",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "CBTX US 01/15/27 P1980",
       "Ticker": "CBTX 270115P01980000",
       "Identifier": "CBTX 270115P01980000",
-      "Weight": "-93.83%",
-      "Market Value": "$-123816910.00",
+      "Weight": "-99.34%",
+      "Market Value": "$-127316560.00",
       "Shares Held": "-1,414",
       "Asset Category": "Option"
     },
@@ -62,8 +62,8 @@
       "Name": "iShares Bitcoin Trust ETF",
       "Ticker": "IBIT",
       "Identifier": "46438F101",
-      "Weight": "17.04%",
-      "Market Value": "$22483475.50",
+      "Weight": "17.12%",
+      "Market Value": "$21944897.95",
       "Shares Held": "854,885",
       "Asset Category": "Fund"
     },
@@ -71,9 +71,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "0.87%",
-      "Market Value": "$1143532.19",
-      "Shares Held": "1,143,532",
+      "Weight": "0.89%",
+      "Market Value": "$1140783.74",
+      "Shares Held": "1,140,784",
       "Asset Category": "Cash"
     }
   ]
