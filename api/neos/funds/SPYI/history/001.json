@@ -2,7 +2,7 @@
   "ticker": "SPYI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1077,
+  "totalRows": 1079,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-16",
+      "Close": "48.08",
+      "Adj Close": "48.08",
+      "Volume": "4238800"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "48.07",
+      "Adj Close": "48.07",
+      "Volume": "3686600"
+    },
     {
       "Date": "2026-12-14",
       "Close": "48.67",
@@ -5997,18 +6009,6 @@
       "Close": "46.78",
       "Adj Close": "29.15",
       "Volume": "1600"
-    },
-    {
-      "Date": "2022-12-20",
-      "Close": "46.16",
-      "Adj Close": "28.76",
-      "Volume": "100"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "46.11",
-      "Adj Close": "28.73",
-      "Volume": "700"
     }
   ]
 }

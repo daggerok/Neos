@@ -2,7 +2,7 @@
   "ticker": "BNDI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1077,
+  "totalRows": 1079,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-16",
+      "Close": "45.08",
+      "Adj Close": "45.08",
+      "Volume": "25200"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "45.14",
+      "Adj Close": "45.14",
+      "Volume": "122800"
+    },
     {
       "Date": "2026-12-14",
       "Close": "45.15",
@@ -5996,18 +6008,6 @@
       "Date": "2022-12-21",
       "Close": "48.60",
       "Adj Close": "38.92",
-      "Volume": "0"
-    },
-    {
-      "Date": "2022-12-20",
-      "Close": "48.42",
-      "Adj Close": "38.78",
-      "Volume": "200"
-    },
-    {
-      "Date": "2022-12-19",
-      "Close": "48.73",
-      "Adj Close": "39.02",
       "Volume": "0"
     }
   ]

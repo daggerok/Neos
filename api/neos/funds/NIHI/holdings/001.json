@@ -18,35 +18,35 @@
       "Ticker": "IEFA",
       "Identifier": "46432F842",
       "Weight": "98.94%",
-      "Market Value": "$209603000.25",
-      "Shares Held": "2,348,493",
+      "Market Value": "$212182847.25",
+      "Shares Held": "2,338,103",
       "Asset Category": "Fund"
     },
     {
       "Name": "MXEA US 01/15/27 C3070",
       "Ticker": "MXEA 270115C03070000",
       "Identifier": "MXEA 270115C03070000",
-      "Weight": "-0.11%",
-      "Market Value": "$-238000.00",
-      "Shares Held": "-238",
+      "Weight": "-0.12%",
+      "Market Value": "$-267860.00",
+      "Shares Held": "-236",
       "Asset Category": "Option"
     },
     {
       "Name": "MXEA US 01/15/27 C3110",
       "Ticker": "MXEA 270115C03110000",
       "Identifier": "MXEA 270115C03110000",
-      "Weight": "-0.11%",
-      "Market Value": "$-238000.00",
-      "Shares Held": "-238",
+      "Weight": "-0.08%",
+      "Market Value": "$-171100.00",
+      "Shares Held": "-236",
       "Asset Category": "Option"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.28%",
-      "Market Value": "$2717638.71",
-      "Shares Held": "2,717,639",
+      "Weight": "1.26%",
+      "Market Value": "$2699316.05",
+      "Shares Held": "2,699,316",
       "Asset Category": "Cash"
     }
   ]
