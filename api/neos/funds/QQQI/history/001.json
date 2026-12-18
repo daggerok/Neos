@@ -2,7 +2,7 @@
   "ticker": "QQQI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 724,
+  "totalRows": 726,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-18",
+      "Close": "49.91",
+      "Adj Close": "49.91",
+      "Volume": "4521932"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "49.38",
+      "Adj Close": "49.38",
+      "Volume": "5617500"
+    },
     {
       "Date": "2026-12-16",
       "Close": "47.52",
