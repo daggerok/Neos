@@ -1,6 +1,6 @@
 {
 "schemaVersion": 1,
-"generatedAt": "2026-12-18T22:55:43Z",
+"generatedAt": "2026-12-19T05:32:15Z",
 "basis": "Close",
 "source": "Yahoo Finance public chart API (split-adjusted daily close)",
 "windows": ["1W","1M","1Q","6M","1Y","2Y","3Y","5Y","10Y"],
@@ -16,15 +16,15 @@
 "MLPI": {"asOf":"2026-12-18","close":51.59,"since":"2025-12-18","low":[49.77,48.69,48.69,48.69,48.69,null,null,null,null],"high":[51.59,52.68,53.965,56.49,58.3,null,null,null,null]},
 "NEHI": {"asOf":"2026-12-18","close":18.05,"since":"2025-12-03","low":[16.25,16.25,16.25,16.25,16.25,null,null,null,null],"high":[18.05,21.48,34.45,34.45,54.95,null,null,null,null]},
 "NIHI": {"asOf":"2026-12-18","close":47.8,"since":"2025-09-17","low":[46.86,46.74,46.74,46.74,46.74,null,null,null,null],"high":[48.19,49.55,52.19,53.29,53.35,null,null,null,null]},
-"NLSI": {"asOf":"2026-12-18","close":55.5008,"since":"2025-12-10","low":[52.357,51.081,51.081,50.07,44.207,null,null,null,null],"high":[55.5008,56.88,59.951,59.951,59.951,null,null,null,null]},
-"QQQH": {"asOf":"2026-12-18","close":52.2322,"since":"2019-12-20","low":[49.851,48.976,48.976,48.976,48.976,44.89,22.72,22.72,null],"high":[52.2322,52.2322,56.322,56.346,56.451,56.451,56.451,56.451,null]},
+"NLSI": {"asOf":"2026-12-18","close":55.501,"since":"2025-12-10","low":[52.357,51.081,51.081,50.07,44.207,null,null,null,null],"high":[55.501,56.88,59.951,59.951,59.951,null,null,null,null]},
+"QQQH": {"asOf":"2026-12-18","close":52.232,"since":"2019-12-20","low":[49.851,48.976,48.976,48.976,48.976,44.89,22.72,22.72,null],"high":[52.232,52.232,56.322,56.346,56.451,56.451,56.451,56.451,null]},
 "QQQI": {"asOf":"2026-12-18","close":50.07,"since":"2024-01-30","low":[47.2,45.58,45.58,45.58,45.58,42.51,null,null,null],"high":[50.07,50.1,56.66,56.79,57.69,57.69,null,null,null]},
 "SLVI": {"asOf":"2026-12-18","close":34.65,"since":"2026-10-07","low":[34.28,33.42,null,null,null,null,null,null,null],"high":[35.56,37.82,null,null,null,null,null,null,null]},
 "SPYH": {"asOf":"2026-12-18","close":53.99,"since":"2025-04-03","low":[51.797,51.797,51.797,51.797,51.7,null,null,null,null],"high":[53.99,54.412,57.15,57.15,57.15,null,null,null,null]},
 "SPYI": {"asOf":"2026-12-18","close":50.27,"since":"2022-08-30","low":[48.07,47.83,47.83,47.83,47.83,42.92,42.92,null,null],"high":[50.27,51.145,54.11,54.41,54.41,54.41,54.41,null,null]},
-"TLTI": {"asOf":"2026-12-18","close":42.2228,"since":"2024-12-11","low":[42.14,42.08,40.99,40.99,40.99,40.99,null,null,null],"high":[42.98,43.85,43.85,46.225,47.76,49.288,null,null,null]},
+"TLTI": {"asOf":"2026-12-18","close":42.223,"since":"2024-12-11","low":[42.14,42.08,40.99,40.99,40.99,40.99,null,null,null],"high":[42.98,43.85,43.85,46.225,47.76,49.288,null,null,null]},
 "XBCI": {"asOf":"2026-12-18","close":15.1,"since":"2026-02-03","low":[14.29,14.29,14.29,14.29,null,null,null,null,null],"high":[15.48,25.12,42.45,42.45,null,null,null,null,null]},
-"XQQI": {"asOf":"2026-12-18","close":43.0241,"since":"2026-02-03","low":[38.37,36.94,36.94,36.94,null,null,null,null,null],"high":[43.0241,43.0241,52.25,53.2,null,null,null,null,null]},
+"XQQI": {"asOf":"2026-12-18","close":43.02,"since":"2026-02-03","low":[38.37,36.94,36.94,36.94,null,null,null,null,null],"high":[43.02,43.02,52.25,53.2,null,null,null,null,null]},
 "XSPI": {"asOf":"2026-12-18","close":45.17,"since":"2026-02-03","low":[41.67,41.67,41.67,41.67,null,null,null,null,null],"high":[45.17,46.46,50.79,50.82,null,null,null,null,null]}
 }
 }
