@@ -17,8 +17,8 @@
       "Name": "United States Treasury Note/Bond 4.125% 08/15/2053",
       "Ticker": "912810TT5",
       "Identifier": "912810TT5",
-      "Weight": "98.22%",
-      "Market Value": "$29392600.00",
+      "Weight": "98.12%",
+      "Market Value": "$29423510.00",
       "Shares Held": "35,968,000",
       "Asset Category": "Treasury"
     },
@@ -26,8 +26,8 @@
       "Name": "SPXW US 12/31/26 P6395",
       "Ticker": "SPXW 261231P06395000",
       "Identifier": "SPXW 261231P06395000",
-      "Weight": "0.02%",
-      "Market Value": "$5980.00",
+      "Weight": "0.01%",
+      "Market Value": "$2047.50",
       "Shares Held": "13",
       "Asset Category": "Option"
     },
@@ -35,8 +35,8 @@
       "Name": "SPXW US 12/31/26 P6470",
       "Ticker": "SPXW 261231P06470000",
       "Identifier": "SPXW 261231P06470000",
-      "Weight": "0.02%",
-      "Market Value": "$7410.00",
+      "Weight": "0.01%",
+      "Market Value": "$2372.50",
       "Shares Held": "13",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "SPXW US 12/31/26 P6540",
       "Ticker": "SPXW 261231P06540000",
       "Identifier": "SPXW 261231P06540000",
-      "Weight": "0.03%",
-      "Market Value": "$9165.00",
+      "Weight": "0.01%",
+      "Market Value": "$2795.00",
       "Shares Held": "13",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "SPXW US 12/31/26 P6680",
       "Ticker": "SPXW 261231P06680000",
       "Identifier": "SPXW 261231P06680000",
-      "Weight": "-0.05%",
-      "Market Value": "$-14625.00",
+      "Weight": "-0.01%",
+      "Market Value": "$-4160.00",
       "Shares Held": "-13",
       "Asset Category": "Option"
     },
@@ -62,8 +62,8 @@
       "Name": "SPXW US 12/31/26 P6755",
       "Ticker": "SPXW 261231P06755000",
       "Identifier": "SPXW 261231P06755000",
-      "Weight": "-0.06%",
-      "Market Value": "$-19370.00",
+      "Weight": "-0.02%",
+      "Market Value": "$-5265.00",
       "Shares Held": "-13",
       "Asset Category": "Option"
     },
@@ -71,8 +71,8 @@
       "Name": "SPXW US 12/31/26 P6825",
       "Ticker": "SPXW 261231P06825000",
       "Identifier": "SPXW 261231P06825000",
-      "Weight": "-0.09%",
-      "Market Value": "$-25805.00",
+      "Weight": "-0.02%",
+      "Market Value": "$-6825.00",
       "Shares Held": "-13",
       "Asset Category": "Option"
     },
@@ -80,9 +80,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.89%",
-      "Market Value": "$566283.78",
-      "Shares Held": "566,284",
+      "Weight": "1.93%",
+      "Market Value": "$577851.72",
+      "Shares Held": "577,852",
       "Asset Category": "Cash"
     }
   ]

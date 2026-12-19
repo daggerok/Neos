@@ -21,12 +21,12 @@
   },
   "navValue": 42.15,
   "aum": {
-    "display": "$29.92M",
-    "value": 29924725,
+    "display": "$29.99M",
+    "value": 29988767,
     "asOfDate": "Dec 17 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 29924725,
+  "aumValue": 29988767,
   "asOfDate": "Dec 17 2026",
   "inceptionDate": "Dec 10 2024",
   "inceptionDateFundPage": "Dec 10 2024",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.12,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 29924725,
+  "totalNetAssets": 29988767,
   "sharesOutstanding": {
     "display": "710,000",
     "value": 710000,
-    "asOfDate": "Dec 18 2026"
+    "asOfDate": "Dec 21 2026"
   },
   "netAssetsAsOf": "Dec 17 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -343,8 +343,8 @@
     ],
     "pageSize": 250,
     "totalRows": 8,
-    "asOfDate": "Dec 18 2026",
-    "asOf": "2026-12-18",
+    "asOfDate": "Dec 21 2026",
+    "asOf": "2026-12-21",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=TLTI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

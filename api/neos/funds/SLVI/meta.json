@@ -21,12 +21,12 @@
   },
   "navValue": 35.16,
   "aum": {
-    "display": "$8.44M",
-    "value": 8438784,
+    "display": "$8.30M",
+    "value": 8296512,
     "asOfDate": "Dec 17 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 8438784,
+  "aumValue": 8296512,
   "asOfDate": "Dec 17 2026",
   "inceptionDate": "Oct 06 2026",
   "inceptionDateFundPage": "Oct 06 2026",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.44,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 8438784,
+  "totalNetAssets": 8296512,
   "sharesOutstanding": {
     "display": "240,000",
     "value": 240000,
-    "asOfDate": "Dec 18 2026"
+    "asOfDate": "Dec 21 2026"
   },
   "netAssetsAsOf": "Dec 17 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -169,8 +169,8 @@
     ],
     "pageSize": 250,
     "totalRows": 7,
-    "asOfDate": "Dec 18 2026",
-    "asOf": "2026-12-18",
+    "asOfDate": "Dec 21 2026",
+    "asOf": "2026-12-21",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=SLVI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
