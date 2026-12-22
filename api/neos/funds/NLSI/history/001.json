@@ -2,7 +2,7 @@
   "ticker": "NLSI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 259,
+  "totalRows": 260,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-22",
+      "Close": "55.55",
+      "Adj Close": "55.55",
+      "Volume": "160"
+    },
     {
       "Date": "2026-12-21",
       "Close": "55.79",
