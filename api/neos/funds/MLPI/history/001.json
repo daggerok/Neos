@@ -2,7 +2,7 @@
   "ticker": "MLPI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 248,
+  "totalRows": 253,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-21",
+      "Close": "52.31",
+      "Adj Close": "52.31",
+      "Volume": "241300"
+    },
+    {
+      "Date": "2026-12-18",
+      "Close": "51.59",
+      "Adj Close": "51.59",
+      "Volume": "239100"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "50.54",
+      "Adj Close": "50.54",
+      "Volume": "245900"
+    },
+    {
+      "Date": "2026-12-16",
+      "Close": "49.77",
+      "Adj Close": "49.77",
+      "Volume": "270600"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "50.00",
+      "Adj Close": "50.00",
+      "Volume": "249100"
+    },
     {
       "Date": "2026-12-14",
       "Close": "50.69",

@@ -2,7 +2,7 @@
   "ticker": "NIHI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 313,
+  "totalRows": 318,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-21",
+      "Close": "48.23",
+      "Adj Close": "48.23",
+      "Volume": "97800"
+    },
+    {
+      "Date": "2026-12-18",
+      "Close": "47.80",
+      "Adj Close": "47.80",
+      "Volume": "52400"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "47.66",
+      "Adj Close": "47.66",
+      "Volume": "73700"
+    },
+    {
+      "Date": "2026-12-16",
+      "Close": "46.86",
+      "Adj Close": "46.86",
+      "Volume": "99700"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "47.42",
+      "Adj Close": "47.42",
+      "Volume": "53700"
+    },
     {
       "Date": "2026-12-14",
       "Close": "47.83",

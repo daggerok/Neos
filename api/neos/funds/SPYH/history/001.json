@@ -2,7 +2,7 @@
   "ticker": "SPYH",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 427,
+  "totalRows": 432,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-21",
+      "Close": "54.34",
+      "Adj Close": "54.34",
+      "Volume": "9900"
+    },
+    {
+      "Date": "2026-12-18",
+      "Close": "53.99",
+      "Adj Close": "53.99",
+      "Volume": "85500"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "53.34",
+      "Adj Close": "53.34",
+      "Volume": "10200"
+    },
+    {
+      "Date": "2026-12-16",
+      "Close": "52.22",
+      "Adj Close": "52.22",
+      "Volume": "6500"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "51.80",
+      "Adj Close": "51.80",
+      "Volume": "3400"
+    },
     {
       "Date": "2026-12-14",
       "Close": "52.28",

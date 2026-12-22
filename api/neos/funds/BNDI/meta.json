@@ -13,50 +13,50 @@
   "managementFee": "0.58%",
   "managementFeeValue": 0.58,
   "nav": {
-    "display": "$45.13",
-    "value": 45.13,
-    "asOfDate": "Dec 14 2026",
-    "dailyChangeText": "$0.08 (0.17%)",
+    "display": "$45.01",
+    "value": 45.01,
+    "asOfDate": "Dec 18 2026",
+    "dailyChangeText": "$0.08 (0.18%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 45.13,
+  "navValue": 45.01,
   "aum": {
-    "display": "$286.47M",
-    "value": 286473265,
-    "asOfDate": "Dec 14 2026",
+    "display": "$287.05M",
+    "value": 287051580,
+    "asOfDate": "Dec 18 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 286473265,
-  "asOfDate": "Dec 14 2026",
+  "aumValue": 287051580,
+  "asOfDate": "Dec 18 2026",
   "inceptionDate": "Aug 29 2022",
   "inceptionDateFundPage": "Aug 29 2022",
   "exchange": "NYSE",
-  "closePrice": "$45.15",
-  "closePriceValue": 45.15,
+  "closePrice": "$44.99",
+  "closePriceValue": 44.99,
   "premiumDiscount": {
-    "display": "0.05%",
-    "value": 0.05,
-    "derivedValue": 0.04,
+    "display": "-0.05%",
+    "value": -0.05,
+    "derivedValue": -0.04,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": 0.05,
-  "premiumDiscountDerivedValue": 0.04,
+  "premiumDiscountValue": -0.05,
+  "premiumDiscountDerivedValue": -0.04,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
     "display": "0.04%",
     "value": 0.04,
-    "asOfDate": "Dec 14 2026",
+    "asOfDate": "Dec 18 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
   "bidAskSpreadValue": 0.04,
   "acquiredFundFeesText": "0.03%",
-  "totalNetAssets": 286473265,
+  "totalNetAssets": 287051580,
   "sharesOutstanding": {
-    "display": "6,350,000",
-    "value": 6350000,
-    "asOfDate": "Dec 16 2026"
+    "display": "6,390,000",
+    "value": 6390000,
+    "asOfDate": "Dec 22 2026"
   },
-  "netAssetsAsOf": "Dec 14 2026",
+  "netAssetsAsOf": "Dec 18 2026",
   "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -69,6 +69,90 @@
       "Amount ($)"
     ],
     "rows": [
+      {
+        "Declaration Date": "12/14/2027",
+        "Ex-Div Date": "12/15/2027",
+        "Record Date": "12/15/2027",
+        "Payable Date": "12/17/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "11/08/2027",
+        "Ex-Div Date": "11/09/2027",
+        "Record Date": "11/09/2027",
+        "Payable Date": "11/12/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "10/12/2027",
+        "Ex-Div Date": "10/13/2027",
+        "Record Date": "10/13/2027",
+        "Payable Date": "10/15/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "09/14/2027",
+        "Ex-Div Date": "09/15/2027",
+        "Record Date": "09/15/2027",
+        "Payable Date": "09/17/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "08/10/2027",
+        "Ex-Div Date": "08/11/2027",
+        "Record Date": "08/11/2027",
+        "Payable Date": "08/13/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "07/13/2027",
+        "Ex-Div Date": "07/14/2027",
+        "Record Date": "07/14/2027",
+        "Payable Date": "07/16/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "06/08/2027",
+        "Ex-Div Date": "06/09/2027",
+        "Record Date": "06/09/2027",
+        "Payable Date": "06/11/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "05/11/2027",
+        "Ex-Div Date": "05/12/2027",
+        "Record Date": "05/12/2027",
+        "Payable Date": "05/14/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "04/13/2027",
+        "Ex-Div Date": "04/14/2027",
+        "Record Date": "04/14/2027",
+        "Payable Date": "04/16/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "03/09/2027",
+        "Ex-Div Date": "03/10/2027",
+        "Record Date": "03/10/2027",
+        "Payable Date": "03/12/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "02/09/2027",
+        "Ex-Div Date": "02/10/2027",
+        "Record Date": "02/10/2027",
+        "Payable Date": "02/12/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "01/12/2027",
+        "Ex-Div Date": "01/13/2027",
+        "Record Date": "01/13/2027",
+        "Payable Date": "01/15/2027",
+        "Amount ($)": ""
+      },
       {
         "Declaration Date": "12/08/2026",
         "Ex-Div Date": "12/09/2026",
@@ -532,8 +616,8 @@
     ],
     "pageSize": 250,
     "totalRows": 9,
-    "asOfDate": "Dec 16 2026",
-    "asOf": "2026-12-16",
+    "asOfDate": "Dec 22 2026",
+    "asOf": "2026-12-22",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=BNDI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -543,9 +627,9 @@
       "./history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1077,
-    "asOfDate": "Dec 14 2026",
-    "asOf": "2026-12-14",
+    "totalRows": 1082,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "2026-12-21",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/BNDI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -585,10 +669,10 @@
     "managementFeeValue": 0.58
   },
   "marketPrice": {
-    "display": "$45.15",
-    "value": 45.15,
-    "asOfDate": "Dec 14 2026",
-    "dailyChangeText": "$0.06 (0.13%)",
+    "display": "$44.99",
+    "value": 44.99,
+    "asOfDate": "Dec 18 2026",
+    "dailyChangeText": "$0.07 (0.16%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {
@@ -609,8 +693,8 @@
   },
   "navIndex": {
     "startDate": "2022-08-29",
-    "endDate": "2026-12-14",
-    "points": 1569,
+    "endDate": "2026-12-18",
+    "points": 1573,
     "benchmarkName": "Bloomberg U.S. Aggregate Bond Index",
     "source": "NEOS fund page \"Growth of $10,000 at NAV Since Inception\" chart series"
   },

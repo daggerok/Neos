@@ -2,7 +2,7 @@
   "ticker": "NLSI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 254,
+  "totalRows": 259,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-21",
+      "Close": "55.79",
+      "Adj Close": "55.79",
+      "Volume": "1100"
+    },
+    {
+      "Date": "2026-12-18",
+      "Close": "55.50",
+      "Adj Close": "55.50",
+      "Volume": "600"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "55.07",
+      "Adj Close": "55.07",
+      "Volume": "200"
+    },
+    {
+      "Date": "2026-12-16",
+      "Close": "53.57",
+      "Adj Close": "53.57",
+      "Volume": "1500"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "52.36",
+      "Adj Close": "52.36",
+      "Volume": "300"
+    },
     {
       "Date": "2026-12-14",
       "Close": "53.06",

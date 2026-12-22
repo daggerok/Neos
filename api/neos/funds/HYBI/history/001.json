@@ -2,7 +2,7 @@
   "ticker": "HYBI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 554,
+  "totalRows": 559,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-21",
+      "Close": "46.99",
+      "Adj Close": "46.99",
+      "Volume": "118300"
+    },
+    {
+      "Date": "2026-12-18",
+      "Close": "46.97",
+      "Adj Close": "46.98",
+      "Volume": "39500"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "46.94",
+      "Adj Close": "46.94",
+      "Volume": "67500"
+    },
+    {
+      "Date": "2026-12-16",
+      "Close": "46.87",
+      "Adj Close": "46.87",
+      "Volume": "20100"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "46.81",
+      "Adj Close": "46.81",
+      "Volume": "29300"
+    },
     {
       "Date": "2026-12-14",
       "Close": "46.85",

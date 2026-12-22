@@ -2,7 +2,7 @@
   "ticker": "IYRI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 481,
+  "totalRows": 486,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-21",
+      "Close": "46.84",
+      "Adj Close": "46.84",
+      "Volume": "52800"
+    },
+    {
+      "Date": "2026-12-18",
+      "Close": "46.75",
+      "Adj Close": "46.75",
+      "Volume": "105700"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "46.71",
+      "Adj Close": "46.71",
+      "Volume": "95400"
+    },
+    {
+      "Date": "2026-12-16",
+      "Close": "46.23",
+      "Adj Close": "46.23",
+      "Volume": "26000"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "46.51",
+      "Adj Close": "46.51",
+      "Volume": "35800"
+    },
     {
       "Date": "2026-12-14",
       "Close": "46.61",

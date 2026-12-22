@@ -2,7 +2,7 @@
   "ticker": "TLTI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 503,
+  "totalRows": 508,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,36 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-21",
+      "Close": "42.04",
+      "Adj Close": "42.04",
+      "Volume": "4600"
+    },
+    {
+      "Date": "2026-12-18",
+      "Close": "42.22",
+      "Adj Close": "42.22",
+      "Volume": "6900"
+    },
+    {
+      "Date": "2026-12-17",
+      "Close": "42.14",
+      "Adj Close": "42.14",
+      "Volume": "125200"
+    },
+    {
+      "Date": "2026-12-16",
+      "Close": "42.64",
+      "Adj Close": "42.64",
+      "Volume": "7800"
+    },
+    {
+      "Date": "2026-12-15",
+      "Close": "42.94",
+      "Adj Close": "42.94",
+      "Volume": "4800"
+    },
     {
       "Date": "2026-12-14",
       "Close": "42.98",

@@ -13,50 +13,50 @@
   "managementFee": "0.98%",
   "managementFeeValue": 0.98,
   "nav": {
-    "display": "$52.99",
-    "value": 52.99,
-    "asOfDate": "Dec 14 2026",
-    "dailyChangeText": "$-0.44 (-0.83%)",
+    "display": "$55.48",
+    "value": 55.48,
+    "asOfDate": "Dec 18 2026",
+    "dailyChangeText": "$0.38 (0.69%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 52.99,
+  "navValue": 55.48,
   "aum": {
-    "display": "$4.18M",
-    "value": 4181200,
-    "asOfDate": "Dec 14 2026",
+    "display": "$4.44M",
+    "value": 4439104,
+    "asOfDate": "Dec 18 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 4181200,
-  "asOfDate": "Dec 14 2026",
+  "aumValue": 4439104,
+  "asOfDate": "Dec 18 2026",
   "inceptionDate": "Dec 09 2025",
   "inceptionDateFundPage": "Dec 09 2025",
   "exchange": "Cboe",
-  "closePrice": "$53.06",
-  "closePriceValue": 53.06,
+  "closePrice": "$55.50",
+  "closePriceValue": 55.5,
   "premiumDiscount": {
-    "display": "0.14%",
-    "value": 0.14,
-    "derivedValue": 0.13,
+    "display": "0.04%",
+    "value": 0.04,
+    "derivedValue": 0.04,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": 0.14,
-  "premiumDiscountDerivedValue": 0.13,
+  "premiumDiscountValue": 0.04,
+  "premiumDiscountDerivedValue": 0.04,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
-    "display": "0.14%",
-    "value": 0.14,
-    "asOfDate": "Dec 14 2026",
+    "display": "0.13%",
+    "value": 0.13,
+    "asOfDate": "Dec 18 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
-  "bidAskSpreadValue": 0.14,
+  "bidAskSpreadValue": 0.13,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 4181200,
+  "totalNetAssets": 4439104,
   "sharesOutstanding": {
     "display": "80,000",
     "value": 80000,
-    "asOfDate": "Dec 16 2026"
+    "asOfDate": "Dec 22 2026"
   },
-  "netAssetsAsOf": "Dec 14 2026",
+  "netAssetsAsOf": "Dec 18 2026",
   "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -70,11 +70,95 @@
     ],
     "rows": [
       {
+        "Declaration Date": "12/28/2027",
+        "Ex-Div Date": "12/29/2027",
+        "Record Date": "12/29/2027",
+        "Payable Date": "12/31/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "11/22/2027",
+        "Ex-Div Date": "11/23/2027",
+        "Record Date": "11/23/2027",
+        "Payable Date": "11/26/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "10/26/2027",
+        "Ex-Div Date": "10/27/2027",
+        "Record Date": "10/27/2027",
+        "Payable Date": "10/29/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "09/28/2027",
+        "Ex-Div Date": "09/29/2027",
+        "Record Date": "09/29/2027",
+        "Payable Date": "10/01/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "08/24/2027",
+        "Ex-Div Date": "08/25/2027",
+        "Record Date": "08/25/2027",
+        "Payable Date": "08/27/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "07/27/2027",
+        "Ex-Div Date": "07/28/2027",
+        "Record Date": "07/28/2027",
+        "Payable Date": "07/30/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "06/22/2027",
+        "Ex-Div Date": "06/23/2027",
+        "Record Date": "06/23/2027",
+        "Payable Date": "06/25/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "05/25/2027",
+        "Ex-Div Date": "05/26/2027",
+        "Record Date": "05/26/2027",
+        "Payable Date": "05/28/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "04/27/2027",
+        "Ex-Div Date": "04/28/2027",
+        "Record Date": "04/28/2027",
+        "Payable Date": "04/30/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "03/22/2027",
+        "Ex-Div Date": "03/23/2027",
+        "Record Date": "03/23/2027",
+        "Payable Date": "03/25/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "02/23/2027",
+        "Ex-Div Date": "02/24/2027",
+        "Record Date": "02/24/2027",
+        "Payable Date": "02/26/2027",
+        "Amount ($)": ""
+      },
+      {
+        "Declaration Date": "01/26/2027",
+        "Ex-Div Date": "01/27/2027",
+        "Record Date": "01/27/2027",
+        "Payable Date": "01/29/2027",
+        "Amount ($)": ""
+      },
+      {
         "Declaration Date": "12/21/2026",
         "Ex-Div Date": "12/22/2026",
         "Record Date": "12/22/2026",
         "Payable Date": "12/24/2026",
-        "Amount ($)": ""
+        "Amount ($)": "$0.2441"
       },
       {
         "Declaration Date": "11/23/2026",
@@ -249,8 +333,8 @@
     ],
     "pageSize": 250,
     "totalRows": 68,
-    "asOfDate": "Dec 16 2026",
-    "asOf": "2026-12-16",
+    "asOfDate": "Dec 22 2026",
+    "asOf": "2026-12-22",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=NLSI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -259,9 +343,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 254,
-    "asOfDate": "Dec 14 2026",
-    "asOf": "2026-12-14",
+    "totalRows": 259,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "2026-12-21",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/NLSI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
@@ -301,10 +385,10 @@
     "managementFeeValue": 0.98
   },
   "marketPrice": {
-    "display": "$53.06",
-    "value": 53.06,
-    "asOfDate": "Dec 14 2026",
-    "dailyChangeText": "$-0.41 (-0.77%)",
+    "display": "$55.50",
+    "value": 55.5,
+    "asOfDate": "Dec 18 2026",
+    "dailyChangeText": "$0.43 (0.78%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {
