@@ -2,7 +2,7 @@
   "ticker": "IAUI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 389,
+  "totalRows": 390,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-23",
+      "Close": "41.47",
+      "Adj Close": "41.47",
+      "Volume": "131407"
+    },
     {
       "Date": "2026-12-21",
       "Close": "41.59",

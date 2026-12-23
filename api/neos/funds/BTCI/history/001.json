@@ -2,7 +2,7 @@
   "ticker": "BTCI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 546,
+  "totalRows": 547,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-23",
+      "Close": "18.26",
+      "Adj Close": "18.26",
+      "Volume": "328288"
+    },
     {
       "Date": "2026-12-21",
       "Close": "17.29",
