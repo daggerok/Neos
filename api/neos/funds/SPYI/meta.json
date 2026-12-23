@@ -21,12 +21,12 @@
   },
   "navValue": 50.58,
   "aum": {
-    "display": "$12.96B",
-    "value": 12958057980,
+    "display": "$12.90B",
+    "value": 12903110196,
     "asOfDate": "Dec 21 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 12958057980,
+  "aumValue": 12903110196,
   "asOfDate": "Dec 21 2026",
   "inceptionDate": "Aug 29 2022",
   "inceptionDateFundPage": "Aug 29 2022",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.02,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 12958057980,
+  "totalNetAssets": 12903110196,
   "sharesOutstanding": {
-    "display": "256,200,000",
-    "value": 256200000,
-    "asOfDate": "Dec 22 2026"
+    "display": "256,040,000",
+    "value": 256040000,
+    "asOfDate": "Dec 23 2026"
   },
   "netAssetsAsOf": "Dec 21 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -618,8 +618,8 @@
     ],
     "pageSize": 250,
     "totalRows": 508,
-    "asOfDate": "Dec 22 2026",
-    "asOf": "2026-12-22",
+    "asOfDate": "Dec 23 2026",
+    "asOf": "2026-12-23",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=SPYI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -629,9 +629,9 @@
       "./history/002.json"
     ],
     "pageSize": 1000,
-    "totalRows": 1083,
-    "asOfDate": "Dec 22 2026",
-    "asOf": "2026-12-22",
+    "totalRows": 1082,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "2026-12-21",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPYI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

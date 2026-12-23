@@ -17,7 +17,7 @@
       "Name": "iShares Core U.S. Aggregate Bond ETF",
       "Ticker": "AGG",
       "Identifier": "464287226",
-      "Weight": "49.57%",
+      "Weight": "49.56%",
       "Market Value": "$142283075.56",
       "Shares Held": "1,492,532",
       "Asset Category": "Fund"
@@ -26,8 +26,8 @@
       "Name": "Vanguard Total Bond Market ETF",
       "Ticker": "BND",
       "Identifier": "921937835",
-      "Weight": "49.57%",
-      "Market Value": "$142291468.80",
+      "Weight": "49.58%",
+      "Market Value": "$142331709.60",
       "Shares Held": "2,012,040",
       "Asset Category": "Fund"
     },
@@ -36,7 +36,7 @@
       "Ticker": "SPXW 261231P06395000",
       "Identifier": "SPXW 261231P06395000",
       "Weight": "0.00%",
-      "Market Value": "$12772.50",
+      "Market Value": "$10807.50",
       "Shares Held": "131",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "SPXW US 12/31/26 P6470",
       "Ticker": "SPXW 261231P06470000",
       "Identifier": "SPXW 261231P06470000",
-      "Weight": "0.01%",
-      "Market Value": "$15065.00",
+      "Weight": "0.00%",
+      "Market Value": "$12772.50",
       "Shares Held": "131",
       "Asset Category": "Option"
     },
@@ -54,7 +54,7 @@
       "Ticker": "SPXW 261231P06540000",
       "Identifier": "SPXW 261231P06540000",
       "Weight": "0.01%",
-      "Market Value": "$17357.50",
+      "Market Value": "$15065.00",
       "Shares Held": "131",
       "Asset Category": "Option"
     },
@@ -63,7 +63,7 @@
       "Ticker": "SPXW 261231P06680000",
       "Identifier": "SPXW 261231P06680000",
       "Weight": "-0.01%",
-      "Market Value": "$-25872.50",
+      "Market Value": "$-22597.50",
       "Shares Held": "-131",
       "Asset Category": "Option"
     },
@@ -72,7 +72,7 @@
       "Ticker": "SPXW 261231P06755000",
       "Identifier": "SPXW 261231P06755000",
       "Weight": "-0.01%",
-      "Market Value": "$-32422.50",
+      "Market Value": "$-28492.50",
       "Shares Held": "-131",
       "Asset Category": "Option"
     },
@@ -81,7 +81,7 @@
       "Ticker": "SPXW 261231P06825000",
       "Identifier": "SPXW 261231P06825000",
       "Weight": "-0.01%",
-      "Market Value": "$-41920.00",
+      "Market Value": "$-38317.50",
       "Shares Held": "-131",
       "Asset Category": "Option"
     },
@@ -90,8 +90,8 @@
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
       "Weight": "0.88%",
-      "Market Value": "$2527965.51",
-      "Shares Held": "2,527,966",
+      "Market Value": "$2523686.38",
+      "Shares Held": "2,523,686",
       "Asset Category": "Cash"
     }
   ]

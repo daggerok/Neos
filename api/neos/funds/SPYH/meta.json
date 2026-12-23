@@ -21,12 +21,12 @@
   },
   "navValue": 54.29,
   "aum": {
-    "display": "$39.38M",
-    "value": 39375032,
+    "display": "$39.24M",
+    "value": 39243924,
     "asOfDate": "Dec 21 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 39375032,
+  "aumValue": 39243924,
   "asOfDate": "Dec 21 2026",
   "inceptionDate": "Apr 02 2025",
   "inceptionDateFundPage": "Apr 02 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.1,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 39375032,
+  "totalNetAssets": 39243924,
   "sharesOutstanding": {
     "display": "730,000",
     "value": 730000,
-    "asOfDate": "Dec 22 2026"
+    "asOfDate": "Dec 23 2026"
   },
   "netAssetsAsOf": "Dec 21 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -391,8 +391,8 @@
     ],
     "pageSize": 250,
     "totalRows": 506,
-    "asOfDate": "Dec 22 2026",
-    "asOf": "2026-12-22",
+    "asOfDate": "Dec 23 2026",
+    "asOf": "2026-12-23",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=SPYH",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -401,9 +401,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 433,
-    "asOfDate": "Dec 22 2026",
-    "asOf": "2026-12-22",
+    "totalRows": 432,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "2026-12-21",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPYH?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

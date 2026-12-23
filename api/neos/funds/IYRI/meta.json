@@ -21,12 +21,12 @@
   },
   "navValue": 46.89,
   "aum": {
-    "display": "$292.57M",
-    "value": 292566144,
+    "display": "$294.47M",
+    "value": 294467472,
     "asOfDate": "Dec 21 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 292566144,
+  "aumValue": 294467472,
   "asOfDate": "Dec 21 2026",
   "inceptionDate": "Jan 14 2025",
   "inceptionDateFundPage": "Jan 14 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.13,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 292566144,
+  "totalNetAssets": 294467472,
   "sharesOutstanding": {
     "display": "6,240,000",
     "value": 6240000,
-    "asOfDate": "Dec 22 2026"
+    "asOfDate": "Dec 23 2026"
   },
   "netAssetsAsOf": "Dec 21 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -420,8 +420,8 @@
     ],
     "pageSize": 250,
     "totalRows": 61,
-    "asOfDate": "Dec 22 2026",
-    "asOf": "2026-12-22",
+    "asOfDate": "Dec 23 2026",
+    "asOf": "2026-12-23",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=IYRI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -430,9 +430,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 487,
-    "asOfDate": "Dec 22 2026",
-    "asOf": "2026-12-22",
+    "totalRows": 486,
+    "asOfDate": "Dec 21 2026",
+    "asOf": "2026-12-21",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/IYRI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
