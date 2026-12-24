@@ -2,7 +2,7 @@
   "ticker": "MLPI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 254,
+  "totalRows": 256,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,18 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-24",
+      "Close": "52.96",
+      "Adj Close": "52.96",
+      "Volume": "125713"
+    },
+    {
+      "Date": "2026-12-23",
+      "Close": "52.66",
+      "Adj Close": "52.66",
+      "Volume": "167300"
+    },
     {
       "Date": "2026-12-22",
       "Close": "52.49",
