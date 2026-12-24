@@ -18,8 +18,8 @@
       "Ticker": "XEL",
       "Identifier": "98389B100",
       "Weight": "0.07%",
-      "Market Value": "$98267.85",
-      "Shares Held": "1,245",
+      "Market Value": "$99488.20",
+      "Shares Held": "1,253",
       "Asset Category": "Equity"
     },
     {
@@ -27,8 +27,8 @@
       "Ticker": "XOM",
       "Identifier": "30233Q108",
       "Weight": "1.09%",
-      "Market Value": "$1509903.72",
-      "Shares Held": "9,516",
+      "Market Value": "$1524626.04",
+      "Shares Held": "9,578",
       "Asset Category": "Equity"
     },
     {
@@ -36,8 +36,8 @@
       "Ticker": "XYL",
       "Identifier": "98419M100",
       "Weight": "0.03%",
-      "Market Value": "$38599.26",
-      "Shares Held": "399",
+      "Market Value": "$39037.35",
+      "Shares Held": "401",
       "Asset Category": "Equity"
     },
     {
@@ -45,8 +45,8 @@
       "Ticker": "XYZ",
       "Identifier": "852234103",
       "Weight": "0.06%",
-      "Market Value": "$86747.36",
-      "Shares Held": "1,168",
+      "Market Value": "$86735.12",
+      "Shares Held": "1,174",
       "Asset Category": "Equity"
     },
     {
@@ -54,8 +54,8 @@
       "Ticker": "YUM",
       "Identifier": "988498101",
       "Weight": "0.07%",
-      "Market Value": "$98081.13",
-      "Shares Held": "597",
+      "Market Value": "$99272.27",
+      "Shares Held": "599",
       "Asset Category": "Equity"
     },
     {
@@ -63,8 +63,8 @@
       "Ticker": "ZBH",
       "Identifier": "98956P102",
       "Weight": "0.03%",
-      "Market Value": "$36505.92",
-      "Shares Held": "352",
+      "Market Value": "$37534.62",
+      "Shares Held": "354",
       "Asset Category": "Equity"
     },
     {
@@ -72,7 +72,7 @@
       "Ticker": "ZBRA",
       "Identifier": "989207105",
       "Weight": "0.02%",
-      "Market Value": "$32239.00",
+      "Market Value": "$32469.00",
       "Shares Held": "100",
       "Asset Category": "Equity"
     },
@@ -81,17 +81,17 @@
       "Ticker": "ZTS",
       "Identifier": "98978V103",
       "Weight": "0.05%",
-      "Market Value": "$73987.44",
-      "Shares Held": "894",
+      "Market Value": "$74453.18",
+      "Shares Held": "898",
       "Asset Category": "Equity"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "2.95%",
-      "Market Value": "$4071935.35",
-      "Shares Held": "4,071,935",
+      "Weight": "3.07%",
+      "Market Value": "$4309226.08",
+      "Shares Held": "4,309,226",
       "Asset Category": "Cash"
     }
   ]

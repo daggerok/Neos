@@ -21,12 +21,12 @@
   },
   "navValue": 41.4,
   "aum": {
-    "display": "$534.11M",
-    "value": 534111600,
+    "display": "$536.63M",
+    "value": 536627100,
     "asOfDate": "Dec 22 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 534111600,
+  "aumValue": 536627100,
   "asOfDate": "Dec 22 2026",
   "inceptionDate": "Jun 04 2025",
   "inceptionDateFundPage": "Jun 04 2025",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.1,
   "acquiredFundFeesText": "0.01%",
-  "totalNetAssets": 534111600,
+  "totalNetAssets": 536627100,
   "sharesOutstanding": {
     "display": "12,900,000",
     "value": 12900000,
-    "asOfDate": "Dec 23 2026"
+    "asOfDate": "Dec 24 2026"
   },
   "netAssetsAsOf": "Dec 22 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -375,8 +375,8 @@
     ],
     "pageSize": 250,
     "totalRows": 7,
-    "asOfDate": "Dec 23 2026",
-    "asOf": "2026-12-23",
+    "asOfDate": "Dec 24 2026",
+    "asOf": "2026-12-24",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=IAUI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -386,8 +386,8 @@
     ],
     "pageSize": 1000,
     "totalRows": 390,
-    "asOfDate": "Dec 23 2026",
-    "asOf": "2026-12-23",
+    "asOfDate": "Dec 22 2026",
+    "asOf": "2026-12-22",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/IAUI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

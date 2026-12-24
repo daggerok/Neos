@@ -17,8 +17,8 @@
       "Name": "RUT US 01/15/27 C2820",
       "Ticker": "RUT 270115C02820000",
       "Identifier": "RUT 270115C02820000",
-      "Weight": "-0.05%",
-      "Market Value": "$-595560.00",
+      "Weight": "-0.04%",
+      "Market Value": "$-538840.00",
       "Shares Held": "-1,418",
       "Asset Category": "Option"
     },
@@ -27,7 +27,7 @@
       "Ticker": "RUT 270115C02860000",
       "Identifier": "RUT 270115C02860000",
       "Weight": "-0.02%",
-      "Market Value": "$-304870.00",
+      "Market Value": "$-248150.00",
       "Shares Held": "-1,418",
       "Asset Category": "Option"
     },
@@ -36,7 +36,7 @@
       "Ticker": "VTWO",
       "Identifier": "92206C664",
       "Weight": "98.42%",
-      "Market Value": "$1255120724.34",
+      "Market Value": "$1260617944.92",
       "Shares Held": "11,696,214",
       "Asset Category": "Fund"
     },
@@ -44,9 +44,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.65%",
-      "Market Value": "$21045820.78",
-      "Shares Held": "21,045,821",
+      "Weight": "1.64%",
+      "Market Value": "$20969168.78",
+      "Shares Held": "20,969,169",
       "Asset Category": "Cash"
     }
   ]

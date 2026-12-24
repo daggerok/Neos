@@ -21,12 +21,12 @@
   },
   "navValue": 42.02,
   "aum": {
-    "display": "$29.83M",
-    "value": 29831289,
+    "display": "$28.57M",
+    "value": 28566120,
     "asOfDate": "Dec 22 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 29831289,
+  "aumValue": 28566120,
   "asOfDate": "Dec 22 2026",
   "inceptionDate": "Dec 10 2024",
   "inceptionDateFundPage": "Dec 10 2024",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.12,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 29831289,
+  "totalNetAssets": 28566120,
   "sharesOutstanding": {
-    "display": "710,000",
-    "value": 710000,
-    "asOfDate": "Dec 23 2026"
+    "display": "680,000",
+    "value": 680000,
+    "asOfDate": "Dec 24 2026"
   },
   "netAssetsAsOf": "Dec 22 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -427,8 +427,8 @@
     ],
     "pageSize": 250,
     "totalRows": 8,
-    "asOfDate": "Dec 23 2026",
-    "asOf": "2026-12-23",
+    "asOfDate": "Dec 24 2026",
+    "asOf": "2026-12-24",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=TLTI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -438,8 +438,8 @@
     ],
     "pageSize": 1000,
     "totalRows": 509,
-    "asOfDate": "Dec 23 2026",
-    "asOf": "2026-12-23",
+    "asOfDate": "Dec 22 2026",
+    "asOf": "2026-12-22",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/TLTI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
