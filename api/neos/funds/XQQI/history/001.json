@@ -2,7 +2,7 @@
   "ticker": "XQQI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 225,
+  "totalRows": 226,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-24",
+      "Close": "43.5891",
+      "Adj Close": "43.59",
+      "Volume": ""
+    },
     {
       "Date": "2026-12-23",
       "Close": "43.34",

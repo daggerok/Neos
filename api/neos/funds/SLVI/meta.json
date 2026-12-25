@@ -31,7 +31,7 @@
   "inceptionDate": "Oct 06 2026",
   "inceptionDateFundPage": "Oct 06 2026",
   "exchange": "Cboe",
-  "closePrice": "$34.10",
+  "closePrice": "$34.48",
   "closePriceValue": 34.1,
   "premiumDiscount": {
     "display": "0.06%",
@@ -243,7 +243,20 @@
     "secYield": 3.89,
     "secYieldText": "3.89%",
     "returnsBasis": "official NEOS fund page NAV total returns (month-end Performance table); 3/5/10 Yr cumulative derived from the published annualized figures",
-    "performanceAsOf": "2026-11-30"
+    "performanceAsOf": "2026-11-30",
+    "week52Low": 33.4224,
+    "week52High": 49.6102,
+    "range52w": 6.53,
+    "range52wClose": 34.48,
+    "range52wAsOf": "2026-12-24",
+    "range52wSince": "2026-10-07",
+    "range52wBasis": "Close",
+    "pctFrom52wHigh": -30.5,
+    "athPrice": 49.6102,
+    "athDate": "2026-10-09",
+    "athBasis": "daily closes since 2026-10-07",
+    "pctFromAth": -30.5,
+    "benchmarkAsOf": "2026-12-24"
   },
   "distributionFrequency": "01 - Monthly",
   "providerCategory": "High Income Alternatives",
@@ -263,10 +276,10 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 55,
-    "asOfDate": "Dec 23 2026",
-    "asOf": "2026-12-23",
-    "source": "https://query1.finance.yahoo.com/v8/finance/chart/SLVI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
+    "totalRows": 56,
+    "asOfDate": "Dec 24 2026",
+    "asOf": "2026-12-24",
+    "source": "TradingView",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },
   "navKind": "official (fund page Fund Details)",
@@ -305,9 +318,9 @@
     "managementFeeValue": 0.78
   },
   "marketPrice": {
-    "display": "$34.10",
-    "value": 34.1,
-    "asOfDate": "Dec 23 2026",
+    "display": "$34.48",
+    "value": 34.48,
+    "asOfDate": "Dec 24 2026",
     "dailyChangeText": "$0.41 (1.21%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
