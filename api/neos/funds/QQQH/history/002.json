@@ -2,7 +2,7 @@
   "ticker": "QQQH",
   "page": 2,
   "pageSize": 1000,
-  "totalRows": 1761,
+  "totalRows": 1762,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,12 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2022-12-29",
+      "Close": "36.94",
+      "Adj Close": "26.31",
+      "Volume": "138800"
+    },
     {
       "Date": "2022-12-28",
       "Close": "36.66",
