@@ -17,8 +17,8 @@
       "Name": "SLV 01/15/2027 41 C",
       "Ticker": "2SLV 270115C00041000",
       "Identifier": "2SLV 270115C00041000",
-      "Weight": "-0.28%",
-      "Market Value": "$-23075.47",
+      "Weight": "-0.27%",
+      "Market Value": "$-22025.19",
       "Shares Held": "-341",
       "Asset Category": "Option"
     },
@@ -26,8 +26,8 @@
       "Name": "SLV 01/15/2027 43 C",
       "Ticker": "2SLV 270115C00043000",
       "Identifier": "2SLV 270115C00043000",
-      "Weight": "-0.15%",
-      "Market Value": "$-12258.95",
+      "Weight": "-0.13%",
+      "Market Value": "$-11106.37",
       "Shares Held": "-341",
       "Asset Category": "Option"
     },
@@ -36,7 +36,7 @@
       "Ticker": "2SLV 270115C00055500",
       "Identifier": "2SLV 270115C00055500",
       "Weight": "0.07%",
-      "Market Value": "$5934.00",
+      "Market Value": "$5727.00",
       "Shares Held": "1,725",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "SLV 01/15/2027 55.5 P",
       "Ticker": "2SLV 270115P00055500",
       "Identifier": "2SLV 270115P00055500",
-      "Weight": "-36.94%",
-      "Market Value": "$-3021044.25",
+      "Weight": "-35.67%",
+      "Market Value": "$-2950422.75",
       "Shares Held": "-1,725",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "United States Treasury Bill 03/11/2027",
       "Ticker": "912797WK9",
       "Identifier": "912797WK9",
-      "Weight": "118.11%",
-      "Market Value": "$9658808.62",
+      "Weight": "116.84%",
+      "Market Value": "$9663698.18",
       "Shares Held": "9,748,000",
       "Asset Category": "Treasury"
     },
@@ -63,7 +63,7 @@
       "Ticker": "SLV",
       "Identifier": "46428Q109",
       "Weight": "16.98%",
-      "Market Value": "$1388326.20",
+      "Market Value": "$1404461.00",
       "Shares Held": "36,670",
       "Asset Category": "Fund"
     },
@@ -71,9 +71,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "2.21%",
-      "Market Value": "$180788.17",
-      "Shares Held": "180,788",
+      "Weight": "2.18%",
+      "Market Value": "$180631.90",
+      "Shares Held": "180,632",
       "Asset Category": "Cash"
     }
   ]

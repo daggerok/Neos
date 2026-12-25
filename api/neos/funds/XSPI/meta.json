@@ -21,12 +21,12 @@
   },
   "navValue": 45.92,
   "aum": {
-    "display": "$140.50M",
-    "value": 140504184,
+    "display": "$141.80M",
+    "value": 141798258,
     "asOfDate": "Dec 23 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 140504184,
+  "aumValue": 141798258,
   "asOfDate": "Dec 23 2026",
   "inceptionDate": "Feb 02 2026",
   "inceptionDateFundPage": "Feb 02 2026",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.07,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 140504184,
+  "totalNetAssets": 141798258,
   "sharesOutstanding": {
     "display": "3,060,000",
     "value": 3060000,
-    "asOfDate": "Dec 24 2026"
+    "asOfDate": "Dec 28 2026"
   },
   "netAssetsAsOf": "Dec 23 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -331,8 +331,8 @@
     ],
     "pageSize": 250,
     "totalRows": 509,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "asOfDate": "Dec 28 2026",
+    "asOf": "2026-12-28",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=XSPI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
@@ -341,9 +341,9 @@
       "./history/001.json"
     ],
     "pageSize": 1000,
-    "totalRows": 226,
-    "asOfDate": "Dec 24 2026",
-    "asOf": "2026-12-24",
+    "totalRows": 225,
+    "asOfDate": "Dec 23 2026",
+    "asOf": "2026-12-23",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart/XSPI?period1=0&period2=9999999999&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
     "sourceKind": "Yahoo Finance public chart API (daily Close / Adj Close / Volume)"
   },

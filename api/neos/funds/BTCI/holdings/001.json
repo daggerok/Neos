@@ -17,8 +17,8 @@
       "Name": "United States Treasury Bill 01/26/2027",
       "Ticker": "912797WR4",
       "Identifier": "912797WR4",
-      "Weight": "143.36%",
-      "Market Value": "$1109896543.10",
+      "Weight": "135.97%",
+      "Market Value": "$1110394299.27",
       "Shares Held": "1,114,120,000",
       "Asset Category": "Treasury"
     },
@@ -26,8 +26,8 @@
       "Name": "CBTX US 01/15/27 C1480",
       "Ticker": "CBTX 270115C01480000",
       "Identifier": "CBTX 270115C01480000",
-      "Weight": "-0.07%",
-      "Market Value": "$-563150.01",
+      "Weight": "-0.10%",
+      "Market Value": "$-804500.01",
       "Shares Held": "-1,609",
       "Asset Category": "Option"
     },
@@ -35,8 +35,8 @@
       "Name": "CBTX US 01/15/27 C1540",
       "Ticker": "CBTX 270115C01540000",
       "Identifier": "CBTX 270115C01540000",
-      "Weight": "-0.07%",
-      "Market Value": "$-514880.01",
+      "Weight": "-0.10%",
+      "Market Value": "$-804500.01",
       "Shares Held": "-1,609",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "CBTX US 01/15/27 C1980",
       "Ticker": "CBTX 270115C01980000",
       "Identifier": "CBTX 270115C01980000",
-      "Weight": "0.19%",
-      "Market Value": "$1495925.03",
+      "Weight": "0.35%",
+      "Market Value": "$2822500.03",
       "Shares Held": "5,645",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "CBTX US 01/15/27 P1980",
       "Ticker": "CBTX 270115P01980000",
       "Identifier": "CBTX 270115P01980000",
-      "Weight": "-63.41%",
-      "Market Value": "$-490889200.00",
+      "Weight": "-56.04%",
+      "Market Value": "$-457640150.00",
       "Shares Held": "-5,645",
       "Asset Category": "Option"
     },
@@ -63,7 +63,7 @@
       "Ticker": "HODL",
       "Identifier": "92189K105",
       "Weight": "0.68%",
-      "Market Value": "$5302743.93",
+      "Market Value": "$5585610.06",
       "Shares Held": "398,403",
       "Asset Category": "Fund"
     },
@@ -71,8 +71,8 @@
       "Name": "iShares Bitcoin Trust ETF",
       "Ticker": "IBIT",
       "Identifier": "46438F101",
-      "Weight": "18.63%",
-      "Market Value": "$144201142.89",
+      "Weight": "18.60%",
+      "Market Value": "$151932962.70",
       "Shares Held": "5,406,867",
       "Asset Category": "Fund"
     },
@@ -80,9 +80,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "0.67%",
-      "Market Value": "$5185858.36",
-      "Shares Held": "5,185,858",
+      "Weight": "0.63%",
+      "Market Value": "$5163754.32",
+      "Shares Held": "5,163,754",
       "Asset Category": "Cash"
     }
   ]
