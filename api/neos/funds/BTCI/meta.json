@@ -13,39 +13,39 @@
   "managementFee": "0.98%",
   "managementFeeValue": 0.98,
   "nav": {
-    "display": "$18.22",
-    "value": 18.22,
-    "asOfDate": "Dec 23 2026",
-    "dailyChangeText": "$0.07 (0.39%)",
+    "display": "$19.22",
+    "value": 19.22,
+    "asOfDate": "Dec 24 2026",
+    "dailyChangeText": "$1.00 (5.49%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 18.22,
+  "navValue": 19.22,
   "aum": {
     "display": "$816.67M",
     "value": 816671500,
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
   "aumValue": 816671500,
-  "asOfDate": "Dec 23 2026",
+  "asOfDate": "Dec 24 2026",
   "inceptionDate": "Oct 16 2024",
   "inceptionDateFundPage": "Oct 16 2024",
   "exchange": "Cboe",
-  "closePrice": "$18.31",
-  "closePriceValue": 18.31,
+  "closePrice": "$19.25",
+  "closePriceValue": 19.25,
   "premiumDiscount": {
-    "display": "0.51%",
-    "value": 0.51,
-    "derivedValue": 0.49,
+    "display": "0.18%",
+    "value": 0.18,
+    "derivedValue": 0.16,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": 0.51,
-  "premiumDiscountDerivedValue": 0.49,
+  "premiumDiscountValue": 0.18,
+  "premiumDiscountDerivedValue": 0.16,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
     "display": "0.13%",
     "value": 0.13,
-    "asOfDate": "Dec 23 2026",
+    "asOfDate": "Dec 24 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
   "bidAskSpreadValue": 0.13,
@@ -56,7 +56,7 @@
     "value": 42500000,
     "asOfDate": "Dec 28 2026"
   },
-  "netAssetsAsOf": "Dec 23 2026",
+  "netAssetsAsOf": "Dec 24 2026",
   "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -493,10 +493,10 @@
     "managementFeeValue": 0.98
   },
   "marketPrice": {
-    "display": "$18.31",
-    "value": 18.31,
-    "asOfDate": "Dec 23 2026",
-    "dailyChangeText": "$0.10 (0.55%)",
+    "display": "$19.25",
+    "value": 19.25,
+    "asOfDate": "Dec 24 2026",
+    "dailyChangeText": "$0.94 (5.13%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {
