@@ -1,21 +1,234 @@
-# NEOS
+# NEOS ETFs
 
-One of the app's features lets you select NEOS ETFs in the Watchlist and aggregate their holdings to see how often each ticker appears across the selected funds. Repeated holdings make overlapping exposure visible: the more selected funds include a ticker, the greater its potential influence on the portfolio; gains in that holding may help, while declines may hurt, and actual impact also depends on each fund's position size.  Another feature makes it faster and easier to find funds with stronger growth over different periods, higher dividend yields or distributions, greater Total Return (price performance plus dividends), and other key performance metrics. A single-file client-side tool reading the generated `./api/neos` static feed (NEOS ETF catalog, per-fund pages, official daily full-holdings CSV, NAV / market price / premium-discount, performance and distribution history, SEC EDGAR N-PORT-P and Yahoo Finance as fallbacks) into a searchable ETF/asset-class catalog with per-fund tabs, watchlist aggregation, ticker copy and CSV/TXT export — the same look, feel, columns and business logic as the sibling applications.
+One searchable catalog of NEOS ETFs. Sort, filter and compare the funds by return, yield and cost, pick several into a Watchlist and see which holdings repeat across them. Live at https://daggerok.github.io/Neos/
 
-## Using Bun
+<a id="toc"></a>
+
+- [Contents](#english)
+  - [How to use](#how-to-use)
+  - [Features](#features)
+  - [Getting started](#getting-started)
+  - [License](#license)
+  - [Data reference](#reference)
+    - [Column types and filters](#column-filters)
+    - [Updating the data](#updating-the-data)
+      - [Data sources](#data-sources)
+      - [Metrics and caveats](#metrics)
+      - [Update controls](#update-controls)
+      - [Examples](#examples)
+    - [TypeScript and verification](#verification)
+    - [Brands table](#brands-table)
+    - [Sibling applications](#sibling-applications)
+- [Оглавление](#russian)
+  - [Как пользоваться](#kak-polzovatsya)
+  - [Возможности](#vozmozhnosti)
+  - [Запуск для разработки](#zapusk)
+  - [Лицензия](#licenziya)
+  - [Справочник по данным, на английском](#reference)
+    - [Типы колонок и фильтры](#column-filters)
+    - [Обновление данных](#updating-the-data)
+      - [Источники данных](#data-sources)
+      - [Метрики и оговорки](#metrics)
+      - [Настройки обновления](#update-controls)
+      - [Примеры](#examples)
+    - [TypeScript и проверка](#verification)
+    - [Таблица брендов](#brands-table)
+    - [Соседние приложения](#sibling-applications)
+
+---
+
+<a id="english"></a>
+
+<a id="how-to-use"></a>
+## How to use
+
+1. Open https://daggerok.github.io/Neos/
+2. Find funds with the search box or the filter row under the headers. A click on a header sorts by it, for example by `TR 1Y`, a second click turns the order around
+3. Tick `Use` on the funds you want, the choice is remembered in this browser
+4. Open the `Watchlist` tab: the holdings of the ticked funds are added up by security, and `# ETFs` says how many of the funds hold it
+5. Open `Overview`, `Holdings`, `History` or `Distributions` for the fund you ticked last. A click on a ticker in the `ETFs` column of the Watchlist switches these tabs to that fund
+6. Copy tickers or export the shown rows from the `☰` menu. The 📖 button opens the Guide with every column explained
+
+[back to contents](#toc)
+
+<a id="features"></a>
+## Features
+
+**Catalog**
+- One row per NEOS ETF: NAV, net assets, expense ratio, dividend and SEC yield, payment frequency, place in the 52-week range, inception, number of holdings and history rows
+- Returns: year to date, 1 year, 3, 5 and 10 years as a total (TR) and per year (CAGR), since inception, with the Return As Of date
+- Sort by any column. The table starts with the largest Net Assets, an unavailable value is a dash and sorts last in both directions
+- `Columns` menu to show or hide columns
+- `Sticky #` keeps the rank of a fund when filters hide its neighbours
+- `Asset classes` menu when the brand has more than one class
+- A closed fund keeps its row with a `Closed` badge, the search finds it by the word `closed`
+
+**Search and filters**
+- Search by ticker, fund name, category, exchange, CUSIP or ISIN, on the other tabs by the rows of that tab. Every tab keeps its own search
+- A click on the empty search box, or `/`, opens a hint with examples from the funds of this brand
+- Filter row under the headers: AND, OR, NOT, ranges, dates, regex and empty-value rules, all listed in [Column types and filters](#column-filters)
+- Column type badges with auto-detection, a click changes the type
+- `Clear Filters`, a button above the table while something narrows it
+
+**Watchlist and fund tabs**
+- Tick `Use` fund by fund, or the switch on `All ETFs` for the whole catalog
+- Watchlist adds up the holdings of the ticked funds, one row per security: `# ETFs`, `Weight Sum`, `Max Weight`
+- Repeated holdings show the overlap: the more of your funds hold a stock, the more its rise helps and its fall hurts. The real effect also depends on the weight of the stock in each fund
+- Funds whose holdings did not load are named with a `Retry` button, holdings older than 10 days are named with their date
+- Overview, Holdings, History and Distributions of the chosen fund
+
+**Export and tools**
+- `Copy Tickers` copies the tickers of the shown rows
+- `Export .csv` and `Export .txt` save the shown rows of the open tab, the TXT columns are separated by tabs
+- `Upload / Drop N-PORT XML` reads the holdings of a fund from its SEC Form N-PORT-P file in the browser, until the page is reloaded
+- `Blacklist` hides funds from the catalog and the selection
+- `Clear` resets the chosen parts of the saved state, the theme stays
+- Light, dark and auto theme
+- 📖 Guide: how the page works and a reference of every column, with one search
+- The selection, sort, filters, columns, blacklist and theme are kept only in this browser
+
+**Data**
+- A ready static feed in `api/neos`, no server and no sign-in. The sources are in [Data sources](#data-sources)
+- GitHub Actions updates it at least twice on every workday and once on Saturday, the hours are in [Update controls](#update-controls)
+- The [ETFs hub](https://daggerok.github.io/ETFs/) shows the funds of all brands in one table from the same feeds
+
+[back to contents](#toc)
+
+<a id="getting-started"></a>
+## Getting started
 
 ```bash
-bunx degit daggerok/Neos#main ./12345 && cd $_ && bun install && bun run serve
-open http://localhost:1234
+bunx degit daggerok/Neos#main ./Neos && cd Neos
+bun install
+bun run serve                      # http://localhost:1234
+bun test
+bun run build                      # the static site into dist/
+./scripts/update-data.ts -l 3      # update 3 funds as a test
+./scripts/update-data.ts --help    # every control with its default
 ```
 
-The published application is available at <https://daggerok.github.io/Neos/>. The site is built by Parcel (`bun run build` writes it to `dist`, `bun run build-github-pages` does the same for the `/Neos/` public URL) and deployed by the GitHub Pages workflow `.github/workflows/github-pages.yml`. `bun run serve` is the Parcel dev server (it copies `api/` into `dist/api` first). The app reads only relative `./api/neos/**` files generated by `scripts/update-data.ts`; the committed feed is complete, so the site works with no update run at all.
+- Stack: Bun, Parcel, Tailwind CSS 4 and plain TypeScript, the app is `src/main.tsx`
+- `bun run serve` and `bun run build` copy `api/` into `dist/api`. The committed feed is complete, the site works with no update run
+- `bun run build-github-pages` builds for the `/Neos/` public URL
+- Data: `scripts/update-data.ts` writes `api/neos`, the defaults are in `scripts/update-data.config.json`. More: [Updating the data](#updating-the-data)
+- Tickers published from TradingView are left alone by the data runs on GitHub for 60 minutes, more: [Values from TradingView](https://github.com/daggerok/investments#tradingview)
+- A pull request runs the tests and the build, a push to `main` and a finished data run publish the site to GitHub Pages
 
-### Column types and filters
+[back to contents](#toc)
+
+<a id="license"></a>
+## License
+
+MIT, see [LICENSE](LICENSE)
+
+NEOS® and the fund names/tickers referenced here are trademarks of NEOS Investment Management LLC. This is an independent, unofficial tool; it is not affiliated with, endorsed by, or sponsored by NEOS. All data is reproduced from NEOS's own public pages and downloads, with public SEC EDGAR filings and Yahoo Finance as fallbacks, for some tickers also from TradingView, for research purposes. All other trademarks, including index names, are the property of their respective owners. Nothing here is investment advice
+
+[back to contents](#toc)
+
+---
+
+<a id="russian"></a>
+
+Каталог ETF NEOS с поиском. Сортируй, фильтруй и сравнивай фонды по доходности, дивидендам и расходам, добавляй несколько в Watchlist и смотри, какие позиции в них повторяются. Открыто на https://daggerok.github.io/Neos/ - интерфейс только на английском
+
+<a id="kak-polzovatsya"></a>
+## Как пользоваться
+
+1. Открой https://daggerok.github.io/Neos/
+2. Найди фонды через строку поиска или строку фильтров под заголовками. Клик по заголовку сортирует по нему, например по `TR 1Y`, второй клик меняет порядок на обратный
+3. Отметь `Use` у нужных фондов, выбор запоминается в этом браузере
+4. Открой вкладку `Watchlist`: позиции отмеченных фондов сложены по бумагам, а `# ETFs` показывает, сколько из этих фондов держат бумагу
+5. Открой `Overview`, `Holdings`, `History` или `Distributions` для фонда, отмеченного последним. Клик по тикеру в колонке `ETFs` на вкладке Watchlist переключает эти вкладки на тот фонд
+6. Скопируй тикеры или выгрузи показанные строки через меню `☰`. Кнопка 📖 открывает Guide с объяснением каждой колонки
+
+[к оглавлению](#toc)
+
+<a id="vozmozhnosti"></a>
+## Возможности
+
+**Каталог**
+- Одна строка на каждый ETF NEOS: NAV, активы фонда, коэффициент расходов, дивидендная доходность и SEC yield, частота выплат, место в диапазоне 52 недель, дата запуска, число позиций и строк истории
+- Доходность: с начала года, за 1 год, за 3, 5 и 10 лет всего (TR) и в год (CAGR), с запуска фонда, с датой Return As Of
+- Сортировка по любой колонке. Таблица начинается с самых больших Net Assets, недоступное значение показано прочерком и всегда стоит в конце
+- Меню `Columns` для показа и скрытия колонок
+- `Sticky #` сохраняет место фонда в списке, когда фильтры скрывают соседей
+- Меню `Asset classes`, когда у бренда больше одного класса активов
+- Закрытый фонд остаётся в таблице с меткой `Closed`, поиск находит его по слову `closed`
+
+**Поиск и фильтры**
+- Поиск по тикеру, названию фонда, категории, бирже, CUSIP или ISIN, на других вкладках по строкам этой вкладки. У каждой вкладки свой поиск
+- Клик по пустой строке поиска или клавиша `/` открывает подсказку с примерами из фондов этого бренда
+- Строка фильтров под заголовками: И, ИЛИ, НЕ, диапазоны, даты, регулярные выражения и правила для пустых значений, всё перечислено в разделе [Типы колонок и фильтры](#column-filters)
+- Метки типов колонок с автоопределением, клик меняет тип
+- `Clear Filters`, кнопка над таблицей, пока что-то её сужает
+
+**Watchlist и вкладки фонда**
+- Отмечай `Use` у отдельных фондов или включи переключатель на `All ETFs` для всего каталога
+- Watchlist складывает позиции отмеченных фондов, одна строка на бумагу: `# ETFs`, `Weight Sum`, `Max Weight`
+- Повторяющиеся позиции показывают пересечение: чем больше твоих фондов держат акцию, тем сильнее помогает её рост и вредит падение. Настоящий эффект зависит ещё и от веса акции в каждом фонде
+- Фонды, чьи позиции не загрузились, названы рядом с кнопкой `Retry`, позиции старше 10 дней названы с их датой
+- Overview, Holdings, History и Distributions выбранного фонда
+
+**Экспорт и инструменты**
+- `Copy Tickers` копирует тикеры показанных строк
+- `Export .csv` и `Export .txt` сохраняют показанные строки открытой вкладки, в TXT колонки разделены табуляцией
+- `Upload / Drop N-PORT XML` читает позиции фонда из его файла SEC Form N-PORT-P прямо в браузере, до перезагрузки страницы
+- `Blacklist` скрывает фонды из каталога и из выбранных
+- `Clear` сбрасывает выбранные части сохранённого состояния, тема остаётся
+- Светлая, тёмная и автоматическая тема
+- 📖 Guide: как работает страница и справочник по каждой колонке, с одним поиском
+- Выбранные фонды, сортировка, фильтры, колонки, чёрный список и тема хранятся только в этом браузере
+
+**Данные**
+- Готовые статические данные в `api/neos`, без сервера и без входа. Источники в разделе [Источники данных](#data-sources)
+- GitHub Actions обновляет их не реже двух раз каждый рабочий день и один раз в субботу, часы в разделе [Настройки обновления](#update-controls)
+- [Хаб ETFs](https://daggerok.github.io/ETFs/) показывает фонды всех брендов в одной таблице из тех же данных
+
+[к оглавлению](#toc)
+
+<a id="zapusk"></a>
+## Запуск для разработки
+
+```bash
+bunx degit daggerok/Neos#main ./Neos && cd Neos
+bun install
+bun run serve                      # http://localhost:1234
+bun test
+bun run build                      # статический сайт в dist/
+./scripts/update-data.ts -l 3      # обновить 3 фонда для проверки
+./scripts/update-data.ts --help    # все настройки со значениями по умолчанию
+```
+
+- Стек: Bun, Parcel, Tailwind CSS 4 и обычный TypeScript, приложение в `src/main.tsx`
+- `bun run serve` и `bun run build` копируют `api/` в `dist/api`. Данные в репозитории полные, сайт работает без запуска обновления
+- `bun run build-github-pages` собирает сайт для публичного адреса `/Neos/`
+- Данные: `scripts/update-data.ts` пишет `api/neos`, значения по умолчанию в `scripts/update-data.config.json`. Подробнее: [Обновление данных](#updating-the-data)
+- Тикеры, опубликованные из TradingView, обновления на GitHub не трогают 60 минут, подробнее: [Значения из TradingView](https://github.com/daggerok/investments#tradingview)
+- Pull request запускает тесты и сборку, push в `main` и завершённое обновление данных публикуют сайт на GitHub Pages
+
+[к оглавлению](#toc)
+
+<a id="licenziya"></a>
+## Лицензия
+
+MIT, см. [LICENSE](LICENSE)
+
+NEOS® и упомянутые здесь названия и тикеры фондов - товарные знаки NEOS Investment Management LLC. Это независимый неофициальный инструмент без связи, одобрения или спонсорства со стороны NEOS. Все данные взяты из собственных открытых страниц и загрузок NEOS, с открытыми отчётами SEC EDGAR и Yahoo Finance как запасными источниками, для некоторых тикеров также из TradingView, в исследовательских целях. Все остальные товарные знаки, включая названия индексов, принадлежат их владельцам. Здесь нет инвестиционных рекомендаций
+
+[к оглавлению](#toc)
+
+---
+
+<a id="reference"></a>
+
+Data reference: filters, sources, metrics and controls, in English only
+
+<a id="column-filters"></a>
+## Column types and filters
 
 Every column of the ETF catalog and of the Watchlist, Holdings, History and Distributions tabs has a type: text (`ABC`), number (`123`), percentage (`%`), money (`$`), date (`D`), date and time (`DT`) or time of day (`T`). The type is detected from the texts the column shows (80% of the filled cells must agree, otherwise text) and is written in the badge next to the column title: click it to cycle the type, Shift+click to return to auto-detection. Dates are read as `2024-06-15`, `6/15/2024`, `15.06.2024`, `Jun 15, 2024` or `15-Jun-2024`, date and time as `2024-06-15T09:30:00Z` or `2024-06-15 09:30`, time as `09:30`, `16:00:00` or `9:30 PM`
 
-A row of filter inputs sits under the column headers (the `Filters` button hides it; `Clear Filters`, a button above the table while something narrows it, empties these filters and the search). Filters of different columns are combined with AND, the search box applies on top, and Copy Tickers and the exports use the filtered rows. Filters and type overrides are remembered in the browser. `Sticky #` (next to `Filters`, off by default, remembered in the browser) numbers the rows by their rank in the table sorted by the current column before the column filters, so a filtered fund keeps its rank and the numbers keep gaps; the sort, the search and the category and blacklist choices rank again. The catalog starts sorted by Net Assets, largest first, unavailable values sort last in both directions, and every export starts with the `#` column. The action buttons (Copy Tickers, Upload / Drop N-PORT XML, Export .csv, Export .txt, Clear, Blacklist) sit in the `☰ Actions` menu at the right end of the toolbar: `Enter`, `Space` or the down arrow opens it, the arrows move between the items, `Esc` or a click outside closes it. The 📖 button right before ☰ opens the Guide: how the page works and a reference of every column with its type badge and header tooltip, found by one search; ✕, `Esc` or a click on the dim page closes it. The red `Clear` item opens a dialog that lists what can be reset (the selection, searches, sort order, open tab, shown columns, column filters, remembered table views and the blacklist), all ticked the first time and afterwards as they were left at the last OK; `Enter` confirms, `Esc` or a click outside cancels, the theme is always kept, so the page looks like a first visit (also after a reload)
+A row of filter inputs sits under the column headers (the `Filters` button hides it; `Clear Filters`, a button above the table while something narrows it, empties these filters and the search). Filters of different columns are combined with AND, the search box applies on top, and Copy Tickers and the exports use the filtered rows. Filters and type overrides are remembered in the browser. `Sticky #` (next to `Filters`, off by default, remembered in the browser) numbers the rows by their rank in the table sorted by the current column before the column filters, so a filtered fund keeps its rank and the numbers keep gaps; the sort, the search and the category and blacklist choices rank again. The catalog starts sorted by Net Assets, largest first, unavailable values sort last in both directions, and every export starts with the `#` column. The action buttons (Copy Tickers, Upload / Drop N-PORT XML, Export .csv, Export .txt, Clear, Blacklist) sit in the `☰ Actions` menu at the right end of the toolbar: `Enter`, `Space` or the down arrow opens it, the arrows move between the items, `Esc` or a click outside closes it. The 📖 button right before ☰ opens the Guide: how the page works and a reference of every column with its type badge and header tooltip, found by one search; ✕, `Esc` or a click on the dim page closes it. The red `Clear` item opens a dialog that lists what can be reset (the selection, searches, sort order, open tab, shown asset classes, shown columns, column filters and types, `Filters` on or off, `Sticky #`, remembered table views and the blacklist), all ticked the first time and afterwards as they were left at the last OK; `Enter` confirms, `Esc` or a click outside cancels, the theme is always kept, so the page looks like a first visit (also after a reload)
 
 Inside one filter: a space means AND, a comma means OR, a leading `!` means NOT, `?` matches an empty or unavailable value and `!?` a value that is there; a value that is unavailable matches only `?` and negated conditions. An unquoted space ends the value, so quote values that contain one (`>="2024-06-15 09:30"`)
 
@@ -28,8 +241,11 @@ Inside one filter: a space means AND, a comma means OR, a leading `!` means NOT,
 
 The `Columns` menu next to `Filters` lists every column of the ETF table from the first to the last, all of them shown by default, with a search box and the `All`, `Clear`, `Toggle` and `Reset` buttons. `Use` and `Ticker` are listed but locked. Hiding a column only removes it from the table: the filters, the sorting, the exports and Copy Tickers still use it. The choice is remembered in the browser (localStorage, never the data) and the menu is shown on the ETF catalog only
 
-The asset classes are one `Asset classes` multi-select next to the `All ETFs` pill instead of one tab per class: every class is selected by default (= all ETFs), `Only` or unchecking narrows the table, and the `All ETFs` pill is lit only while nothing narrows it (all or none of the classes checked); clicking the pill clears the selection. The choice is remembered in the browser (localStorage, never the data)
+When the brand has more than one asset class, they are one `Asset classes` multi-select next to the `All ETFs` pill: every class is selected by default (= all ETFs), `Only` or unchecking narrows the table, and the `All ETFs` pill is lit only while nothing narrows it (all or none of the classes checked); clicking the pill clears the selection. The choice is remembered in the browser (localStorage, never the data)
 
+[back to contents](#toc)
+
+<a id="updating-the-data"></a>
 ## Updating the static NEOS data
 
 Run the updater with Bun:
@@ -44,32 +260,36 @@ Run `bun scripts/update-data.ts --help` to print every control with its default 
 
 Every control is listed in [`scripts/update-data.config.json`](./scripts/update-data.config.json) (a flat object, all values strings). The updater and the workflow use the same resolver (`resolveControls` in `scripts/update-data.ts`), with this precedence: file defaults < `advanced` JSON < nonblank workflow inputs < environment variable (`SEC_UA`: the repository secret in the workflow). A blank input inherits the file value; `advanced` can set a key to an empty string on purpose. Unknown keys, non-scalar values and multiline values are rejected. All supplied filters use **AND** logic.
 
-The **Update NEOS ETF data** GitHub Actions workflow (`.github/workflows/update-data.yml`) runs every workday at 9:37 and 20:07 New York time and on `workflow_dispatch`. It exposes the most common controls as individual inputs plus an `advanced` JSON object for the rest, and commits `api/neos/**` and nothing else - a data run never rewrites app code or CI config. the repository secret `SEC_UA`, when nonblank, wins over every other layer.
+The **Update NEOS ETF data** GitHub Actions workflow (`.github/workflows/update-data.yml`) runs on its schedule, see [Update controls](#update-controls), and on `workflow_dispatch`. It exposes the most common controls as individual inputs plus an `advanced` JSON object for the rest, and commits `api/neos/**` and nothing else - a data run never rewrites app code or CI config. The repository secret `SEC_UA`, when nonblank, wins over every other layer.
 
+<a id="data-sources"></a>
 ### Data sources
+
+The app reads the static feed `./api/neos`, built from: NEOS ETF catalog, per-fund pages, official daily full-holdings CSV, NAV / market price / premium-discount, performance and distribution history, SEC EDGAR N-PORT-P and Yahoo Finance as fallbacks
 
 | Block | Source | Notes |
 | --- | --- | --- |
 | Fund universe, ticker, fund name, declared distribution frequency, distribution rate, 30-Day SEC Yield, management fee, net assets, inception date, asset class | [`neosfunds.com/#explore-etfs`](https://neosfunds.com/#explore-etfs) | The server-rendered "Explore Our ETFs" table, which is also what fills the site's own tabs: Equity High Income, Boosted High Income, High Income Alternatives, Hedged Equity Income, Enhanced Fixed Income |
 | CUSIP, ISIN, NAV, market price, **premium / discount**, 30-Day Median Bid-Ask Spread, primary exchange, shares outstanding, underlying exposure, management fee, total annual fund operating expenses | `https://neosfunds.com/<ticker>/` | The page's own `Fund Details`, `Closing NAV Price`, `Closing Market Price` and `Premium / Discount` panels. `Underlying Exposure` is absent on five funds (see below). |
-| Holdings (daily) | `https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=<TICKER>` | The exact URL the fund page's **Download Full Holdings** button calls (`etf-pages.js` → `etf_ajax.ajax_url`), so the file is the official daily holdings sheet: `Date, Account, StockTicker, Cusip, SecurityName, Shares, Price, MarketValue, Weightings, NetAssets, SharesOutstanding, CreationUnits, MoneyMarketFlag` |
+| Holdings (daily) | `https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=<TICKER>` | The exact URL the fund page's **Download Full Holdings** button calls (`etf-pages.js` -> `etf_ajax.ajax_url`), so the file is the official daily holdings sheet: `Date, Account, StockTicker, Cusip, SecurityName, Shares, Price, MarketValue, Weightings, NetAssets, SharesOutstanding, CreationUnits, MoneyMarketFlag` |
 | NAV-basis performance (1 Mo/3 Mo/6 Mo/YTD/1 Yr/3 Yr/5 Yr/10 Yr/Inception, cumulative and annualized), monthly **and** quarter-end, plus the closing-market-price row and the benchmark row | The fund page `Performance` tables (`#monthly-performance`, `#quarterly-performance`) | This feed publishes the **NAV Performance** row for every return metric, exactly as every other column-heading in the app assumes |
-| Distribution history (declaration, ex-dividend, record, payable dates + amount per share) and the Distribution Information block (Distribution Rate, 12-Month Trailing Distribution Rate, Distribution Amount / Share in $ and %) | The fund page `Distributions` tabs | Copied verbatim from the year-tabbed calendar, newest first; a month that is declared but not yet paid keeps NEOS's empty amount in the JSON and the app prints `—` for that cell rather than a blank |
+| Distribution history (declaration, ex-dividend, record, payable dates + amount per share) and the Distribution Information block (Distribution Rate, 12-Month Trailing Distribution Rate, Distribution Amount / Share in $ and %) | The fund page `Distributions` tabs | Copied verbatim from the year-tabbed calendar, newest first; a month that is declared but not yet paid keeps NEOS's empty amount in the JSON and the app prints a dash for that cell rather than a blank |
 | Growth-of-$10,000-at-NAV series since inception | The fund page `Growth of $10,000 at NAV Since Inception` chart (`const dates` / `const navValues` / `const indexValues2`) | Stored as series metadata (start, end, point count); the app plots its own charts |
-| Fund documents (prospectus, summary prospectus, SAI, annual and semi-annual report, fiscal Q1/Q3 portfolio holdings, tax insert, Form 8937) | The fund page `Documents` table and `Form 8937` tab | One row per published document; a document NEOS has not published yet stays `null` and the app prints `—` |
+| Fund documents (prospectus, summary prospectus, SAI, annual and semi-annual report, fiscal Q1/Q3 portfolio holdings, tax insert, Form 8937) | The fund page `Documents` table and `Form 8937` tab | One row per published document; a document NEOS has not published yet stays `null` and the app prints a dash |
 | Daily price history (Date / Close / Adj Close / Volume) | Yahoo Finance public chart API | Used for the price-history sheets; the fund's own official NAV and market price are always preferred where NEOS publishes them |
 | Holdings fallback | SEC EDGAR Form **N-PORT-P** (`primary_doc.xml` in the trust's own EDGAR folder), NEOS ETF Trust **CIK 0001848758** (file 811-23645); the fund's series from SEC's [`company_tickers_mf.json`](https://www.sec.gov/files/company_tickers_mf.json) | Used only when a holdings CSV is unavailable (`EDGAR_FALLBACK`), only for a filing that names the fund's own series (its name only when SEC lists no series for the ticker) and only when its report period is strictly newer than the published holdings date (the issuer CSV's as-of day, or an earlier report period); the newest report period is read first. `meta.json` names the document in `source.nportDoc` (no key for a sheet from the issuer CSV). Enabled in the config file, set `EDGAR_FALLBACK` to `false` to skip it (SEC EDGAR has answered GitHub runner IPs with `403`) |
 | Dividend-history fallback | Yahoo Finance dividend events | Only for a fund with no published Distribution History rows; the feed marks those rows `distributions.fallback: true` |
 
 `neosfunds.com` throttles bursts (the TLS connection is reset), so requests are globally paced by `REQUEST_SLEEP` (config default `2s`) with bounded retries; every request has a 45 s budget (headers and body) per attempt.
 
+<a id="metrics"></a>
 ### Metrics and caveats
 
 #### The daily holdings CSV
 
 The download is a real CSV served by WordPress, and it is the same file a visitor gets from the fund page. `scripts/update-data.ts` includes a small, dependency-free RFC-4180 reader (`parseCsv`) that tolerates the BOM, CRLF and quoted fields.
 
-NEOS publishes **no asset-class column**, so the Watchlist's `Asset Category` is *derived* from each row's own fields — `Cash` (`MoneyMarketFlag=Y` or the `Cash&Other` line), `Option` (an OCC contract code such as `SPXW  261001P07075000`), `Treasury` (a T-bill or note), `Fund` (an ETF/trust the fund holds) and otherwise `Equity` — and that derivation is documented, tested and never applied to any other value. Every other cell is the provider's own text, including a written option's negative market value and share count.
+NEOS publishes **no asset-class column**, so the Watchlist's `Asset Category` is *derived* from each row's own fields - `Cash` (`MoneyMarketFlag=Y` or the `Cash&Other` line), `Option` (an OCC contract code such as `SPXW  261001P07075000`), `Treasury` (a T-bill or note), `Fund` (an ETF/trust the fund holds) and otherwise `Equity` - and that derivation is documented, tested and never applied to any other value. Every other cell is the provider's own text, including a written option's negative market value and share count.
 
 `Cusip` is the identifier the CSV publishes, so it fills the shared `Identifier` column; option and T-bill rows key on it because they have no exchange ticker. The per-row `NetAssets`, `SharesOutstanding` and `CreationUnits` columns (identical on every row) are lifted to fund level.
 
@@ -77,7 +297,7 @@ An N-PORT sheet (the EDGAR fallback) keeps the position's own identifiers (CUSIP
 
 #### Return arithmetic
 
-The page publishes **annualized** 3 Yr / 5 Yr / 10 Yr figures and a **cumulative** Inception figure. The catalog carries both readings, computed from the published one with `(1 + r)^n - 1` or `(1 + TR)^(1/n) - 1`, and `returns.derivedFrom` records that the basis is NEOS's own NAV Performance table. Nothing is extrapolated past a tenor the fund has not lived through: a fund younger than a horizon (calendar anniversary of its lineup inception date, inclusive, at the performance date) publishes `null` for it, also when the page prints a figure, and the app prints `—`: no 1-year or since-inception return before the first anniversary, no 3, 5 or 10-year one before those. Dates are read as plain calendar text (`2026-10-24`, `10/24/2026`, `10/24/26`, `Oct 24, 2026`, `24 Oct 2026`), never through the local time zone, so local runs match CI
+The page publishes **annualized** 3 Yr / 5 Yr / 10 Yr figures and a **cumulative** Inception figure. The catalog carries both readings, computed from the published one with `(1 + r)^n - 1` or `(1 + TR)^(1/n) - 1`, and `returns.derivedFrom` records that the basis is NEOS's own NAV Performance table. Nothing is extrapolated past a tenor the fund has not lived through: a fund younger than a horizon (calendar anniversary of its lineup inception date, inclusive, at the performance date) publishes `null` for it, also when the page prints a figure, and the app prints a dash: no 1-year or since-inception return before the first anniversary, no 3, 5 or 10-year one before those. Dates are read as plain calendar text (`2026-10-24`, `10/24/2026`, `10/24/26`, `Oct 24, 2026`, `24 Oct 2026`), never through the local time zone, so local runs match CI
 
 #### Swing metrics
 
@@ -137,18 +357,19 @@ Every `funds[].metrics` row carries `dividendYieldBasis`, a code for the definit
 
 | Metric | Status | Reason |
 | --- | --- | --- |
-| **YTD / 1 Yr / 3 Yr / 5 Yr / 10 Yr returns** | published from NEOS's own performance tables; `—` only for a tenor the fund is too young to report | XBCI, XQQI and XSPI (Feb 2026 inception) have no YTD, 1 Yr or SI-annualized figure yet; 14 funds have no 3 Yr; 17 have no 5 Yr; SPYI is the 10 Yr case. This is exactly what the pages themselves print as `-`. |
-| **Underlying Exposure** | `—` for HYBI, IAUI, NIHI, QQQH and SPYH | Those five fund pages carry an Investment Objective paragraph instead of the `Underlying Exposure` row; the feed publishes `null` rather than guessing an index from the fund's name |
-| **FY-Q3 Portfolio Holdings** | `—` for 9 funds | Not published on the fund page yet |
-| **Annual Report / Supplemental Tax Information** | `—` for XBCI, XQQI and XSPI | The three February-2026 funds have not filed a first annual report yet |
-| **Form 8937** | `—` for IAUI, NIHI, XBCI, XQQI and XSPI | Those five 8937 tabs are empty — NEOS has not filed one for them yet |
-| **12-Month Trailing Distribution Rate** | `—` for IAUI, MLPI, NEHI, NIHI, NLSI, SPYH, XBCI, XQQI and XSPI | Their Distribution Information block publishes the Distribution Rate and the 30-Day SEC Yield only; the trailing row is absent even where the fund is older than 12 months (IAUI), so it is never inferred from the payout calendar |
-| **SEDOL / FIGI** | always `—` | NEOS publishes neither (the holdings CSV carries a CUSIP, and the fund page CUSIP/ISIN), so the app shows the documented data limitation |
-| **Coupon / Maturity** | always `—` | NEOS publishes no fixed-income holdings sheet with coupon or maturity columns |
-| **SEC Yield (30-day)** | official fund page figure, `—` where the page prints `--` | Every NEOS fund currently publishes one; negative values (e.g. QQQI `-0.05%`) are kept verbatim |
-| **Inception Date** | the lineup table's figure; the fund page's own panel date is kept as `inceptionDateFundPage` and explained by `inceptionNote` | HYBI is the one fund where the two differ: the ETF converted from the WSTCM Credit Select Risk-Managed Fund on 09/27/2024 and assumed its performance, so the lineup table keeps 09/30/2014 — the date its published 5Y and 10Y returns are measured from |
+| **YTD / 1 Yr / 3 Yr / 5 Yr / 10 Yr returns** | published from NEOS's own performance tables; a dash only for a tenor the fund is too young to report | XBCI, XQQI and XSPI (Feb 2026 inception) have no YTD, 1 Yr or SI-annualized figure yet; 14 funds have no 3 Yr; 17 have no 5 Yr; SPYI is the 10 Yr case. This is exactly what the pages themselves print as `-`. |
+| **Underlying Exposure** | a dash for HYBI, IAUI, NIHI, QQQH and SPYH | Those five fund pages carry an Investment Objective paragraph instead of the `Underlying Exposure` row; the feed publishes `null` rather than guessing an index from the fund's name |
+| **FY-Q3 Portfolio Holdings** | a dash for 9 funds | Not published on the fund page yet |
+| **Annual Report / Supplemental Tax Information** | a dash for XBCI, XQQI and XSPI | The three February-2026 funds have not filed a first annual report yet |
+| **Form 8937** | a dash for IAUI, NIHI, XBCI, XQQI and XSPI | Those five 8937 tabs are empty - NEOS has not filed one for them yet |
+| **12-Month Trailing Distribution Rate** | a dash for IAUI, MLPI, NEHI, NIHI, NLSI, SPYH, XBCI, XQQI and XSPI | Their Distribution Information block publishes the Distribution Rate and the 30-Day SEC Yield only; the trailing row is absent even where the fund is older than 12 months (IAUI), so it is never inferred from the payout calendar |
+| **SEDOL / FIGI** | always a dash | NEOS publishes neither (the holdings CSV carries a CUSIP, and the fund page CUSIP/ISIN), so the app shows the documented data limitation |
+| **Coupon / Maturity** | always a dash | NEOS publishes no fixed-income holdings sheet with coupon or maturity columns |
+| **SEC Yield (30-day)** | official fund page figure, a dash where the page prints `--` | Every NEOS fund currently publishes one; negative values (e.g. QQQI `-0.05%`) are kept verbatim |
+| **Inception Date** | the lineup table's figure; the fund page's own panel date is kept as `inceptionDateFundPage` and explained by `inceptionNote` | HYBI is the one fund where the two differ: the ETF converted from the WSTCM Credit Select Risk-Managed Fund on 09/27/2024 and assumed its performance, so the lineup table keeps 09/30/2014 - the date its published 5Y and 10Y returns are measured from |
 | **Premium / Discount** | the fund page's own `Premium Discount (%)` row | The `(Market Price - NAV) / NAV` quotient is stored alongside as `premiumDiscountDerivedValue`, and is used only if a page ever omits the row |
 
+<a id="update-controls"></a>
 ### Update controls
 
 Defaults below are the values in `scripts/update-data.config.json`. Environment variables use the same names; the `HISTORICAL_PAGE_SIZE` alias of `HISTORY_PAGE_SIZE` still works.
@@ -184,6 +405,7 @@ The data commit of the workflow (and of `investments/scripts/update-data.sh`) is
 
 The data schedule of the workflow: it starts every workday at 8:22, 10:12, 12:24, 14:22, 16:36, 19:23 and 22:27, and on Saturday at 8:22 New York time, minutes computed for this repo from measured run times so that the data apps sharing a source start one after another instead of all at once. `scripts/slot-guard.ts` lets one successful run serve a slot (from one planned start to the next, read from the workflow's own cron lines): a late or second automatic start (the schedule, or a dispatch with `advanced` `{"starter":"..."}`) ends green in seconds, a manual run always runs.
 
+<a id="examples"></a>
 ### Examples
 
 ```bash
@@ -194,9 +416,12 @@ AUM="1B:" TER=":0.70" bun scripts/update-data.ts
 CATEGORY="Fixed Income" bun scripts/update-data.ts
 ```
 
+[back to contents](#toc)
+
+<a id="verification"></a>
 ## TypeScript and verification
 
-The browser app lives in `src/`: `index.html` (markup), `main.tsx` (TypeScript), `index.css` (Tailwind CSS v4 plus the app styles) and `favicon.ico`, built by Parcel into `dist` (`bun run build`, same setup as daggerok/Stocks, daggerok/csv and daggerok/options-desk) - no `tsconfig.json` needed. Bun runs the updater TypeScript out of the box.
+The browser app lives in `src/`: `index.html` is the markup, `index.css` Tailwind CSS 4 with the component styles, `main.tsx` the TypeScript app. Parcel bundles them into `dist/`. Bun runs TypeScript out of the box, so there is no `tsconfig.json` and no `typescript` package, and none is added. `.github/workflows/github-pages.yml` deploys `dist/` to GitHub Pages
 
 Verification before every publish:
 
@@ -207,8 +432,11 @@ bun build --target=bun scripts/update-data.ts --outfile=/dev/null
 git diff --check
 ```
 
-`bun test` also covers the config file, `CONTROL_NAMES`, `--help`, this README's controls table and the workflow file.
+`bun test` runs `scripts/update-data.test.ts`, small samples inside the file, and checks that the config file has exactly the controls of the updater. It does not check types
 
+[back to contents](#toc)
+
+<a id="brands-table"></a>
 ## Brands table
 
 | Brand | Where to get the data |
@@ -243,6 +471,9 @@ git diff --check
 | **WisdomTree** | [wisdomtree.com](https://www.wisdomtree.com/investments) \| [WisdomTree](https://daggerok.github.io/WisdomTree/) |
 | **Xtrackers** | [etf.dws.com](https://etf.dws.com/en-us/etf-products/) \| [Xtrackers](https://daggerok.github.io/Xtrackers/) |
 
+[back to contents](#toc)
+
+<a id="sibling-applications"></a>
 ## Sibling applications
 
 | Application | Data provider | Repository |
@@ -277,8 +508,4 @@ git diff --check
 | WisdomTree | WisdomTree product table + SEC EDGAR N-PORT-P + Yahoo Finance | [WisdomTree](https://github.com/daggerok/WisdomTree) |
 | Xtrackers | Official DWS catalog/US sitemap + PDP/XLSX + SEC N-PORT-P holdings fallback + Yahoo Finance daily prices/history/dividends | [Xtrackers](https://github.com/daggerok/Xtrackers) |
 
-## License
-
-[MIT — same as all sibling ETF repositories.](./LICENSE)
-
-NEOS® and the fund names/tickers referenced here are trademarks of NEOS Investment Management LLC. This is an independent, unofficial tool; it is not affiliated with, endorsed by, or sponsored by NEOS. All data is reproduced from NEOS's own public pages and downloads, with public SEC EDGAR filings and Yahoo Finance as fallbacks, for research purposes. All other trademarks, including index names, are the property of their respective owners.
+[back to contents](#toc)
