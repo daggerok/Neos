@@ -8,7 +8,7 @@ One searchable catalog of NEOS ETFs. Sort, filter and compare the funds by retur
   - [How to use](#how-to-use)
   - [Features](#features)
   - [Getting started](#getting-started)
-  - [License](#license)
+  - [Disclaimer](#disclaimer)
   - [Data reference](#reference)
     - [Column types and filters](#column-filters)
     - [Updating the data](#updating-the-data)
@@ -23,7 +23,7 @@ One searchable catalog of NEOS ETFs. Sort, filter and compare the funds by retur
   - [Как пользоваться](#kak-polzovatsya)
   - [Возможности](#vozmozhnosti)
   - [Запуск для разработки](#zapusk)
-  - [Лицензия](#licenziya)
+  - [Отказ от ответственности](#otkaz)
   - [Справочник по данным, на английском](#reference)
     - [Типы колонок и фильтры](#column-filters)
     - [Обновление данных](#updating-the-data)
@@ -117,10 +117,8 @@ bun run build                      # the static site into dist/
 
 [back to contents](#toc)
 
-<a id="license"></a>
-## License
-
-MIT, see [LICENSE](LICENSE)
+<a id="disclaimer"></a>
+## Disclaimer
 
 NEOS® and the fund names/tickers referenced here are trademarks of NEOS Investment Management LLC. This is an independent, unofficial tool; it is not affiliated with, endorsed by, or sponsored by NEOS. All data is reproduced from NEOS's own public pages and downloads, with public SEC EDGAR filings and Yahoo Finance as fallbacks, for some tickers also from TradingView, for research purposes. All other trademarks, including index names, are the property of their respective owners. Nothing here is investment advice
 
@@ -210,10 +208,8 @@ bun run build                      # статический сайт в dist/
 
 [к оглавлению](#toc)
 
-<a id="licenziya"></a>
-## Лицензия
-
-MIT, см. [LICENSE](LICENSE)
+<a id="otkaz"></a>
+## Отказ от ответственности
 
 NEOS® и упомянутые здесь названия и тикеры фондов - товарные знаки NEOS Investment Management LLC. Это независимый неофициальный инструмент без связи, одобрения или спонсорства со стороны NEOS. Все данные взяты из собственных открытых страниц и загрузок NEOS, с открытыми отчётами SEC EDGAR и Yahoo Finance как запасными источниками, для некоторых тикеров также из TradingView, в исследовательских целях. Все остальные товарные знаки, включая названия индексов, принадлежат их владельцам. Здесь нет инвестиционных рекомендаций
 
