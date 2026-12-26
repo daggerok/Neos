@@ -8,7 +8,7 @@
 import { afterEach, beforeEach, describe, expect, test } from "bun:test";
 import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import path from "node:path";
+import * as path from "node:path";
 
 import {
   CLOSED_FUNDS,
@@ -97,7 +97,7 @@ import {
   cliFlags, CLI_FLAGS_HELP,
 } from "./update-data";
 
-const REPO_ROOT = path.join(import.meta.dir, "..");
+const REPO_ROOT = path.join(__dirname, "..");
 const config = () => JSON.parse(readFileSync(path.join(REPO_ROOT, "scripts", "update-data.config.json"), "utf8"));
 const SEC_UA = "";
 

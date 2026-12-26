@@ -3,7 +3,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -95,11 +95,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -282,7 +282,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -337,8 +337,7 @@ function outputCounts(funds: number, holdings: number, history: number): string 
  */
 import { appendFile, mkdir, readFile, readdir, writeFile, rm, rename } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import * as path from 'node:path';
 
 // --- TLS trust store (identical in every ETF repo) ---
 const SYSTEM_CA_MARKER = 'ETF_UPDATER_SYSTEM_CA';
@@ -376,7 +375,7 @@ export function installSystemCa(mode: string, reexec: () => never = reexecWithSy
   }) as typeof fetch;
 }
 
-const REPO_ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const REPO_ROOT = path.join(__dirname, '..');
 let API_ROOT = path.join(REPO_ROOT, 'api', 'neos');
 /** Tests point the updater at a temporary feed directory. */
 export function setApiRootForTests(dir: string): void {
@@ -952,7 +951,7 @@ export type HtmlTable = string[][];
  */
 export function splitRowCells(rowHtml: string): string[] {
   const cells: string[] = [];
-  const openings = [...rowHtml.matchAll(/<(td|th)\b[^>]*>/gi)];
+  const openings = Array.from(rowHtml.matchAll(/<(td|th)\b[^>]*>/gi));
   for (let index = 0; index < openings.length; index += 1) {
     const start = openings[index].index! + openings[index][0].length;
     const end = index + 1 < openings.length ? openings[index + 1].index! : rowHtml.length;
@@ -967,10 +966,10 @@ export function splitRowCells(rowHtml: string): string[] {
 export function parseHtmlTables(html: string): HtmlTable[] {
   const tables: HtmlTable[] = [];
   const tablePattern = /<table\b[^>]*>([\s\S]*?)<\/table>/gi;
-  for (const match of html.matchAll(tablePattern)) {
+  for (const match of Array.from(html.matchAll(tablePattern))) {
     const rows: HtmlTable = [];
     const rowPattern = /<tr\b[^>]*>([\s\S]*?)<\/tr>/gi;
-    for (const row of match[1].matchAll(rowPattern)) {
+    for (const row of Array.from(match[1].matchAll(rowPattern))) {
       cellsLoop: {
         // An unclosed final row would otherwise be dropped by the row regex, so
         // each row body is additionally scanned for orphan cells.
@@ -990,7 +989,7 @@ export function tableById(html: string, id: string): HtmlTable | null {
   const match = pattern.exec(html);
   if (!match) return null;
   const rows: HtmlTable = [];
-  for (const row of match[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+  for (const row of Array.from(match[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi))) {
     const cells = splitRowCells(row[1]);
     if (cells.length) rows.push(cells);
   }
@@ -1002,7 +1001,7 @@ export function tableRowsByIdRaw(html: string, id: string): string[] {
   const pattern = new RegExp(`<table\\b[^>]*id=["']${id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}["'][^>]*>([\\s\\S]*?)<\\/table>`, 'i');
   const match = pattern.exec(html);
   if (!match) return [];
-  return [...match[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((row) => row[1]);
+  return Array.from(match[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)).map((row) => row[1]);
 }
 
 /** Text of the first element carrying `id="..."`. */
@@ -1113,7 +1112,7 @@ export function parseNeosCategoryCards(html: string): Map<string, string> {
     // Stop at the next category heading so a fund is never claimed twice.
     const nextHeading = rest.search(/<h[34]\b[^>]*>\s*(Equity High Income|Boosted High Income|High Income Alternatives|Hedged Equity Income|Enhanced Fixed Income)\s*</i);
     const block = nextHeading >= 0 ? rest.slice(0, nextHeading) : rest;
-    for (const link of block.matchAll(/href=["']https:\/\/neosfunds\.com\/([a-z0-9]+)\/["']/gi)) {
+    for (const link of Array.from(block.matchAll(/href=["']https:\/\/neosfunds\.com\/([a-z0-9]+)\/["']/gi))) {
       const ticker = sanitizeTicker(link[1]);
       if (ticker) mapping.set(ticker, label);
     }
@@ -1203,7 +1202,7 @@ export function parseNeosFundDetails(html: string): NeosFundDetails {
   // ships without a `</td>`, so label/value pairs are read from the cell
   // stream itself instead of from `<tr>` blocks.
   const pairs: Array<{ label: string; value: string }> = [];
-  const cells = [...section.matchAll(/<(td|th)\b[^>]*>([\s\S]*?)(?=<\/?(?:t[dhr]|tbody|thead|table)\b|$)/gi)];
+  const cells = Array.from(section.matchAll(/<(td|th)\b[^>]*>([\s\S]*?)(?=<\/?(?:t[dhr]|tbody|thead|table)\b|$)/gi));
   for (let at = 0; at < cells.length; at += 1) {
     if (cells[at][1].toLowerCase() === 'th') continue; // header cells are not labels
     const label = cleanText(cells[at][2]).replace(/\s*[*\u2020\u2021]+$/, '');
@@ -1280,7 +1279,7 @@ export type NeosDistributionInfo = {
 export function parseNeosDistributionInfo(html: string): NeosDistributionInfo | null {
   const tablePattern = /<table\b[^>]*>([\s\S]*?)<\/table>/gi;
   let picked: string | null = null;
-  for (const table of html.matchAll(tablePattern)) {
+  for (const table of Array.from(html.matchAll(tablePattern))) {
     if (/Distribution Information/i.test(table[1]) && /Distribution Frequency/i.test(table[1])) {
       picked = table[1];
       break;
@@ -1290,7 +1289,7 @@ export function parseNeosDistributionInfo(html: string): NeosDistributionInfo | 
 
   const asOfMatch = /as of\s*(\d{1,2}\/\d{1,2}\/\d{4})/i.exec(picked);
   const stats = new Map<string, string>();
-  for (const row of picked.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+  for (const row of Array.from(picked.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi))) {
     const cells = splitRowCells(row[1]);
     if (cells.length < 2) continue;
     const label = cleanText(cells[0]).replace(/\s*\*+$/, '');
@@ -1341,9 +1340,9 @@ export function parseNeosDistributionHistory(html: string): NeosDistributionRow[
   const start = html.search(/id=["']tab-distribution-history["']/i);
   const section = start >= 0 ? html.slice(start) : html;
   const rows: NeosDistributionRow[] = [];
-  const yearBlocks = [...section.matchAll(/<div\b[^>]*id=["']dc-year-(\d{4})["'][^>]*>([\s\S]*?)<\/table>/gi)];
+  const yearBlocks = Array.from(section.matchAll(/<div\b[^>]*id=["']dc-year-(\d{4})["'][^>]*>([\s\S]*?)<\/table>/gi));
   for (const block of yearBlocks) {
-    for (const row of block[2].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+    for (const row of Array.from(block[2].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi))) {
       const cells = splitRowCells(row[1]);
       if (cells.length < 5) continue;
       const declaration = cleanText(cells[0]);
@@ -1411,7 +1410,7 @@ export function parseNeosPerformanceSection(html: string, sectionId: string): Ne
   const table = section.slice(tableStart, tableEnd > 0 ? tableEnd : undefined);
 
   const asOfMatch = /Data as of:\s*(\d{1,2}\/\d{1,2}\/\d{4})/i.exec(section);
-  const rows = [...table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((row) => splitRowCells(row[1])).filter((cells) => cells.length);
+  const rows = Array.from(table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)).map((row) => splitRowCells(row[1])).filter((cells) => cells.length);
 
   // Header rows: the first row carries the tenor labels, a second row carries
   // the Cumulative/Annualized grouping and is skipped.
@@ -1475,7 +1474,7 @@ export function parseNeosNavIndex(html: string): NeosNavIndex | null {
   const dates = /const\s+dates\s*=\s*\[([\s\S]*?)\]/.exec(html);
   const values = /const\s+navValues\s*=\s*\[([\s\S]*?)\]/.exec(html);
   if (!dates || !values) return null;
-  const dateList = [...dates[1].matchAll(/"([\d-]{10})"/g)].map((match) => match[1]);
+  const dateList = Array.from(dates[1].matchAll(/"([\d-]{10})"/g)).map((match) => match[1]);
   const valueList = values[1]
     .split(',')
     .map((value) => Number(value.replace(/["\s]/g, '')))
@@ -1525,7 +1524,7 @@ export function parseNeosDocuments(html: string): NeosDocuments {
   };
   const start = html.search(/id=["']fund_documents["']/i);
   const section = start >= 0 ? html.slice(start, start + 20000) : html;
-  for (const row of section.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+  for (const row of Array.from(section.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi))) {
     const cell = row[1];
     const label = stripTags(cell);
     const href = /href=["'](https?:\/\/[^"']+\.pdf)["']/i.exec(cell);
@@ -1877,7 +1876,7 @@ export function inferDistributionFrequency(exDates: string[], now: Date = new Da
     .filter((value) => value && value >= cutoff)
     .sort();
   if (recent.length < 3) return '00 - Unknown';
-  const unique = [...new Set(recent)].slice(-12);
+  const unique = Array.from(new Set(recent)).slice(-12);
   if (unique.length <= 1) return '00 - Unknown';
   const gaps: number[] = [];
   for (let index = 1; index < unique.length; index += 1) {
@@ -1938,7 +1937,7 @@ export function pageFileName(index: number): string {
 // Catalog
 // ---------------------------------------------------------------------------
 
-export type CatalogEntry = Record<string, unknown> & { ticker: string; holdings?: number; history?: number };
+export type CatalogEntry = Record<string, unknown> & { ticker: string; asOfDate?: unknown; holdings?: number; history?: number };
 
 function matchesRange(value: number | null, range: Range | undefined): boolean {
   if (!range) return true;
@@ -2814,7 +2813,7 @@ export const CONTROL_NAMES = [
   'SEC_UA', 'EDGAR_FALLBACK', 'SKIP_YAHOO', 'SKIP_NEOS', 'VERBOSE', 'USE_SYSTEM_CA',
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 const CONTROL_ALIASES: Partial<Record<ControlName, string>> = { HISTORY_PAGE_SIZE: 'HISTORICAL_PAGE_SIZE' };
 
 export function resolveControls(
@@ -2991,7 +2990,7 @@ export async function main(env: Record<string, string | undefined> = process.env
       rows[fund.ticker] = placeholderEntry(fund);
     }
   }
-  for (const [ticker, entry] of byTicker) rows[ticker] = entry;
+  for (const [ticker, entry] of Array.from(byTicker)) rows[ticker] = entry;
   for (const ticker of Object.keys(rows)) rows[ticker] = withYieldBasis(rows[ticker]);
 
   // the 52-week range and the swing metrics of every row from its published history pages (shared range-52w and swing blocks),
@@ -3067,7 +3066,7 @@ export async function main(env: Record<string, string | undefined> = process.env
   if (taken > 0 && stats.failed === taken) throw new Error(`every fund failed (${stats.failed} of ${taken})`);
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   main().catch((error) => {
     console.error(errorMessage(error));
     process.exit(1);
