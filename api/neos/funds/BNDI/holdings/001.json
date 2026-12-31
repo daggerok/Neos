@@ -17,8 +17,8 @@
       "Name": "iShares Core U.S. Aggregate Bond ETF",
       "Ticker": "AGG",
       "Identifier": "464287226",
-      "Weight": "49.56%",
-      "Market Value": "$143927830.88",
+      "Weight": "49.64%",
+      "Market Value": "$143882494.52",
       "Shares Held": "1,511,212",
       "Asset Category": "Fund"
     },
@@ -26,8 +26,8 @@
       "Name": "Vanguard Total Bond Market ETF",
       "Ticker": "BND",
       "Identifier": "921937835",
-      "Weight": "49.56%",
-      "Market Value": "$143950247.84",
+      "Weight": "49.65%",
+      "Market Value": "$143929875.60",
       "Shares Held": "2,037,224",
       "Asset Category": "Fund"
     },
@@ -36,7 +36,7 @@
       "Ticker": "SPXW 270107P06600000",
       "Identifier": "SPXW 270107P06600000",
       "Weight": "0.00%",
-      "Market Value": "$8187.50",
+      "Market Value": "$11462.50",
       "Shares Held": "131",
       "Asset Category": "Option"
     },
@@ -45,7 +45,7 @@
       "Ticker": "SPXW 270107P06690000",
       "Identifier": "SPXW 270107P06690000",
       "Weight": "0.00%",
-      "Market Value": "$10480.00",
+      "Market Value": "$14082.50",
       "Shares Held": "131",
       "Asset Category": "Option"
     },
@@ -53,8 +53,8 @@
       "Name": "SPXW US 01/07/27 P6770",
       "Ticker": "SPXW 270107P06770000",
       "Identifier": "SPXW 270107P06770000",
-      "Weight": "0.00%",
-      "Market Value": "$13100.00",
+      "Weight": "0.01%",
+      "Market Value": "$17030.00",
       "Shares Held": "131",
       "Asset Category": "Option"
     },
@@ -63,7 +63,7 @@
       "Ticker": "SPXW 270107P06910000",
       "Identifier": "SPXW 270107P06910000",
       "Weight": "-0.01%",
-      "Market Value": "$-21287.50",
+      "Market Value": "$-27837.50",
       "Shares Held": "-131",
       "Asset Category": "Option"
     },
@@ -71,8 +71,8 @@
       "Name": "SPXW US 01/07/27 P6990",
       "Ticker": "SPXW 270107P06990000",
       "Identifier": "SPXW 270107P06990000",
-      "Weight": "-0.01%",
-      "Market Value": "$-29802.50",
+      "Weight": "-0.02%",
+      "Market Value": "$-47815.00",
       "Shares Held": "-131",
       "Asset Category": "Option"
     },
@@ -80,8 +80,8 @@
       "Name": "SPXW US 01/07/27 P7055",
       "Ticker": "SPXW 270107P07055000",
       "Identifier": "SPXW 270107P07055000",
-      "Weight": "-0.01%",
-      "Market Value": "$-42575.00",
+      "Weight": "-0.03%",
+      "Market Value": "$-72705.00",
       "Shares Held": "-131",
       "Asset Category": "Option"
     },
@@ -89,9 +89,9 @@
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "0.90%",
-      "Market Value": "$2614841.26",
-      "Shares Held": "2,614,841",
+      "Weight": "0.75%",
+      "Market Value": "$2161815.90",
+      "Shares Held": "2,161,816",
       "Asset Category": "Cash"
     }
   ]

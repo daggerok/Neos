@@ -17,9 +17,9 @@
       "Name": "United States Treasury Bill 02/16/2027",
       "Ticker": "912797WZ6",
       "Identifier": "912797WZ6",
-      "Weight": "74.13%",
-      "Market Value": "$113835431.00",
-      "Shares Held": "114,480,000",
+      "Weight": "74.20%",
+      "Market Value": "$113151883.30",
+      "Shares Held": "113,778,000",
       "Asset Category": "Treasury"
     },
     {
@@ -27,7 +27,7 @@
       "Ticker": "SPXW 270107P06600000",
       "Identifier": "SPXW 270107P06600000",
       "Weight": "0.00%",
-      "Market Value": "$4312.50",
+      "Market Value": "$6037.50",
       "Shares Held": "69",
       "Asset Category": "Option"
     },
@@ -36,7 +36,7 @@
       "Ticker": "SPXW 270107P06690000",
       "Identifier": "SPXW 270107P06690000",
       "Weight": "0.00%",
-      "Market Value": "$5520.00",
+      "Market Value": "$7417.50",
       "Shares Held": "69",
       "Asset Category": "Option"
     },
@@ -44,8 +44,8 @@
       "Name": "SPXW US 01/07/27 P6770",
       "Ticker": "SPXW 270107P06770000",
       "Identifier": "SPXW 270107P06770000",
-      "Weight": "0.00%",
-      "Market Value": "$6900.00",
+      "Weight": "0.01%",
+      "Market Value": "$8970.00",
       "Shares Held": "69",
       "Asset Category": "Option"
     },
@@ -54,7 +54,7 @@
       "Ticker": "SPXW 270107P06910000",
       "Identifier": "SPXW 270107P06910000",
       "Weight": "-0.01%",
-      "Market Value": "$-11212.50",
+      "Market Value": "$-14662.50",
       "Shares Held": "-69",
       "Asset Category": "Option"
     },
@@ -62,8 +62,8 @@
       "Name": "SPXW US 01/07/27 P6990",
       "Ticker": "SPXW 270107P06990000",
       "Identifier": "SPXW 270107P06990000",
-      "Weight": "-0.01%",
-      "Market Value": "$-15697.50",
+      "Weight": "-0.02%",
+      "Market Value": "$-25185.00",
       "Shares Held": "-69",
       "Asset Category": "Option"
     },
@@ -71,8 +71,8 @@
       "Name": "SPXW US 01/07/27 P7055",
       "Ticker": "SPXW 270107P07055000",
       "Identifier": "SPXW 270107P07055000",
-      "Weight": "-0.01%",
-      "Market Value": "$-22425.00",
+      "Weight": "-0.03%",
+      "Market Value": "$-38295.00",
       "Shares Held": "-69",
       "Asset Category": "Option"
     },
@@ -80,9 +80,9 @@
       "Name": "iShares Broad USD High Yield Corporate Bond ETF",
       "Ticker": "USHY",
       "Identifier": "46435U853",
-      "Weight": "25.45%",
-      "Market Value": "$39075100.95",
-      "Shares Held": "1,111,035",
+      "Weight": "25.40%",
+      "Market Value": "$38730726.95",
+      "Shares Held": "1,104,226",
       "Asset Category": "Fund"
     },
     {
@@ -90,8 +90,8 @@
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
       "Weight": "0.44%",
-      "Market Value": "$682565.94",
-      "Shares Held": "682,566",
+      "Market Value": "$672055.64",
+      "Shares Held": "672,056",
       "Asset Category": "Cash"
     }
   ]

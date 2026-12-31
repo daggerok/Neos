@@ -17,8 +17,8 @@
       "Name": "iShares Core MSCI EAFE ETF",
       "Ticker": "IEFA",
       "Identifier": "46432F842",
-      "Weight": "98.99%",
-      "Market Value": "$216640248.91",
+      "Weight": "98.96%",
+      "Market Value": "$215685886.58",
       "Shares Held": "2,327,713",
       "Asset Category": "Fund"
     },
@@ -26,8 +26,8 @@
       "Name": "MXEA US 01/15/27 C3070",
       "Ticker": "MXEA 270115C03070000",
       "Identifier": "MXEA 270115C03070000",
-      "Weight": "-0.13%",
-      "Market Value": "$-283095.00",
+      "Weight": "-0.11%",
+      "Market Value": "$-245815.00",
       "Shares Held": "-233",
       "Asset Category": "Option"
     },
@@ -35,8 +35,8 @@
       "Name": "MXEA US 01/15/27 C3110",
       "Ticker": "MXEA 270115C03110000",
       "Identifier": "MXEA 270115C03110000",
-      "Weight": "-0.07%",
-      "Market Value": "$-147955.00",
+      "Weight": "-0.06%",
+      "Market Value": "$-132227.50",
       "Shares Held": "-233",
       "Asset Category": "Option"
     },
@@ -45,8 +45,8 @@
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
       "Weight": "1.21%",
-      "Market Value": "$2644020.08",
-      "Shares Held": "2,644,020",
+      "Market Value": "$2640424.60",
+      "Shares Held": "2,640,425",
       "Asset Category": "Cash"
     }
   ]

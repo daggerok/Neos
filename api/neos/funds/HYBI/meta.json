@@ -21,12 +21,12 @@
   },
   "navValue": 47.05,
   "aum": {
-    "display": "$153.57M",
-    "value": 153565510.06,
+    "display": "$152.50M",
+    "value": 152501596.57,
     "asOfDate": "Dec 29 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 153565510.06,
+  "aumValue": 152501596.57,
   "asOfDate": "Dec 29 2026",
   "inceptionDate": "Sep 30 2014",
   "inceptionDateFundPage": "Sep 30 2024",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.02,
   "acquiredFundFeesText": "0.07%",
-  "totalNetAssets": 153565510.06,
+  "totalNetAssets": 152501596.57,
   "sharesOutstanding": {
-    "display": "3,263,997",
-    "value": 3263997,
-    "asOfDate": "Dec 30 2026"
+    "display": "3,243,997",
+    "value": 3243997,
+    "asOfDate": "Dec 31 2026"
   },
   "netAssetsAsOf": "Dec 29 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -444,8 +444,8 @@
     ],
     "pageSize": 250,
     "totalRows": 9,
-    "asOfDate": "Dec 30 2026",
-    "asOf": "2026-12-30",
+    "asOfDate": "Dec 31 2026",
+    "asOf": "2026-12-31",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=HYBI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

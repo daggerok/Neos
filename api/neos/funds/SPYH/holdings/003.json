@@ -2,7 +2,7 @@
   "ticker": "SPYH",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 505,
+  "totalRows": 507,
   "headers": [
     "Name",
     "Ticker",
@@ -14,21 +14,39 @@
   ],
   "rows": [
     {
+      "Name": "Xylem Inc/NY",
+      "Ticker": "XYL",
+      "Identifier": "98419M100",
+      "Weight": "0.01%",
+      "Market Value": "$3847.20",
+      "Shares Held": "40",
+      "Asset Category": "Equity"
+    },
+    {
+      "Name": "Block Inc",
+      "Ticker": "XYZ",
+      "Identifier": "852234103",
+      "Weight": "0.04%",
+      "Market Value": "$14208.04",
+      "Shares Held": "196",
+      "Asset Category": "Equity"
+    },
+    {
       "Name": "Yum! Brands Inc",
       "Ticker": "YUM",
       "Identifier": "988498101",
       "Weight": "0.07%",
-      "Market Value": "$27706.97",
-      "Shares Held": "167",
+      "Market Value": "$27912.04",
+      "Shares Held": "169",
       "Asset Category": "Equity"
     },
     {
       "Name": "ZIMMER BIOMET HOLDINGS INC",
       "Ticker": "ZBH",
       "Identifier": "98956P102",
-      "Weight": "0.04%",
-      "Market Value": "$14503.80",
-      "Shares Held": "138",
+      "Weight": "0.05%",
+      "Market Value": "$20594.38",
+      "Shares Held": "197",
       "Asset Category": "Equity"
     },
     {
@@ -36,26 +54,26 @@
       "Ticker": "ZBRA",
       "Identifier": "989207105",
       "Weight": "0.02%",
-      "Market Value": "$8969.67",
-      "Shares Held": "27",
+      "Market Value": "$8144.25",
+      "Shares Held": "25",
       "Asset Category": "Equity"
     },
     {
       "Name": "Zoetis Inc",
       "Ticker": "ZTS",
       "Identifier": "98978V103",
-      "Weight": "0.06%",
-      "Market Value": "$24213.52",
-      "Shares Held": "293",
+      "Weight": "0.02%",
+      "Market Value": "$7622.20",
+      "Shares Held": "92",
       "Asset Category": "Equity"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "2.09%",
-      "Market Value": "$827872.99",
-      "Shares Held": "827,873",
+      "Weight": "0.38%",
+      "Market Value": "$148827.74",
+      "Shares Held": "148,828",
       "Asset Category": "Cash"
     }
   ]
