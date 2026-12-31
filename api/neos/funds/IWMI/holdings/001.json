@@ -17,36 +17,36 @@
       "Name": "RUT US 01/15/27 C2820",
       "Ticker": "RUT 270115C02820000",
       "Identifier": "RUT 270115C02820000",
-      "Weight": "-0.04%",
-      "Market Value": "$-553020.00",
-      "Shares Held": "-1,418",
+      "Weight": "-0.02%",
+      "Market Value": "$-268660.00",
+      "Shares Held": "-1,414",
       "Asset Category": "Option"
     },
     {
       "Name": "RUT US 01/15/27 C2860",
       "Ticker": "RUT 270115C02860000",
       "Identifier": "RUT 270115C02860000",
-      "Weight": "-0.02%",
-      "Market Value": "$-244605.00",
-      "Shares Held": "-1,418",
+      "Weight": "-0.01%",
+      "Market Value": "$-113120.00",
+      "Shares Held": "-1,414",
       "Asset Category": "Option"
     },
     {
       "Name": "Vanguard Russell 2000 ETF",
       "Ticker": "VTWO",
       "Identifier": "92206C664",
-      "Weight": "98.43%",
-      "Market Value": "$1266933900.48",
-      "Shares Held": "11,696,214",
+      "Weight": "98.00%",
+      "Market Value": "$1250471289.06",
+      "Shares Held": "11,657,982",
       "Asset Category": "Fund"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "1.63%",
-      "Market Value": "$20951669.31",
-      "Shares Held": "20,951,669",
+      "Weight": "2.03%",
+      "Market Value": "$25936347.21",
+      "Shares Held": "25,936,347",
       "Asset Category": "Cash"
     }
   ]

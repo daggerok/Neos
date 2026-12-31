@@ -2,7 +2,7 @@
   "ticker": "CSHI",
   "page": 1,
   "pageSize": 1000,
-  "totalRows": 1085,
+  "totalRows": 1088,
   "headers": [
     "Date",
     "Close",
@@ -10,6 +10,24 @@
     "Volume"
   ],
   "rows": [
+    {
+      "Date": "2026-12-30",
+      "Close": "49.43",
+      "Adj Close": "49.43",
+      "Volume": "549360"
+    },
+    {
+      "Date": "2026-12-29",
+      "Close": "49.41",
+      "Adj Close": "49.41",
+      "Volume": "476600"
+    },
+    {
+      "Date": "2026-12-28",
+      "Close": "49.41",
+      "Adj Close": "49.41",
+      "Volume": "541500"
+    },
     {
       "Date": "2026-12-24",
       "Close": "49.40",
@@ -5991,24 +6009,6 @@
       "Close": "50.01",
       "Adj Close": "40.22",
       "Volume": "2000"
-    },
-    {
-      "Date": "2023-01-04",
-      "Close": "50.01",
-      "Adj Close": "40.21",
-      "Volume": "9000"
-    },
-    {
-      "Date": "2023-01-03",
-      "Close": "49.99",
-      "Adj Close": "40.19",
-      "Volume": "7300"
-    },
-    {
-      "Date": "2022-12-30",
-      "Close": "49.98",
-      "Adj Close": "40.19",
-      "Volume": "900"
     }
   ]
 }
