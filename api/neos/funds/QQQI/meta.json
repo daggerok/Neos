@@ -13,39 +13,39 @@
   "managementFee": "0.68%",
   "managementFeeValue": 0.68,
   "nav": {
-    "display": "$49.89",
-    "value": 49.89,
-    "asOfDate": "Dec 30 2026",
-    "dailyChangeText": "$-0.31 (-0.61%)",
+    "display": "$49.44",
+    "value": 49.44,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.45 (-0.90%)",
     "kind": "official (fund page Fund Details)"
   },
-  "navValue": 49.89,
+  "navValue": 49.44,
   "aum": {
     "display": "$14.77B",
     "value": 14769732448,
-    "asOfDate": "Dec 30 2026",
+    "asOfDate": "Dec 31 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
   "aumValue": 14769732448,
-  "asOfDate": "Dec 30 2026",
+  "asOfDate": "Dec 31 2026",
   "inceptionDate": "Jan 29 2024",
   "inceptionDateFundPage": "Jan 29 2024",
   "exchange": "NASDAQ",
-  "closePrice": "$49.88",
-  "closePriceValue": 49.88,
+  "closePrice": "$49.42",
+  "closePriceValue": 49.42,
   "premiumDiscount": {
-    "display": "-0.02%",
-    "value": -0.02,
-    "derivedValue": -0.02,
+    "display": "-0.05%",
+    "value": -0.05,
+    "derivedValue": -0.04,
     "kind": "official (fund page Fund Details \"Premium Discount (%)\")"
   },
-  "premiumDiscountValue": -0.02,
-  "premiumDiscountDerivedValue": -0.02,
+  "premiumDiscountValue": -0.05,
+  "premiumDiscountDerivedValue": -0.04,
   "premiumDiscountKind": "official (fund page Fund Details \"Premium Discount (%)\")",
   "bidAskSpread": {
     "display": "0.02%",
     "value": 0.02,
-    "asOfDate": "Dec 30 2026",
+    "asOfDate": "Dec 31 2026",
     "kind": "official (fund page Fund Details \"30-Day Median Bid-Ask Spread (%)\")"
   },
   "bidAskSpreadValue": 0.02,
@@ -56,7 +56,7 @@
     "value": 298720000,
     "asOfDate": "Jan 04 2027"
   },
-  "netAssetsAsOf": "Dec 30 2026",
+  "netAssetsAsOf": "Dec 31 2026",
   "secYieldAsOf": "Nov 30 2026",
   "distributions": {
     "frequency": "Monthly",
@@ -549,10 +549,10 @@
     "managementFeeValue": 0.68
   },
   "marketPrice": {
-    "display": "$49.88",
-    "value": 49.88,
-    "asOfDate": "Dec 30 2026",
-    "dailyChangeText": "$-0.30 (-0.60%)",
+    "display": "$49.42",
+    "value": 49.42,
+    "asOfDate": "Dec 31 2026",
+    "dailyChangeText": "$-0.46 (-0.92%)",
     "source": "NEOS fund page Fund Details \"Market Price\""
   },
   "yields": {
@@ -573,8 +573,8 @@
   },
   "navIndex": {
     "startDate": "2024-01-29",
-    "endDate": "2026-12-30",
-    "points": 1067,
+    "endDate": "2026-12-31",
+    "points": 1068,
     "benchmarkName": "Cboe Nasdaq-100 BuyWrite Monthly Index",
     "source": "NEOS fund page \"Growth of $10,000 at NAV Since Inception\" chart series"
   },
