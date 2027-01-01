@@ -2,7 +2,7 @@
   "ticker": "XSPI",
   "page": 3,
   "pageSize": 250,
-  "totalRows": 508,
+  "totalRows": 509,
   "headers": [
     "Name",
     "Ticker",
@@ -14,39 +14,48 @@
   ],
   "rows": [
     {
+      "Name": "Xcel Energy Inc",
+      "Ticker": "XEL",
+      "Identifier": "98389B100",
+      "Weight": "0.17%",
+      "Market Value": "$235365.76",
+      "Shares Held": "2,996",
+      "Asset Category": "Equity"
+    },
+    {
       "Name": "ExxonMobil Holdings Corp",
       "Ticker": "XOM",
       "Identifier": "30233Q108",
-      "Weight": "1.11%",
-      "Market Value": "$1594961.17",
-      "Shares Held": "9,857",
+      "Weight": "1.04%",
+      "Market Value": "$1467184.53",
+      "Shares Held": "8,961",
       "Asset Category": "Equity"
     },
     {
       "Name": "Xylem Inc/NY",
       "Ticker": "XYL",
       "Identifier": "98419M100",
-      "Weight": "0.03%",
-      "Market Value": "$39433.80",
-      "Shares Held": "410",
+      "Weight": "0.01%",
+      "Market Value": "$14102.92",
+      "Shares Held": "148",
       "Asset Category": "Equity"
     },
     {
       "Name": "Block Inc",
       "Ticker": "XYZ",
       "Identifier": "852234103",
-      "Weight": "0.06%",
-      "Market Value": "$87060.49",
-      "Shares Held": "1,201",
+      "Weight": "0.09%",
+      "Market Value": "$129454.08",
+      "Shares Held": "1,806",
       "Asset Category": "Equity"
     },
     {
       "Name": "Yum! Brands Inc",
       "Ticker": "YUM",
       "Identifier": "988498101",
-      "Weight": "0.07%",
-      "Market Value": "$100417.28",
-      "Shares Held": "608",
+      "Weight": "0.08%",
+      "Market Value": "$115792.46",
+      "Shares Held": "707",
       "Asset Category": "Equity"
     },
     {
@@ -54,8 +63,8 @@
       "Ticker": "ZBH",
       "Identifier": "98956P102",
       "Weight": "0.03%",
-      "Market Value": "$37948.02",
-      "Shares Held": "363",
+      "Market Value": "$42386.43",
+      "Shares Held": "411",
       "Asset Category": "Equity"
     },
     {
@@ -63,26 +72,26 @@
       "Ticker": "ZBRA",
       "Identifier": "989207105",
       "Weight": "0.02%",
-      "Market Value": "$32577.00",
-      "Shares Held": "100",
+      "Market Value": "$34593.10",
+      "Shares Held": "107",
       "Asset Category": "Equity"
     },
     {
       "Name": "Zoetis Inc",
       "Ticker": "ZTS",
       "Identifier": "98978V103",
-      "Weight": "0.05%",
-      "Market Value": "$75890.60",
-      "Shares Held": "916",
+      "Weight": "0.04%",
+      "Market Value": "$52487.46",
+      "Shares Held": "639",
       "Asset Category": "Equity"
     },
     {
       "Name": "Cash & Other",
       "Ticker": "Cash&Other",
       "Identifier": "Cash&Other",
-      "Weight": "3.56%",
-      "Market Value": "$5104667.05",
-      "Shares Held": "5,104,667",
+      "Weight": "1.02%",
+      "Market Value": "$1438673.73",
+      "Shares Held": "1,438,674",
       "Asset Category": "Cash"
     }
   ]

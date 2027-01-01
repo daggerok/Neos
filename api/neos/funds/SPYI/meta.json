@@ -21,12 +21,12 @@
   },
   "navValue": 50.53,
   "aum": {
-    "display": "$12.91B",
-    "value": 12914974380,
+    "display": "$12.80B",
+    "value": 12804440355,
     "asOfDate": "Dec 30 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 12914974380,
+  "aumValue": 12804440355,
   "asOfDate": "Dec 30 2026",
   "inceptionDate": "Aug 29 2022",
   "inceptionDateFundPage": "Aug 29 2022",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.02,
   "acquiredFundFeesText": null,
-  "totalNetAssets": 12914974380,
+  "totalNetAssets": 12804440355,
   "sharesOutstanding": {
     "display": "255,570,000",
     "value": 255570000,
-    "asOfDate": "Dec 31 2026"
+    "asOfDate": "Jan 04 2027"
   },
   "netAssetsAsOf": "Dec 30 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -618,8 +618,8 @@
     ],
     "pageSize": 250,
     "totalRows": 507,
-    "asOfDate": "Dec 31 2026",
-    "asOf": "2026-12-31",
+    "asOfDate": "Jan 04 2027",
+    "asOf": "2027-01-04",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=SPYI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },

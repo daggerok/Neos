@@ -21,12 +21,12 @@
   },
   "navValue": 44.87,
   "aum": {
-    "display": "$289.87M",
-    "value": 289872474,
+    "display": "$287.55M",
+    "value": 287545582,
     "asOfDate": "Dec 30 2026",
     "source": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
-  "aumValue": 289872474,
+  "aumValue": 287545582,
   "asOfDate": "Dec 30 2026",
   "inceptionDate": "Aug 29 2022",
   "inceptionDateFundPage": "Aug 29 2022",
@@ -50,11 +50,11 @@
   },
   "bidAskSpreadValue": 0.04,
   "acquiredFundFeesText": "0.03%",
-  "totalNetAssets": 289872474,
+  "totalNetAssets": 287545582,
   "sharesOutstanding": {
     "display": "6,460,000",
     "value": 6460000,
-    "asOfDate": "Dec 31 2026"
+    "asOfDate": "Jan 04 2027"
   },
   "netAssetsAsOf": "Dec 30 2026",
   "secYieldAsOf": "Nov 30 2026",
@@ -616,8 +616,8 @@
     ],
     "pageSize": 250,
     "totalRows": 9,
-    "asOfDate": "Dec 31 2026",
-    "asOf": "2026-12-31",
+    "asOfDate": "Jan 04 2027",
+    "asOf": "2027-01-04",
     "source": "https://neosfunds.com/wp-admin/admin-ajax.php?action=download_holdings_csv&ticker=BNDI",
     "sourceKind": "official NEOS daily holdings CSV (download_holdings_csv)"
   },
